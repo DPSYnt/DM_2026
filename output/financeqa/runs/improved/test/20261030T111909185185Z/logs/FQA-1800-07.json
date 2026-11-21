@@ -1,0 +1,97 @@
+{
+  "question_id": "FQA-1800-07",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "interest rate risk",
+        "limit": 10
+      },
+      "result": [
+        {
+          "id": 2413,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 120,
+          "text": "f any, plus or minus changes resulting from observable price changes in orderly transactions for the identical or a similar investment of the same issuer.\nInterest Rate Sensitive Financial Instruments\nAt December 31, 2024 and 2023, Abbott had interest rate hedge contracts with notional values totaling $2.2 billion to manage its exposure to changes in the fair value of debt. The effect of these hedges is to change the fixed interest rate to a variable rate for the portion of the debt that is hedged. Abbott does not use derivative financial instruments, such as interest rate swaps, to manage its exposure to changes in interest rates for its investment securities. The fair value of long-term debt at December 31, 2024 and 2023 amounted to $13.7 billion and $14.8 billion, respectively (average interest rates of 3.8% and 3.6% as of December 31, 2024 and 2023, respectively) with maturities through 2046. At December 31, 2024 and 2023, the fair value of current and long-term investment securities amounted to approximately $1.2 billion. A hypothetical 100-basis point change in the interest rates would not have a material effect on cash flows, income or fair values.\nForeign Currency Sensitive Financial Instruments",
+          "rank": -7.865886778804402
+        },
+        {
+          "id": 2464,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 171,
+          "text": "remental borrowing of $201 million discussed in Note 10 — Debt and Lines of Credit, as well as changes in foreign exchange rates, recorded in Accumulated other comprehensive income (loss), net of tax.\nAbbott is a party to interest rate hedge contracts to manage its exposure to changes in the fair value of fixed-rate debt. These contracts are designated as fair value hedges of the variability of the fair value of fixed-rate debt due to changes in the long-term benchmark interest rates. The effect of the hedge is to change a fixed-rate interest obligation to a variable rate for that portion of the debt. Abbott records the contracts at fair value and adjusts the carrying amount of the fixed-rate debt by an offsetting amount. Abbott had interest rate contracts totaling approximately $2.2 billion at December 31, 2024 and 2023.\n61\nTable of Contents\nAbbott Laboratories and Subsidiaries\nNotes to Consolidated Financial Statements (Continued)\nNote 12 — Financial Instruments, Derivatives and Fair Value Measures (Continued)\nThe following table summarizes the amounts and location of certain derivative financial instruments as of December 31:\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n| | | Fair Value — Assets | | Fair Value — Liabilities\n| (in millions) | | 2024 | | 2023 | | Balance Sheet Caption | | 2024 | | 2023 | | Balance Sheet Caption\n| Interest rate swaps designated as fair value hedges: | | | | | | | | | | | |\n| Non-current | | $ | —  | | | $ | —  | | | Deferred income taxes and other assets | | $ | 51  | | | $ | 95  | | | Post-employment obligations and other long-term liabilities\n| Current | | 1  | | | —  | | | Prepaid expenses and other receivables | | —  | | | —  | | | Other accrued liabilities",
+          "rank": -7.810973492418382
+        },
+        {
+          "id": 2466,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 173,
+          "text": "$ | 103  | | | $ | 187  | | | $ | 234  | | | Cost of products sold\n| Debt designated as a hedge of net investment in a foreign subsidiary | | 37  | | | 27  | | | 75  | | |  n/a | | n/a | | n/a | | n/a\n| Interest rate swaps designated as fair value hedges | |  n/a | | n/a | | n/a | | 44  | | | 61  | | | (243) | | | Interest expense\nA gain of $131 million, a loss of $44 million and a gain of $70 million were recognized in 2024, 2023 and 2022, respectively, related to foreign currency forward exchange contracts not designated as hedges. These amounts are reported in the Consolidated Statement of Earnings on the Net foreign exchange (gain) loss line.\nThe interest rate swaps are designated as fair value hedges of the variability of the fair value of fixed-rate debt due to changes in the long-term benchmark interest rates. The hedged debt is marked to market, offsetting the effect of marking the interest rate swaps to market.\nThe carrying values and fair values of certain financial instruments as of December 31 are shown in the table below. The carrying values of all other financial instruments approximate their estimated fair values. The counterparties to financial instruments consist of select major international financial institutions. Abbott does not expect any losses from nonperformance by these counterparties.\n62\nTable of Contents\nAbbott Laboratories and Subsidiaries\nNotes to Consolidated Financial Statements (Continued)\nNote 12 — Financial Instruments, Derivatives and Fair Value Measures (Continued)\n| | | | | | | | | | | | | | | | | | | | | | | | | | |\n| | | 2024 | | 2023\n| (in millions) | | Carrying Value |   | Fair Value |   | Carrying Value |   | Fair Value\n| Long-term Investment Securities: | | | | | | | |",
+          "rank": -7.288446483514505
+        },
+        {
+          "id": 2387,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 94,
+          "text": "n was recorded in Selling, general and administrative expenses. In addition, Abbott recognized fixed asset impairment and inventory related charges of $31 million related to these restructuring plans.\nIn 2022, Abbott management approved plans to streamline operations in order to reduce costs and improve efficiencies in its Medical Devices, Nutritional, Diagnostic, and Established Pharmaceutical businesses. Abbott recorded employee related severance and other charges of $234 million of which $59 million was recorded in Cost of products sold, $36 million was recorded in Research and development and $139 million was recorded in Selling, general and administrative expenses. In addition, Abbott recognized inventory related charges of $23 million and fixed asset impairment charges of $4 million related to these restructuring plans.\n30\nTable of Contents\nInterest Expense and Interest (Income)\nInterest expense, net decreased from $252 million in 2023 to $215 million in 2024. Interest expense decreased in 2024 due to the repayment of approximately $2.25 billion of long-term debt in September and November of 2023, partially offset by a reduction in interest income due to lower average cash and short-term investment balances versus the prior year. Interest expense, net decreased $123 million in 2023 due to the favorable impact of higher interest rates on interest income, partially offset by the negative impact of interest rate hedge contracts related to certain fixed-rate debt.\nOther (Income) Expense, net",
+          "rank": -7.030810692289897
+        },
+        {
+          "id": 2458,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 165,
+          "text": "fied, 5-year term loan bears interest at the Tokyo Interbank Offered Rate (TIBOR) plus a fixed spread, and the interest rate is reset quarterly. The net proceeds equated to approximately $201 million.\nAbbott has readily available financial resources, including unused lines of credit that support commercial paper borrowing arrangements and provide Abbott with the ability to borrow up to $5 billion on an unsecured basis. On January 29, 2024, Abbott terminated its 2020 Five Year Credit Agreement (2020 Agreement) and entered into a new Five Year Credit Agreement (Revolving Credit Agreement). There were no outstanding borrowings under the 2020 Agreement at the time of its termination. Any borrowings under the Revolving Credit Agreement will mature and be payable on January 29, 2029 and will bear interest, at Abbott’s option, based on either a base rate or Secured Overnight Financing Rate (SOFR), plus an applicable margin based on Abbott’s credit ratings.\nPrincipal payments required on long-term debt outstanding at December 31, 2024 are $1.5 billion in 2025, $2.9 billion in 2026, $617 million in 2027, $650 million in 2028, $583 million in 2029 and $8.0 billion in 2030 and thereafter.\nAt December 31, 2024, Abbott’s long-term debt rating was AA- by S&P Global Ratings and Aa3 by Moody’s Investors Service. Abbott expects to maintain an investment grade rating.\nNote 11 — Leases\nLeases where Abbott is the Lessee",
+          "rank": -6.919523578598351
+        },
+        {
+          "id": 2404,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 111,
+          "text": "idends.\nDebt and Capital\nAt December 31, 2024, Abbott’s long-term debt rating was AA- by S&P Global Ratings and Aa3 by Moody’s Investors Service. Abbott expects to maintain an investment grade rating.\nAbbott has readily available financial resources, including unused lines of credit that support commercial paper borrowing arrangements and provide Abbott with the ability to borrow up to $5 billion on an unsecured basis. On January 29, 2024, Abbott terminated its 2020 Five Year Credit Agreement (2020 Agreement) and entered into a new Five Year Credit Agreement (Revolving Credit Agreement). There were no outstanding borrowings under the 2020 Agreement at the time of its termination. Any borrowings under the Revolving Credit Agreement will mature and be payable on January 29, 2029 and will bear interest, at Abbott’s option, based on either a base rate or Secured Overnight Financing Rate (SOFR), plus an applicable margin based on Abbott’s credit ratings.\nAs of December 31, 2024, Abbott's total debt outstanding was $14.1 billion, of which approximately $1.5 billion will mature in 2025. On June 26, 2024, Abbott modified its existing, yen-denominated 5-year term loan scheduled to mature in November 2024. The amended terms include a net increase in principal debt from ¥59.8 billion to ¥92.0 billion, with a new maturity date in June 2029. The modified, 5-year term loan bears interest at the Tokyo Interbank Offered Rate (TIBOR) plus a fixed spread, and the interest rate is reset quarterly. The net proceeds equated to approximately $201 million. The ¥92.0 billion loan is designated as a hedge of Abbott’s net investment in certain foreign subsidiaries.",
+          "rank": -6.691097477549349
+        },
+        {
+          "id": 2467,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 174,
+          "text": "| | | | | | | | | | | | | | | | | | | |\n| | | 2024 | | 2023\n| (in millions) | | Carrying Value |   | Fair Value |   | Carrying Value |   | Fair Value\n| Long-term Investment Securities: | | | | | | | |\n| Equity securities | | $ | 553  | | | $ | 553  | | | $ | 555  | | | $ | 555  |\n| Other | | 333  | | | 333  | | | 244  | | | 244  |\n| Total long-term debt | | (14,125) | | | (13,710) | | | (14,679) | | | (14,769) |\n| Foreign Currency Forward Exchange Contracts: | | | | | | | |\n| Receivable position | | 390  | | | 390  | | | 169  | | | 169  |\n| (Payable) position | | (131) | | | (131) | | | (231) | | | (231) |\n| Interest Rate Hedge Contracts: | | | | | | | |\n| Receivable position | | 1  | | | 1  | | | —  | | | —  |\n| (Payable) position | | (51) | | | (51) | | | (95) | | | (95) |\nThe fair value of the debt was determined based on significant other observable inputs, including current interest rates.\nThe following table summarizes the bases used to measure certain assets and liabilities at fair value on a recurring basis in the balance sheet:\n| | | | | | | | | | | | | | | | | | | | | | | | | | |\n| | | | | Basis of Fair Value Measurement\n| (in millions) | | Outstanding Balances | | Quoted Prices in Active Markets | | Significant Other Observable Inputs | | Significant Unobservable Inputs\n| December 31, 2024: | | | | | | | |\n| Equity securities | | $ | 323  | | | $ | 323  | | | $ | —  | | | $ | —  |\n| Interest rate swap derivative financial instruments | | 1  | | | —  | | | 1  | | | —  |\n| Foreign currency forward exchange contracts | | 390  | | | —  | | | 390  | | | —  |\n| Total Assets | | $ | 714  | | | $ | 323  | | | $ | 391  | | | $ | —  |\n| | | | | | | | |\n| Fair value of hedged long-term debt | | $ | 2,096  | | | $ | —  | | | $ | 2,096  | | | $ | —  |",
+          "rank": -6.688338976909769
+        },
+        {
+          "id": 2468,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 175,
+          "text": " | | | —  |\n| Total Assets | | $ | 714  | | | $ | 323  | | | $ | 391  | | | $ | —  |\n| | | | | | | | |\n| Fair value of hedged long-term debt | | $ | 2,096  | | | $ | —  | | | $ | 2,096  | | | $ | —  |\n| Interest rate swap derivative financial instruments | | 51  | | | —  | | | 51  | | | —  |\n| Foreign currency forward exchange contracts | | 131  | | | —  | | | 131  | | | —  |\n| Contingent consideration related to business combinations | | 38  | | | —  | | | —  | | | 38  |\n| Total Liabilities | | $ | 2,316  | | | $ | —  | | | $ | 2,278  | | | $ | 38  |\n| | | | | | | | |\n| December 31, 2023: | | | | | | | |\n| Equity securities | | $ | 326  | | | $ | 326  | | | $ | —  | | | $ | —  |\n| | | | | | | | |\n| Foreign currency forward exchange contracts | | 169  | | | —  | | | 169  | | | —  |\n| Total Assets | | $ | 495  | | | $ | 326  | | | $ | 169  | | | $ | —  |\n| | | | | | | | |\n| Fair value of hedged long-term debt | | $ | 2,052  | | | $ | —  | | | $ | 2,052  | | | $ | —  |\n| Interest rate swap derivative financial instruments | | 95  | | | —  | | | 95  | | | —  |\n| Foreign currency forward exchange contracts | | 231  | | | —  | | | 231  | | | —  |\n| Contingent consideration related to business combinations | | 112  | | | —  | | | —  | | | 112  |\n| Total Liabilities | | $ | 2,490  | | | $ | —  | | | $ | 2,378  | | | $ | 112  |\n63\nTable of Contents\nAbbott Laboratories and Subsidiaries\nNotes to Consolidated Financial Statements (Continued)\nNote 12 — Financial Instruments, Derivatives and Fair Value Measures (Continued)",
+          "rank": -6.671656128008841
+        },
+        {
+          "id": 2412,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 119,
+          "text": "iscussed in Item 1A, Risk Factors.\n37\nTable of Contents\nITEM 7A. QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK\nFinancial Instruments and Risk Management\nMarket Price Sensitive Investments\nThe fair value of equity securities held by Abbott with a readily determinable fair value was approximately $10 million and $12 million as of December 31, 2024 and 2023, respectively. These equity securities are subject to potential changes in fair value. A hypothetical 20 percent decrease in the share prices of these investments would decrease their fair value at December 31, 2024 by approximately $2 million. Changes in the fair value of these securities are recorded in earnings. The fair value of investments in mutual funds that are held in a rabbi trust for the purpose of paying benefits under a deferred compensation plan was approximately $313 million and $314 million as of December 31, 2024 and 2023, respectively. Changes in the fair value of these investments, as well as an offsetting change in the benefit obligation, are recorded in earnings.\nNon-Publicly Traded Equity Securities\nAbbott holds equity securities that are not traded on public stock exchanges. The carrying value of these investments was $91 million and $88 million as of December 31, 2024 and 2023, respectively. No individual investment is recorded at a value in excess of $20 million. Abbott measures these investments at cost minus impairment, if any, plus or minus changes resulting from observable price changes in orderly transactions for the identical or a similar investment of the same issuer.\nInterest Rate Sensitive Financial Instruments",
+          "rank": -6.623264135772205
+        },
+        {
+          "id": 2388,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 95,
+          "text": "e favorable impact of higher interest rates on interest income, partially offset by the negative impact of interest rate hedge contracts related to certain fixed-rate debt.\nOther (Income) Expense, net\nOther income, net was $376 million of income in 2024, $479 million of income in 2023 and $321 million of income in 2022. Other income, net includes income of approximately $542 million, $498 million, and $406 million in 2024, 2023, and 2022, respectively, related to the non-service cost components of the net periodic benefit costs associated with the pension and post-retirement medical plans. The decrease in 2024 reflects the recognition of a $143 million loss on the sale of a non-core business related to the Established Pharmaceutical Products segment. The decrease in 2024 was partially offset by an increase in income associated with the non-service cost components of net pension and post-retirement medical benefit costs. In 2023, Other income, net included equity investment impairments that totaled approximately $39 million, as well as income from a $42 million reduction in the fair value of contingent consideration related to previous business acquisitions.\nTaxes on Earnings\nTaxes on earnings reflect the annual effective rates, including charges for interest and penalties. Deferred income taxes reflect the tax consequences on future years of differences between the tax bases of assets and liabilities and their financial reporting amounts.",
+          "rank": -6.532440602478415
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.04925849999926868
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 7582,
+    "completion_tokens": 3013,
+    "total_tokens": 10595
+  },
+  "elapsed_seconds": 49.15167569999903,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

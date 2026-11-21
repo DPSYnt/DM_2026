@@ -1,0 +1,7 @@
+# Preserve exact file bytes for the experiment freeze and SHA256 manifests.
+* -text
+*.pdf binary
+*.docx binary
+*.png binary
+*.sqlite binary
+*.zip binary

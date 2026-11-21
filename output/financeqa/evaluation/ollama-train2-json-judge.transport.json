@@ -1,0 +1,32 @@
+{
+  "model": "finance-qwen3:4b",
+  "think": false,
+  "format": "json",
+  "original_evaluator_modified": false,
+  "prompts_modified": false,
+  "adapter": "loopback-only temporary server; stopped after evaluation",
+  "calls": [
+    {
+      "status": "completed",
+      "elapsed_seconds": 2.400881900000968,
+      "prompt_tokens": 736,
+      "completion_tokens": 160,
+      "judgment": {
+        "context_quality": "CORRECT_INFO",
+        "evidence_text": "The company's major strategic initiative to drive future growth is its **corporate development program**, which involves investing in companies across different maturity stages (from early-growth stage to established revenue streams) to support key business initiatives.",
+        "reasoning": "The context explicitly states that the company's major strategic initiative to drive future growth is its corporate development program, which involves investing in companies across different maturity stages to support key business initiatives. This aligns with the ground truth answer's description of strategic investments in AI and developer-focused products as part of a broader initiative to drive growth, as the corporate development program is described as a strategic investment approach that supports key business initiatives, which could include AI-focused offerings."
+      }
+    },
+    {
+      "status": "completed",
+      "elapsed_seconds": 3.8261149000027217,
+      "prompt_tokens": 916,
+      "completion_tokens": 303,
+      "judgment": {
+        "context_quality": "CORRECT_INFO",
+        "evidence_text": "The company is actively expanding into EMEA (Europe, Middle East, Africa), Asia-Pacific and Japan (APJ), and Latin America (per *snow-20250131.htm* and *snow-20240131.htm*). International revenue grew from 23% of total revenue in fiscal year 2024 (January 31, 2024) to 24% in fiscal year 2025 (January 31, 2025) (*snow-20250131.htm*, ordinal 99). Investments in public cloud deployments across global regions to support expanding customer bases (*snow-20250131.htm*, ordinal 25). Targeting China as a key market for expansion (*snow-20250131.htm*, ordinal 99).",
+        "reasoning": "The context explicitly describes geographic expansion into specific regions (EMEA, APJ, Latin America) and mentions increasing international revenue from 23% to 24% between fiscal years 2024 and 2025. It also highlights strategic investments in public cloud deployments across global regions and targets China for expansion, all of which align with the ground truth answer about expanding global, multi-cloud and multi-region footprint."
+      }
+    }
+  ]
+}

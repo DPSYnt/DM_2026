@@ -1,0 +1,63 @@
+{
+  "question_id": "FQA-702165-04",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "revenues traffic volumes",
+        "limit": 5,
+        "source": ""
+      },
+      "result": [
+        {
+          "id": 2812,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 62,
+          "text": "were slightly lower as decreased fuel surcharge revenue, an adverse mix of traffic, and decreased pricing were nearly offset by increased volumes. Our railway operating ratio improved to 66.4 percent.\nIncome from railway operations, net income and diluted earnings per share declined in 2023 compared to 2022, driven by expenses incurred with our response efforts to the Incident, lower railway operating revenues, and higher\nK25\nnon-Incident-related railway operating expenses. Railway operating revenues declined 5% due to lower average revenue per unit, the result of lower fuel surcharge revenue and decreased intermodal storage service revenues partially offset by favorable pricing and mix. Additionally, lower volumes contributed to the decline in revenues. Net expenses associated with the Incident for the year 2023 were $1.1 billion. In addition to costs resulting from the Incident, railway operating expenses increased due to inflationary pressures, investments in operational resiliency, and higher service-related costs, offset partially by lower fuel prices. The decline in net income and diluted earnings per share also reflects the absence of a prior year $136 million deferred tax benefit, a result of an enactment of a change in the corporate income tax rate in the Commonwealth of Pennsylvania in 2022. Railway operating ratio deteriorated to 76.5 percent.",
+          "rank": -16.71198637365869
+        },
+        {
+          "id": 2811,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 61,
+          "text": "both of which improved on a year-over-year basis. We remain committed to being a safe, productive, resilient, and efficient railroad with industry-competitive margins.\nSUMMARIZED RESULTS OF OPERATIONS\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n| | | | | | | | 2024 | | 2023 |\n| | 2024 | | 2023 | | 2022 | | vs. 2023 | | vs. 2022 |\n|   | ($ in millions, except per share amounts) | | (% change) |\n| | | | | | | | | | |\n| Railway operating revenues | $ | 12,123  | | | $ | 12,156  | | | $ | 12,745  | | | —  | % | | (5  | %) |\n| Railway operating expenses | $ | 8,052  | | | $ | 9,305  | | | $ | 7,936  | | | (13  | %) | | 17  | % |\n| Income from railway operations | $ | 4,071  | | | $ | 2,851  | | | $ | 4,809  | | | 43  | % | | (41  | %) |\n| Net income | $ | 2,622  | | | $ | 1,827  | | | $ | 3,270  | | | 44  | % | | (44  | %) |\n| Diluted earnings per share | $ | 11.57  | | | $ | 8.02  | | | $ | 13.88  | | | 44  | % | | (42  | %) |\n| Railway operating ratio (percent) | 66.4  | | | 76.5  | | | 62.3  | | | (13  | %) | | 23  | % |\nIncome from railway operations, net income and diluted earnings per share increased in 2024 compared to 2023, primarily as a result of lower railway operating expenses. The reduction in our operating expenses includes lower net expenses related to the Eastern Ohio Incident and $433 million of gains on the sale of railway lines. Railway operating revenues were slightly lower as decreased fuel surcharge revenue, an adverse mix of traffic, and decreased pricing were nearly offset by increased volumes. Our railway operating ratio improved to 66.4 percent.",
+          "rank": -14.414642936469546
+        },
+        {
+          "id": 2600,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 66,
+          "text": "% change) |\n| | | | | | | | | | |\n| Domestic | 2,371.6  | | | 2,573.6  | | | 2,630.6  | | | (8  | %) | | (2  | %) |\n| International | 1,450.8  | | | 1,339.5  | | | 1,473.5  | | | 8  | % | | (9  | %) |\n| | | | | | | | | | |\n| Total | 3,822.4  | | | 3,913.1  | | | 4,104.1  | | | (2  | %) | | (5  | %) |\nDomestic volume decreased in both 2023 and 2022 compared with the prior years. In 2023, volume declined due to a decrease in freight demand as a result of reduced consumer consumption combined with high inventories, and increased truck competition. In 2022, volume declined due to service disruptions, terminal congestion, strong over-the-road competition, and increased truck availability.\nInternational volume increased in 2023 but decreased in 2022. The increase in 2023 was driven by ocean carriers favoring inland point intermodal traffic, partially offset by a decrease in imports. The decline in 2022 was the result of supply chain constraints, chassis shortages, and excess retail inventory.\nK28\nCOAL revenues decreased in 2023 but increased in 2022 compared with the prior years. The decrease in 2023 was a result of decreased volumes. Average revenue per unit was flat as lower fuel surcharge revenue and pricing declines were offset by positive mix. The increase in 2022 was due to higher average revenue per unit, driven by pricing gains and higher fuel surcharge revenue, and increased volumes.\nAs shown in the following table, total tonnage decreased in 2023 but increased 2022.\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n|   | | | | | | | 2023 | | 2022 |\n| | 2023 | | 2022 | | 2021 | | vs. 2022 | | vs. 2021 |\n|   | (tons in thousands) | | (% change) |\n| | | | | | | | | | |\n| Utility | 30,419  | | | 35,705  | | | 33,169  | | | (15  | %) | | 8  | % |",
+          "rank": -14.07318693511542
+        },
+        {
+          "id": 2595,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 61,
+          "text": " | | | |\n| other | 115  | | | (298) | | | 22  | | | 303  | | | 248  | | | 291  |\n| | | | | | | | | | | |\n| Total | $ | 22  | | | $ | (591) | | | $ | (20) | | | $ | 662  | | | $ | 518  | | | $ | 423  |\nApproximately 95% of our revenue base is covered by contracts that include negotiated fuel surcharges. Fuel surcharge revenues totaled $1.2 billion, $1.6 billion, and $622 million in 2023, 2022, and 2021, respectively. The change in fuel surcharge revenues in each period was primarily driven by fluctuations in fuel commodity prices.\nFor 2024, we expect that revenue will increase modestly driven by higher volumes.\nMERCHANDISE revenues increased in both 2023 and 2022 compared with the prior years. In 2023, revenues were slightly higher as pricing and volume gains were nearly offset by lower fuel surcharge revenue and unfavorable mix. Increased volumes in automotive and agriculture, forest and consumer shipments were partially offset by decreased chemicals shipments. In 2022, revenues rose due to higher average revenue per unit, driven by higher fuel surcharge revenue and increased pricing, partially offset by lower volume. Decreased volumes in metal and construction and automotive shipments more than offset higher chemical shipments.",
+          "rank": -12.68760910731483
+        },
+        {
+          "id": 2824,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 74,
+          "text": "| | 2024 | | 2023 | | 2022 | | vs. 2023 | | vs. 2022 |\n|   | (units in thousands) | | (% change) |\n| | | | | | | | | | |\n| Domestic | 2,500.0  | | | 2,371.6  | | | 2,573.6  | | | 5  | % | | (8  | %) |\n| International | 1,607.7  | | | 1,450.8  | | | 1,339.5  | | | 11  | % | | 8  | % |\n| | | | | | | | | | |\n| Total | 4,107.7  | | | 3,822.4  | | | 3,913.1  | | | 7  | % | | (2  | %) |\nDomestic volume increased in 2024 but decreased in 2023 compared with the prior years. In 2024, volume increased due to growth in new and existing customers and improved service, partially offset by reduced demand for premium shipments. In 2023, volume declined due to a decrease in freight demand as a result of reduced consumer consumption combined with high inventories, and increased truck competition.\nInternational volume increased in both 2024 and 2023. The increase in 2024 was driven by increased demand, growth in existing customers, and increased movements of empty containers. The increase in 2023 was driven by ocean carriers favoring inland point intermodal traffic, partially offset by a decrease in imports.\nK30\nCOAL revenues decreased in 2024 and 2023 compared with the prior years. The decrease in 2024 was a result of lower average revenue per unit, driven by decreased pricing and lower fuel surcharge revenue, partially offset by positive mix and increased volume. The decrease in 2023 was a result of decreased volumes. Average revenue per unit was flat as lower fuel surcharge revenue and pricing declines were offset by positive mix.\nAs shown in the following table, total tonnage increased in 2024 but decreased in 2023 compared to prior years.\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n|   | | | | | | | 2024 | | 2023 |",
+          "rank": -12.250335289430616
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.03937000000041735
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4775,
+    "completion_tokens": 5424,
+    "total_tokens": 10199
+  },
+  "elapsed_seconds": 105.47615009999936,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

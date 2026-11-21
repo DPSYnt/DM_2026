@@ -1,0 +1,63 @@
+{
+  "question_id": "FQA-1800-06",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "geographic focus",
+        "limit": 5,
+        "source": ""
+      },
+      "result": [
+        {
+          "id": 2365,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 72,
+          "text": "lar Systems, Inc. (CSI). CSI's atherectomy system, which is used in treating peripheral and coronary artery disease, adds complementary technologies to Abbott's portfolio of vascular device offerings.\nIn 2025, Abbott will focus on continuing to invest in product development areas that provide the opportunity for strong sustainable growth over the next several years. In its diagnostics business, Abbott's focus will include driving sales growth from its Alinity suite of diagnostics instruments along with GLP track integration and its portfolio of rapid diagnostic testing systems. In the medical devices business, Abbott will focus on growing recently launched new products and expanding its market position across the various businesses. In its nutritional business, Abbott will continue to focus on driving growth globally and further enhancing its portfolio with the introduction of science-based products and line extensions. In the established pharmaceuticals business, Abbott will continue to focus on growing its business with the depth and breadth of its portfolio in emerging markets.\n23\nTable of Contents\nCritical Accounting Policies",
+          "rank": -6.778791261353473
+        },
+        {
+          "id": 2393,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 100,
+          "text": "fective tax rate to the U.S. federal statutory rate.\nResearch and Development Programs\nAbbott currently has numerous pharmaceutical, medical device, diagnostic and nutritional products in development.\nResearch and Development Process\nIn the Established Pharmaceutical Products segment, the development process focuses on the geographic expansion and continuous improvement of the segment’s existing products to provide benefits to patients and customers. As Established Pharmaceutical Products does not actively pursue primary research, development usually begins with work on existing products or after the completion of an acquisition or licensing agreement.\nDepending upon the product, the phases of development may include:\n•Drug product development.\n•Phase I bioequivalence studies to compare a future Established Pharmaceutical’s brand with an already marketed compound with the same active pharmaceutical ingredient (API).\n•Phase II studies to test the efficacy of benefits in a small group of patients.\n•Phase III studies to broaden the testing to a wider population that reflects the actual medical use.\n•Phase IV and other post-marketing studies to obtain new clinical use data on existing products within approved indications.\nThe specific requirements (e.g., scope of clinical trials) for obtaining regulatory approval vary across different countries and geographic regions. The process may range from one year for a bioequivalence study project to six or more years for complex formulations, new indications, or geographic expansion in specific countries.\nIn the Diagnostic Products segment, the phases of the research and development process include:",
+          "rank": -6.189059417480188
+        },
+        {
+          "id": 2394,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 101,
+          "text": " or more years for complex formulations, new indications, or geographic expansion in specific countries.\nIn the Diagnostic Products segment, the phases of the research and development process include:\n•Discovery, which focuses on identification of a product that will address a specific therapeutic area, platform, or unmet clinical need.\n•Concept/Feasibility, during which the materials and manufacturing processes are evaluated; testing may include product characterization and analysis is performed to confirm clinical utility.\n•Development, during which extensive testing is performed to demonstrate that the product meets specified design requirements and that the design specifications conform to user needs and intended uses.\n32\nTable of Contents\nThe regulatory requirements for diagnostic products vary across different countries and geographic regions. In the U.S., the FDA classifies diagnostic products into classes (I, II, or III) and the classification determines the regulatory process for approval. While the Diagnostics segment has products in all three classes, the vast majority of its products are categorized as Class I or Class II. Submission of a separate regulatory filing is not required for Class I products. Class II products typically require premarket notification to the FDA through a regulatory filing known as a 510(k) submission. Most Class III products are subject to the FDA’s Premarket Approval (PMA) requirements. Other Class III products, such as those used to screen blood, require the submission and approval of a Biological License Application (BLA).",
+          "rank": -5.443778300548823
+        },
+        {
+          "id": 2398,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 105,
+          "text": "nts and adults) or patients (e.g., people with diabetes). Depending upon the country and/or region, if claims regarding a product’s efficacy will be made, clinical studies typically must be conducted.\nIn the U.S., the FDA requires that it be notified of proposed new formulations and formulation or packaging changes related to infant formula products. Prior to the launch of an infant formula or product packaging change, the company is required to obtain the FDA’s confirmation that it has no objections to the proposed product or packaging. For other nutritional products, notification or pre-approval from the FDA is not required unless the product includes a new food additive. In some countries, regulatory approval may be required for certain nutritional products, including infant formula and medical nutritional products.\nAreas of Focus\nIn 2025 and beyond, Abbott expects to focus on the following areas:\nEstablished Pharmaceuticals — Abbott focuses on building country-specific portfolios made up of high-quality medicines that meet the needs of people in emerging markets. Over the next several years, Abbott plans to expand its\n33\nTable of Contents",
+          "rank": -5.367685524630863
+        },
+        {
+          "id": 2400,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 107,
+          "text": "s.\n•Structural Heart – Development of transcatheter and surgical devices for the repair and replacement of heart valves, and occlusion therapies for congenital heart defects and stroke-risk reduction.\n•Neuromodulation – Development of clinical evidence and next-generation technologies leveraging digital health to support improved patient clinical outcomes, physician engagement, and expanded indications in the treatment of chronic pain, movement disorders and other indications.\n•Diabetes Care – Develop enhancements and additional indications for continuous monitoring products to help patients improve their ability to manage diabetes and for use beyond diabetes.\nNutritionals — Abbott is focusing its research and development spend on platforms that span the pediatric and adult nutrition areas: gastrointestinal/immunity health, brain health, mobility and metabolism, and user experience platforms. Numerous new products that build on advances in these platforms are currently under development, including clinical outcome testing, and are expected to be launched over the coming years.\nCore Laboratory Diagnostics — Abbott continues to commercialize its next-generation blood and plasma screening, immunoassay, clinical chemistry and hematology systems, along with assays, including a focus on unmet medical needs, in various areas including infectious disease, cardiac care, metabolics, oncology, and neurologic assays as well as informatics solutions to help optimize diagnostics laboratory performance and automation solutions to increase efficiency in laboratories.\nRapid Diagnostics — Abbott’s research and development programs focus on the development of diagnostic products for infectious disease, cardiometabolic disease and toxicology.",
+          "rank": -5.078135800230795
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.034810399998605135
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4131,
+    "completion_tokens": 2807,
+    "total_tokens": 6938
+  },
+  "elapsed_seconds": 42.3509378000017,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

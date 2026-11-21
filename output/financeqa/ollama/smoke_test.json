@@ -1,0 +1,128 @@
+{
+  "status": "passed",
+  "model": "finance-qwen3:4b",
+  "ollama_version": "0.40.13",
+  "model_digest": "101f9ed9edafb2fc900dd3c6584c87f01cffd7e4f05cd17c5dc54d410ec39ccd",
+  "capabilities": [
+    "completion",
+    "tools",
+    "thinking"
+  ],
+  "details": {
+    "parent_model": "qwen3:4b",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+      "qwen3"
+    ],
+    "parameter_size": "4.0B",
+    "quantization_level": "Q4_K_M",
+    "runner": "llamacpp"
+  },
+  "configuration": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "finance-qwen3:4b",
+    "num_ctx": 16384,
+    "num_predict": 2048,
+    "timeout_seconds": 180,
+    "think": false,
+    "seed": 2026
+  },
+  "real_model_called": true,
+  "tool_events": [
+    {
+      "tool": "calculate",
+      "arguments": {
+        "expression": "(120 / 100 - 1) * 100"
+      },
+      "result": {
+        "expression": "(120 / 100 - 1) * 100",
+        "value": 19.999999999999996
+      },
+      "ok": true
+    }
+  ],
+  "final_answer": "20",
+  "responses": [
+    {
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "ollama_2_0",
+                "type": "function",
+                "function": {
+                  "name": "calculate",
+                  "arguments": "{\"expression\": \"(120 / 100 - 1) * 100\"}"
+                }
+              }
+            ]
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 190,
+        "completion_tokens": 857,
+        "total_tokens": 1047
+      },
+      "timings": {
+        "total_duration": 10137665200,
+        "load_duration": 3993600,
+        "prompt_eval_duration": 79291000,
+        "eval_duration": 9807249000
+      }
+    },
+    {
+      "choices": [
+        {
+          "message": {
+            "role": "assistant",
+            "content": "20"
+          },
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 283,
+        "completion_tokens": 529,
+        "total_tokens": 812
+      },
+      "timings": {
+        "total_duration": 6314685300,
+        "load_duration": 3356300,
+        "prompt_eval_duration": 45763000,
+        "eval_duration": 6194437000
+      }
+    }
+  ],
+  "elapsed_seconds": 16.505979599998682,
+  "running_models": {
+    "models": [
+      {
+        "name": "qwen3:4b",
+        "model": "qwen3:4b",
+        "size": 5102307901,
+        "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-10-30T00:28:23.1847738+08:00",
+        "size_vram": 5102307901,
+        "context_length": 16384,
+        "runner": "llamacpp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "manifest": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\benchmarks\\20261030T085941882543Z\\benchmark.json",
+  "status": "completed",
+  "model": "qwen3:4b",
+  "protocol": "All four prediction batches finish before independent grading; no feedback adaptation.",
+  "freeze_manifest": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\benchmarks\\20261030T085941882543Z\\frozen.json",
+  "weight_training": false,
+  "judge_limitation": "The same local 4B model answers and judges; automatic support is not independently established accuracy.",
+  "verification": "Exact IDs and prediction schema, complete logs, token and cost totals, identical frozen answering snapshots verified.",
+  "runs": {
+    "baseline_train": {
+      "run_directory": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\baseline\\train\\20261030T085943007531Z",
+      "predictions": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\baseline\\train\\20261030T085943007531Z\\predictions.json",
+      "evaluation": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\benchmarks\\20261030T085941882543Z\\baseline_train-judge.json",
+      "status": "completed",
+      "questions": 37,
+      "usage": {
+        "prompt_tokens": 255236,
+        "completion_tokens": 182414,
+        "total_tokens": 437650
+      },
+      "elapsed_seconds": 3689.9999079999975,
+      "tool_calls": 68,
+      "model_answers": 37,
+      "abstentions": 0,
+      "tool_names": {
+        "search_reports": 37,
+        "discover_facts": 18,
+        "sql_query": 12,
+        "read_chunk": 1
+      },
+      "tool_errors": {
+        "sql_query": 11
+      },
+      "mean_seconds": 99.72972724324318,
+      "prediction_records": 37,
+      "correct_info": 31,
+      "incorrect_info": 2,
+      "insufficient_info": 4,
+      "api_failed": 0,
+      "evaluation_complete": true,
+      "support_percentage": 83.78378378378379,
+      "average_support_percentage": 83.75,
+      "per_company": {
+        "1640147": {
+          "expected_questions": 9,
+          "missing_predictions": 0,
+          "empty_answers": 0,
+          "correct_info": 9,
+          "incorrect_info": 0,
+          "insufficient_info": 0,
+          "api_failed": 0,
+          "evaluation_complete": true,
+          "support_percentage": 100.0,
+          "incorrect_percentage": 0.0,
+          "insufficient_percentage": 0.0,
+          "api_failed_percentage": 0.0
+        },
+        "1682852": {
+          "expected_questions": 10,
+          "missing_predictions": 0,
+          "empty_answers": 0,
+          "correct_info": 9,
+          "incorrect_info": 0,
+          "insufficient_info": 1,
+          "api_failed": 0,
+          "evaluation_complete": true,
+          "support_percentage": 90.0,
+          "incorrect_percentage": 0.0,
+          "insufficient_percentage": 10.0,
+          "api_failed_percentage": 0.0
+        },
+        "1373715": {
+          "expected_questions": 8,
+          "missing_predictions": 0,
+          "empty_answers": 0,
+          "correct_info": 6,
+          "incorrect_info": 0,
+          "insufficient_info": 2,
+          "api_failed": 0,
+          "evaluation_complete": true,
+          "support_percentage": 75.0,
+          "incorrect_percentage": 0.0,
+          "insufficient_percentage": 25.0,
+          "api_failed_percentage": 0.0
+        },
+        "702165": {
+          "expected_questions": 10,
+          "missing_predictions": 0,
+          "empty_answers": 0,
+          "correct_info": 7,
+          "incorrect_info": 2,
+          "insufficient_info": 1,
+          "api_failed": 0,
+          "evaluation_complete": true,
+          "support_percentage": 70.0,
+          "incorrect_percentage": 20.0,
+          "insufficient_percentage": 10.0,
+          "api_failed_percentage": 0.0
+        }
+      },
+      "judge_usage": {
+        "prompt_tokens": 28411,
+        "completion_tokens": 9288
+      },
+      "judge_seconds": 145.10728129999734
+    },
+    "improved_train": {
+      "run_directory": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\improved\\train\\20261030T100114543225Z",
+      "predictions": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\improved\\train\\20261030T100114543225Z\\predictions.json",
+      "evaluation": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\benchmarks\\20261030T085941882543Z\\improved_train-judge.json",
+      "status": "completed",
+      "questions": 37,
+      "usage": {
+        "prompt_tokens": 301621,
+        "completion_tokens": 193062,
+        "total_tokens": 494683
+      },
+      "elapsed_seconds": 3439.6403410999983,
+      "tool_calls": 71,
+      "model_answers": 37,
+      "abstentions": 0,
+      "tool_names": {
+        "search_reports": 38,
+        "discover_facts": 12,
+        "sql_query": 18,
+        "catalog": 3
+      },
+      "tool_errors": {
+        "sql_query": 16
+      },
+      "mean_seconds": 92.96325246216212,
+      "prediction_records": 37,
+      "correct_info": 34,
+      "incorrect_info": 1,
+      "insufficient_info": 2,
+      "api_failed": 0,
+      "evaluation_complete": true,
+      "support_percentage": 91.8918918918919,
+      "average_support_percentage": 92.22222222222223,
+      "per_company": {
+        "1640147": {
+          "expected_questions": 9,
+          "missing_predictions": 0,
+          "empty_answers": 0,
+          "correct_info": 8,
+          "incorrect_info": 0,
+          "insufficient_info": 1,
+          "api_failed": 0,
+          "evaluation_complete": true,
+          "support_percentage": 88.88888888888889,
+          "incorrect_percentage": 0.0,
+          "insufficient_percentage": 11.11111111111111,
+          "api_failed_percentage": 0.0
+        },
+        "1682852": {
+          "expected_questions": 10,
+          "missing_predictions": 0,
+          "empty_answers": 0,
+          "correct_info": 10,
+          "incorrect_info": 0,
+          "insufficient_info": 0,
+          "api_failed": 0,
+          "evaluation_complete": true,
+          "support_percentage": 100.0,
+          "incorrect_percentage": 0.0,
+          "insufficient_percentage": 0.0,
+          "api_failed_percentage": 0.0
+        },
+        "1373715": {
+          "expected_questions": 8,
+          "missing_predictions": 0,
+          "empty_answers": 0,
+          "correct_info": 8,
+          "incorrect_info": 0,
+          "insufficient_info": 0,
+          "api_failed": 0,
+          "evaluation_complete": true,
+          "support_percentage": 100.0,
+          "incorrect_percentage": 0.0,
+          "insufficient_percentage": 0.0,
+          "api_failed_percentage": 0.0
+        },
+        "702165": {
+          "expected_questions": 10,
+          "missing_predictions": 0,
+          "empty_answers": 0,
+          "correct_info": 8,
+          "incorrect_info": 1,
+          "insufficient_info": 1,
+          "api_failed": 0,
+          "evaluation_complete": true,
+          "support_percentage": 80.0,
+          "incorrect_percentage": 10.0,
+          "insufficient_percentage": 10.0,
+          "api_failed_percentage": 0.0
+        }
+      },
+      "judge_usage": {
+        "prompt_tokens": 27870,
+        "completion_tokens": 9682
+      },
+      "judge_seconds": 150.02444949999517
+    },
+    "baseline_test": {
+      "run_directory": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\baseline\\test\\20261030T105836215313Z",
+      "predictions": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\baseline\\test\\20261030T105836215313Z\\predictions.json",
+      "evaluation": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\benchmarks\\20261030T085941882543Z\\baseline_test-judge.json",
+      "status": "completed",
+      "questions": 19,
+      "usage": {
+        "prompt_tokens": 108941,
+        "completion_tokens": 77821,
+        "total_tokens": 186762
+      },
+      "elapsed_seconds": 1231.8950703999944,
+      "tool_calls": 30,
+      "model_answers": 19,
+      "abstentions": 0,
+      "tool_names": {
+        "discover_facts": 6,
+        "sql_query": 5,
+        "search_reports": 19
+      },
+      "tool_errors": {
+        "sql_query": 5
+      },
+      "mean_seconds": 64.8365826526313,
+      "prediction_records": 19,
+      "correct_info": 18,
+      "incorrect_info": 1,
+      "insufficient_info": 0,
+      "api_failed": 0,
+      "evaluation_complete": true,
+      "support_percentage": 94.73684210526315,
+      "average_support_percentage": 95.0,
+      "per_company": {
+        "1321655": {
+          "expected_questions": 10,
+          "missing_predictions": 0,
+          "empty_answers": 0,
+          "correct_info": 9,
+          "incorrect_info": 1,
+          "insufficient_info": 0,
+          "api_failed": 0,
+          "evaluation_complete": true,
+          "support_percentage": 90.0,
+          "incorrect_percentage": 10.0,
+          "insufficient_percentage": 0.0,
+          "api_failed_percentage": 0.0
+        },
+        "1800": {
+          "expected_questions": 9,
+          "missing_predictions": 0,
+          "empty_answers": 0,
+          "correct_info": 9,
+          "incorrect_info": 0,
+          "insufficient_info": 0,
+          "api_failed": 0,
+          "evaluation_complete": true,
+          "support_percentage": 100.0,
+          "incorrect_percentage": 0.0,
+          "insufficient_percentage": 0.0,
+          "api_failed_percentage": 0.0
+        }
+      },
+      "judge_usage": {
+        "prompt_tokens": 14663,
+        "completion_tokens": 4687
+      },
+      "judge_seconds": 74.17911570000251
+    },
+    "improved_test": {
+      "run_directory": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\improved\\test\\20261030T111909185185Z",
+      "predictions": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\improved\\test\\20261030T111909185185Z\\predictions.json",
+      "evaluation": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\benchmarks\\20261030T085941882543Z\\improved_test-judge.json",
+      "status": "completed",
+      "questions": 19,
+      "usage": {
+        "prompt_tokens": 133252,
+        "completion_tokens": 86156,
+        "total_tokens": 219408
+      },
+      "elapsed_seconds": 1506.1260983999982,
+      "tool_calls": 30,
+      "model_answers": 17,
+      "abstentions": 2,
+      "tool_names": {
+        "discover_facts": 5,
+        "sql_query": 7,
+        "search_reports": 17,
+        "catalog": 1
+      },
+      "tool_errors": {
+        "sql_query": 7
+      },
+      "mean_seconds": 79.26979465263149,
+      "prediction_records": 19,
+      "correct_info": 15,
+      "incorrect_info": 2,
+      "insufficient_info": 2,
+      "api_failed": 0,
+      "evaluation_complete": true,
+      "support_percentage": 78.94736842105263,
+      "average_support_percentage": 78.33333333333333,
+      "per_company": {
+        "1321655": {
+          "expected_questions": 10,
+          "missing_predictions": 0,
+          "empty_answers": 0,
+          "correct_info": 9,
+          "incorrect_info": 1,
+          "insufficient_info": 0,
+          "api_failed": 0,
+          "evaluation_complete": true,
+          "support_percentage": 90.0,
+          "incorrect_percentage": 10.0,
+          "insufficient_percentage": 0.0,
+          "api_failed_percentage": 0.0
+        },
+        "1800": {
+          "expected_questions": 9,
+          "missing_predictions": 0,
+          "empty_answers": 0,
+          "correct_info": 6,
+          "incorrect_info": 1,
+          "insufficient_info": 2,
+          "api_failed": 0,
+          "evaluation_complete": true,
+          "support_percentage": 66.66666666666666,
+          "incorrect_percentage": 11.11111111111111,
+          "insufficient_percentage": 22.22222222222222,
+          "api_failed_percentage": 0.0
+        }
+      },
+      "judge_usage": {
+        "prompt_tokens": 14030,
+        "completion_tokens": 5137
+      },
+      "judge_seconds": 78.35369729999547
+    }
+  },
+  "all_evaluations_complete": true,
+  "totals": {
+    "prediction_records": 112,
+    "model_answers": 110,
+    "abstentions": 2,
+    "answering_tokens": 1338503,
+    "answering_seconds": 9867.661417899988,
+    "tool_calls": 199,
+    "judge_tokens": 113768,
+    "judge_seconds": 447.6645437999905
+  }
+}

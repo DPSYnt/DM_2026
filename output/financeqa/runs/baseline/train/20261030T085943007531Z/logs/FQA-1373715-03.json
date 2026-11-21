@@ -1,0 +1,62 @@
+{
+  "question_id": "FQA-1373715-03",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "Now Assist",
+        "limit": 5
+      },
+      "result": [
+        {
+          "id": 418,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 18,
+          "text": "pletion, minimizing time spent searching through conversation histories. It accelerates productivity by simplifying work order task summarization and knowledge generation.\n5\nTable of Contents\nIndustry\nWe offer industry solutions to better address the unique needs for specific industries, including, for example, financial services, healthcare and life sciences, manufacturing, public sector, retail, technology and telecommunications. We expect the number of industry-specific solutions to grow as we gain adoption in new industries.\n| | | | | |\n|\nFinancial Services\n|\nFinancial Services Operations allows banking and insurance institutions to reduce contact center volumes with Now Assist. It provides frictionless service experiences that use AI across teams and systems and ensures compliance with embedded controls.\n|\nHealthcare and Life Sciences\n|\nHealthcare and Life Sciences Service Management uses Now Assist to allow organizations to enhance patient care, unlock productivity and streamline operations. Clinical Device Management provides a single dashboard from which healthcare providers may efficiently manage and service clinical devices, while also improving their ability to meet compliance requirements.\n|\nManufacturing\n|\nManufacturing Commercial Operations uses Now Assist and automated workflows to streamline sales, support and service processes, accelerate order fulfillment, optimize customer experiences and drive revenue growth for manufacturers.\n|\nPublic Sector\n|\nPublic Sector Digital Services uses Now Assist to empower governments of all sizes to build seamless experiences at scale. Agencies can share a single instance to facilitate complete collaboration, thereby increasing the speed of service delivery and adding transparency.\n|\nRetail\n|",
+          "rank": -13.919132263667061
+        },
+        {
+          "id": 419,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 19,
+          "text": " to build seamless experiences at scale. Agencies can share a single instance to facilitate complete collaboration, thereby increasing the speed of service delivery and adding transparency.\n|\nRetail\n|\nRetail Operations and Retail Service Management leverages Now Assist and automated workflows to streamline retail store operations by simplifying store tasks and day-to-day activities, while providing headquarters with visibility into in-store performance. These solutions improve employee and customer experiences and reduce costs.\n|\nTechnology\n|\nTechnology Product Service Management with Now Assist and Sales & Order Management for Technology Providers brings customer service, service delivery and customer operations together on a single, intelligent system of action and enables technology providers to reduce time to market and increase customer satisfaction at reduced operational cost.\n|\nTelecom\n|\nTelecom Service Management, Sales & Order Management for Telecom, Network Inventory Management and Telecom Service Operations Management offer communication service providers the ability to leverage automation and AI to streamline the end-to-end service experience and accelerate growth while reducing costs. Workflows use Now Assist to help maximize technology investments, scale sales and order management processes, launch telecom services quickly, enhance customer care, automate service assurance and optimize network management on a single platform.\nEmployee Workflows",
+          "rank": -13.34083174945153
+        },
+        {
+          "id": 406,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 6,
+          "text": "Now Platform helps business leaders realize value from these investments by incorporating advanced technology into the flow of work, end-to-end across the enterprise, for every department and persona.\nThe workflow applications built on the Now Platform are organized in four primary areas: Technology, Customer and Industry, Employee and Creator. Our Technology Workflows empower Information Technology (“IT”) departments to plan, build, operate and service the IT needs of the business enterprise. Our Customer and Industry Workflows help organizations reimagine their customer experience by empowering their customers with personalized self-service and providing organizations with greater ability to anticipate their customer needs by providing real-time insights. Our Employee Workflows help customers simplify how their employees access services they need, creating a consumer-like experience. Our Creator Workflows enable customers to automate processes by quickly creating their own custom workflows on the Now Platform.\nArtificial Intelligence (“AI”), particularly Generative AI (“GenAI”) and agentic AI, is driving a new wave of technology transformation. We are an early leader in applying AI to enterprise workflows and are working to remain at the forefront of AI as we continue to execute our product roadmap. As an AI platform for business transformation, the Now Platform has embedded Now Assist, our AI solution available for certain products at an additional cost, to help enhance user productivity and efficiency, thereby accelerating our customers’ return on investment in the Now Platform. For example, with Now Assist, customer service agents can solve customers’ problems quickly with AI-produced case summaries and next step suggestions; employees can obtain faster and more ac",
+          "rank": -13.032743692539388
+        },
+        {
+          "id": 407,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 7,
+          "text": "Platform. For example, with Now Assist, customer service agents can solve customers’ problems quickly with AI-produced case summaries and next step suggestions; employees can obtain faster and more accurate answers using AI-powered self-service, increasing their productivity and engagement; customers can receive enhanced self-service options and improved experiences from live support agents; and developers can generate code and create apps, saving time to focus on more complex matters. We believe that with Now Assist, even customers with limited technical background can leverage AI to meaningfully contribute to their businesses’ digital transformation. Our customers have given us feedback that these enhanced products significantly improve the efficiency and fidelity of their workflows.\nAgentic AI, the next evolution of GenAI, involves AI agents that act and interact in smart and autonomous ways with humans providing oversight and guardrails. With agentic AI, humans can be supported by multiple AI agents trained to perform specific tasks, rather than, for example, a single AI assistant or chatbot relying on a human’s specific prompts or queries. Agentic AI is available to our customers as a Now Assist feature, where they can easily create agentic skills tailored to their unique needs. AI agents can use these skills to work together with humans to help augment and accelerate workflow outcomes by performing and completing actions on the human’s behalf.\n1\nTable of Contents",
+          "rank": -12.951287434771302
+        },
+        {
+          "id": 423,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 23,
+          "text": "ection in retail locations;\n•the management of licensing, contracting and compliance examinations and financial reviews, replacing a months-long, manual process with a 30-minute automated process; and\n•providing overnight loans in different currencies for central banks.\n7\nTable of Contents\nApp Engine can also be used in conjunction with Now Assist for Creator, our AI solution, to quickly create and scale apps on the Now Platform. Trained on code from ServiceNow engineering, results generated with Now Assist for Creator are generally higher quality and more scalable and secure than other code generation technology. This solution includes text-to-code, which converts natural language text into high-quality code suggestions, and in some cases into complete code, enabling faster development and increased productivity.\nAutomation Engine\nOur Automation Engine product helps workflows integrate by connecting or automating systems, documents or tasks with minimal code. Integration to data in third-party systems is executed and secured using application programming interfaces (or “APIs”), while manual work can be eliminated by leveraging robotic process automation and intelligent document processing capabilities. Automation Engine includes process mining capabilities that can uncover trends and patterns in business processes and help eliminate redundancies and drive process optimization along with cost and productivity efficiencies.",
+          "rank": -12.4613725424927
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.023872900000242225
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3650,
+    "completion_tokens": 2872,
+    "total_tokens": 6522
+  },
+  "elapsed_seconds": 57.785688999999365,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

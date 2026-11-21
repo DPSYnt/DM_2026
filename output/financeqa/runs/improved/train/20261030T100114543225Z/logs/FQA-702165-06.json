@@ -1,0 +1,62 @@
+{
+  "question_id": "FQA-702165-06",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "fuel cost risk",
+        "limit": 5
+      },
+      "result": [
+        {
+          "id": 2604,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 70,
+          "text": "| 8  | % | | 11  | % |\n| Equipment rents | 387  | | | 357  | | | 317  | | | 8  | % | | 13  | % |\n| | | | | | | | | | |\n| Total | $ | 2,070  | | | $ | 1,922  | | | $ | 1,726  | | | 8  | % | | 11  | % |\nThe increase in purchased services in 2023 was due to higher technology-related costs, increased operational and transportation expenses, and higher engineering activity. The increase in purchased services in 2022 was due to inflationary pressures which resulted in higher intermodal-related expenses, and increased operational and transportation expenses, as well as higher technology-related costs.\nEquipment rents, which includes our cost of using equipment (mostly freight cars) owned by other railroads or private owners less the rent paid to us for the use of our equipment, increased in both periods. In 2023, the increase was due to increased intermodal equipment expenses, higher freight car lease costs, and decreased equity in TTX Company's (TTX) earnings. In 2022, the increase was the result of lower network fluidity which led to greater time-and-mileage expenses, increased automotive and intermodal equipment expenses, and higher short-term locomotive resource costs.\nFuel expense, which includes the cost of locomotive fuel as well as other fuel used in railway operations, decreased in 2023 but increased in 2022. The decrease in 2023 was due to lower locomotive fuel prices (down 20%), which decreased fuel expense by $275 million. The increase in 2022 was due to higher locomotive fuel prices (up 87%) which increased expenses by $634 million. Locomotive fuel consumption was nearly flat in 2023 and decreased 2% in 2022. We consumed 377 million gallons of diesel fuel in 2023, compared with 376 million gallons in 2022 and 384 million gallons in 2021.",
+          "rank": -10.190542339810944
+        },
+        {
+          "id": 2829,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 79,
+          "text": " expenses as a result of higher volumes. In 2023, the increase was due to increased intermodal equipment expenses, higher freight car lease costs, and decreased equity in TTX Company's (TTX) earnings.\nFuel expense, which includes the cost of locomotive fuel as well as other fuel used in railway operations, decreased in both 2024 and 2023. The decrease in both periods was due to lower locomotive fuel prices (down 15% in 2024 and 20% in 2023), which decreased fuel expense by $159 million and $275 million in 2024 and 2023, respectively. Locomotive fuel consumption was down in 2024 and nearly flat in 2023 compared to prior periods. We consumed 373 million gallons of diesel fuel in 2024, compared with 377 million gallons in 2023 and 376 million gallons in 2022.\nDepreciation expense increased in both periods compared to the prior years, reflecting reinvestment in our infrastructure, rolling stock, and technology.\nMaterials expense increased in both 2024 and 2023. The increase in 2024 was due to higher freight car repairs expense, partially offset by lower locomotive materials spending. The increase in 2023 was due to increased locomotive, freight car, and track materials costs.",
+          "rank": -9.857911387789661
+        },
+        {
+          "id": 2575,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 41,
+          "text": "ms including, but not limited to: the economy; demand for transportation services; business related to the energy sector, including crude oil, natural gas, and coal; fuel prices; and, fuel surcharges.\nThe state of capital markets could adversely affect our liquidity. We rely on the capital markets to provide some of our capital requirements, including the issuance of debt instruments and the sale of certain receivables. Significant instability or disruptions of the capital markets, including the credit markets, or deterioration of our financial position due to internal or external factors could restrict or eliminate our access to, and/or significantly increase the cost of, various financing sources, including bank credit facilities and issuance of corporate bonds. Instability or disruptions of the capital markets and deterioration of our financial position, alone or in combination, could also result in a reduction of our credit rating to below investment grade, which could prohibit or restrict us from accessing external sources of short- and long-term debt financing and/or significantly increase the associated costs.\nItem 1B. Unresolved Staff Comments\nNone.\nItem 1C. Cybersecurity\nCYBERSECURITY RISK MANAGEMENT AND STRATEGY\nProcess\nWe use a multi-layered defensive cybersecurity strategy based on the cyber security framework drafted by the NIST. The NIST CSF is a voluntary framework of best practices to identify, protect, detect, respond to, and recover from cybersecurity matters. Based on the NIST CSF, our processes to identify, assess, and manage material risks from cybersecurity threats includes the following:\nIdentify",
+          "rank": -9.003482987685018
+        },
+        {
+          "id": 2820,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 70,
+          "text": "early offset by lower fuel surcharge revenue and unfavorable mix. Increased volumes in automotive and agriculture, forest and consumer shipments were partially offset by decreased chemicals shipments.\nAgriculture, forest and consumer products revenues decreased slightly in 2024 but increased in 2023 compared with the prior years. In 2024, the decrease was the result of lower average revenue per unit driven by lower fuel surcharge revenue, partially offset by increased price, and increased volume. Increased volume in soybeans, corn, and feed were partially offset by lower volume in fertilizers and ethanol. Soybean volume increased due to spot opportunities. Increased corn and feed volumes were the result of customers shifting from truck to rail service to meet market demands. The decrease in fertilizer volume was driven by lower potash shipments due to customer operational issues and cost pressures. Ethanol volume declined primarily as a result of decreased demand. In 2023, higher revenues were the result of increased volume. Average revenue per unit was flat, the result of lower fuel surcharge revenue offset by pricing gains. Increases in ethanol and fertilizer shipments more than offset declines in shipments of wood chips and graphic paper. Increased market demand led to volume gains in ethanol and fertilizer. Volume declines in wood chips were due to customer mill closures, while lower market demand led to the decline in graphic paper.",
+          "rank": -8.393762122894891
+        },
+        {
+          "id": 2819,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 69,
+          "text": "he revenue change by major commodity group.\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n| |  2024 vs. 2023 | | 2023 vs. 2022\n| | Increase (Decrease) | | Increase (Decrease)\n| | ($ in millions)\n| | Merchandise | | Intermodal | | Coal | | Merchandise | | Intermodal | | Coal\n| | | | | | | | | | | |\n| Volume | $ | 64  | | | $ | 231  | | | $ | 19  | | | $ | 26  | | | $ | (85) | | | $ | (19) |\n| Fuel surcharge | | | | | | | | | | |\n| revenue | (131) | | | (101) | | | (29) | | | (119) | | | (208) | | | (23) |\n| Rate, mix and | | | | | | | | | | |\n| other | 184  | | | (178) | | | (92) | | | 115  | | | (298) | | | 22  |\n| | | | | | | | | | | |\n| Total | $ | 117  | | | $ | (48) | | | $ | (102) | | | $ | 22  | | | $ | (591) | | | $ | (20) |\nApproximately 95% of our revenue base is covered by contracts that include negotiated fuel surcharges. Fuel surcharge revenues totaled $962 million, $1.2 billion, and $1.6 billion in 2024, 2023, and 2022, respectively. The decline in fuel surcharge revenues in each period was primarily driven by fluctuations in fuel commodity prices.\nFor 2025, we expect that revenue will increase driven by higher volumes.\nMERCHANDISE revenues increased in both 2024 and 2023 compared with the prior years. In 2024, revenues rose as volume was higher for all commodity groups and pricing gains more than offset lower fuel surcharge revenue. In 2023, revenues were slightly higher as pricing and volume gains were nearly offset by lower fuel surcharge revenue and unfavorable mix. Increased volumes in automotive and agriculture, forest and consumer shipments were partially offset by decreased chemicals shipments.",
+          "rank": -7.893686439023038
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.03840490000038699
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4831,
+    "completion_tokens": 3993,
+    "total_tokens": 8824
+  },
+  "elapsed_seconds": 71.00719949999984,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

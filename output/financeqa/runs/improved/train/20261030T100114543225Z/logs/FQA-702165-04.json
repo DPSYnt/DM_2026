@@ -1,0 +1,97 @@
+{
+  "question_id": "FQA-702165-04",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "traffic volumes",
+        "limit": 10
+      },
+      "result": [
+        {
+          "id": 2812,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 62,
+          "text": "were slightly lower as decreased fuel surcharge revenue, an adverse mix of traffic, and decreased pricing were nearly offset by increased volumes. Our railway operating ratio improved to 66.4 percent.\nIncome from railway operations, net income and diluted earnings per share declined in 2023 compared to 2022, driven by expenses incurred with our response efforts to the Incident, lower railway operating revenues, and higher\nK25\nnon-Incident-related railway operating expenses. Railway operating revenues declined 5% due to lower average revenue per unit, the result of lower fuel surcharge revenue and decreased intermodal storage service revenues partially offset by favorable pricing and mix. Additionally, lower volumes contributed to the decline in revenues. Net expenses associated with the Incident for the year 2023 were $1.1 billion. In addition to costs resulting from the Incident, railway operating expenses increased due to inflationary pressures, investments in operational resiliency, and higher service-related costs, offset partially by lower fuel prices. The decline in net income and diluted earnings per share also reflects the absence of a prior year $136 million deferred tax benefit, a result of an enactment of a change in the corporate income tax rate in the Commonwealth of Pennsylvania in 2022. Railway operating ratio deteriorated to 76.5 percent.",
+          "rank": -11.998831126488053
+        },
+        {
+          "id": 2600,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 66,
+          "text": "% change) |\n| | | | | | | | | | |\n| Domestic | 2,371.6  | | | 2,573.6  | | | 2,630.6  | | | (8  | %) | | (2  | %) |\n| International | 1,450.8  | | | 1,339.5  | | | 1,473.5  | | | 8  | % | | (9  | %) |\n| | | | | | | | | | |\n| Total | 3,822.4  | | | 3,913.1  | | | 4,104.1  | | | (2  | %) | | (5  | %) |\nDomestic volume decreased in both 2023 and 2022 compared with the prior years. In 2023, volume declined due to a decrease in freight demand as a result of reduced consumer consumption combined with high inventories, and increased truck competition. In 2022, volume declined due to service disruptions, terminal congestion, strong over-the-road competition, and increased truck availability.\nInternational volume increased in 2023 but decreased in 2022. The increase in 2023 was driven by ocean carriers favoring inland point intermodal traffic, partially offset by a decrease in imports. The decline in 2022 was the result of supply chain constraints, chassis shortages, and excess retail inventory.\nK28\nCOAL revenues decreased in 2023 but increased in 2022 compared with the prior years. The decrease in 2023 was a result of decreased volumes. Average revenue per unit was flat as lower fuel surcharge revenue and pricing declines were offset by positive mix. The increase in 2022 was due to higher average revenue per unit, driven by pricing gains and higher fuel surcharge revenue, and increased volumes.\nAs shown in the following table, total tonnage decreased in 2023 but increased 2022.\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n|   | | | | | | | 2023 | | 2022 |\n| | 2023 | | 2022 | | 2021 | | vs. 2022 | | vs. 2021 |\n|   | (tons in thousands) | | (% change) |\n| | | | | | | | | | |\n| Utility | 30,419  | | | 35,705  | | | 33,169  | | | (15  | %) | | 8  | % |",
+          "rank": -11.38651125393028
+        },
+        {
+          "id": 2788,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 38,
+          "text": "cal suppliers from working. To the extent such diseases adversely affect our business and financial results, they may also have the effect of heightening many of the other risks described in the risk factors included herein or may affect our operating and financial results in a manner that is not presently known to us.\nOur business is capital intensive, and we must make capital decisions based upon expectations of future usage of our assets. We make significant investments in our railroad infrastructure, including railroad property, track infrastructure, locomotives, freight cars, intermodal equipment, technology, and other assets to support our network, much of which is costly and requires significant capital outlay. The amount and timing of capital investments depend on various factors, including expectations of future carload traffic. In many cases, we must make advance commitments to purchase or modify equipment prior to such equipment being needed. As a result, we must predict volume levels and other requirements and make commitments based on those projections. A significant variance in our expectations or projections could result in too much or too little equipment relative to our actual needs and volumes, thereby negatively impacting our operations or financial results.\nTECHNOLOGY RISKS",
+          "rank": -10.528064825752342
+        },
+        {
+          "id": 2811,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 61,
+          "text": "both of which improved on a year-over-year basis. We remain committed to being a safe, productive, resilient, and efficient railroad with industry-competitive margins.\nSUMMARIZED RESULTS OF OPERATIONS\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n| | | | | | | | 2024 | | 2023 |\n| | 2024 | | 2023 | | 2022 | | vs. 2023 | | vs. 2022 |\n|   | ($ in millions, except per share amounts) | | (% change) |\n| | | | | | | | | | |\n| Railway operating revenues | $ | 12,123  | | | $ | 12,156  | | | $ | 12,745  | | | —  | % | | (5  | %) |\n| Railway operating expenses | $ | 8,052  | | | $ | 9,305  | | | $ | 7,936  | | | (13  | %) | | 17  | % |\n| Income from railway operations | $ | 4,071  | | | $ | 2,851  | | | $ | 4,809  | | | 43  | % | | (41  | %) |\n| Net income | $ | 2,622  | | | $ | 1,827  | | | $ | 3,270  | | | 44  | % | | (44  | %) |\n| Diluted earnings per share | $ | 11.57  | | | $ | 8.02  | | | $ | 13.88  | | | 44  | % | | (42  | %) |\n| Railway operating ratio (percent) | 66.4  | | | 76.5  | | | 62.3  | | | (13  | %) | | 23  | % |\nIncome from railway operations, net income and diluted earnings per share increased in 2024 compared to 2023, primarily as a result of lower railway operating expenses. The reduction in our operating expenses includes lower net expenses related to the Eastern Ohio Incident and $433 million of gains on the sale of railway lines. Railway operating revenues were slightly lower as decreased fuel surcharge revenue, an adverse mix of traffic, and decreased pricing were nearly offset by increased volumes. Our railway operating ratio improved to 66.4 percent.",
+          "rank": -10.489180804852694
+        },
+        {
+          "id": 2574,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 40,
+          "text": "ons, caps, taxes, or other legislative or regulatory controls on GHG emissions, including diesel exhaust, could significantly increase our operating costs and decrease the amount of traffic we handle.\nIn addition, legislation and regulation related to climate change or GHG emissions could negatively affect the markets we serve and our customers. Even without legislation or regulation, government incentives and adverse publicity relating to climate change or GHG emissions could negatively affect the markets for certain of the commodities we carry, or our customers that use commodities we carry to produce energy (including coal), use significant amounts of energy in producing or delivering the commodities we carry, or manufacture or produce goods that consume significant amounts of energy associated with GHG emissions.\nK16\nMACROECONOMIC AND MARKET RISKS\nWe may be negatively impacted by changes in general economic conditions. Negative changes in domestic and global economic conditions, including reduced import and export volumes, could affect the producers and consumers of the freight we carry. Economic conditions could also result in bankruptcies of one or more large customers.\nWe may be negatively affected by energy prices. Volatility in energy prices could have a significant effect on a variety of items including, but not limited to: the economy; demand for transportation services; business related to the energy sector, including crude oil, natural gas, and coal; fuel prices; and, fuel surcharges.",
+          "rank": -10.008628632381058
+        },
+        {
+          "id": 2824,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 74,
+          "text": "| | 2024 | | 2023 | | 2022 | | vs. 2023 | | vs. 2022 |\n|   | (units in thousands) | | (% change) |\n| | | | | | | | | | |\n| Domestic | 2,500.0  | | | 2,371.6  | | | 2,573.6  | | | 5  | % | | (8  | %) |\n| International | 1,607.7  | | | 1,450.8  | | | 1,339.5  | | | 11  | % | | 8  | % |\n| | | | | | | | | | |\n| Total | 4,107.7  | | | 3,822.4  | | | 3,913.1  | | | 7  | % | | (2  | %) |\nDomestic volume increased in 2024 but decreased in 2023 compared with the prior years. In 2024, volume increased due to growth in new and existing customers and improved service, partially offset by reduced demand for premium shipments. In 2023, volume declined due to a decrease in freight demand as a result of reduced consumer consumption combined with high inventories, and increased truck competition.\nInternational volume increased in both 2024 and 2023. The increase in 2024 was driven by increased demand, growth in existing customers, and increased movements of empty containers. The increase in 2023 was driven by ocean carriers favoring inland point intermodal traffic, partially offset by a decrease in imports.\nK30\nCOAL revenues decreased in 2024 and 2023 compared with the prior years. The decrease in 2024 was a result of lower average revenue per unit, driven by decreased pricing and lower fuel surcharge revenue, partially offset by positive mix and increased volume. The decrease in 2023 was a result of decreased volumes. Average revenue per unit was flat as lower fuel surcharge revenue and pricing declines were offset by positive mix.\nAs shown in the following table, total tonnage increased in 2024 but decreased in 2023 compared to prior years.\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n|   | | | | | | | 2024 | | 2023 |",
+          "rank": -9.586331551412645
+        },
+        {
+          "id": 2595,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 61,
+          "text": " | | | |\n| other | 115  | | | (298) | | | 22  | | | 303  | | | 248  | | | 291  |\n| | | | | | | | | | | |\n| Total | $ | 22  | | | $ | (591) | | | $ | (20) | | | $ | 662  | | | $ | 518  | | | $ | 423  |\nApproximately 95% of our revenue base is covered by contracts that include negotiated fuel surcharges. Fuel surcharge revenues totaled $1.2 billion, $1.6 billion, and $622 million in 2023, 2022, and 2021, respectively. The change in fuel surcharge revenues in each period was primarily driven by fluctuations in fuel commodity prices.\nFor 2024, we expect that revenue will increase modestly driven by higher volumes.\nMERCHANDISE revenues increased in both 2023 and 2022 compared with the prior years. In 2023, revenues were slightly higher as pricing and volume gains were nearly offset by lower fuel surcharge revenue and unfavorable mix. Increased volumes in automotive and agriculture, forest and consumer shipments were partially offset by decreased chemicals shipments. In 2022, revenues rose due to higher average revenue per unit, driven by higher fuel surcharge revenue and increased pricing, partially offset by lower volume. Decreased volumes in metal and construction and automotive shipments more than offset higher chemical shipments.",
+          "rank": -7.63919506844678
+        },
+        {
+          "id": 2596,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 62,
+          "text": " higher fuel surcharge revenue and increased pricing, partially offset by lower volume. Decreased volumes in metal and construction and automotive shipments more than offset higher chemical shipments.\nAgriculture, forest and consumer products revenues increased in both 2023 and 2022 compared with the prior years. In 2023, the rise was the result of increased volume. Average revenue per unit was flat, the result of lower fuel surcharge revenue offset by pricing gains. Increases in ethanol and fertilizer shipments more than offset declines in shipments of wood chips and graphic paper. Increased market demand led to volume gains in ethanol and fertilizer. Volume declines in wood chips were due to customer mill closures, while lower market demand led to the decline in graphic paper. In 2022, the rise was the result of increased average revenue per unit, the result of higher fuel surcharge revenue and pricing gains, while volumes were nearly flat. Declines in pulpboard, fertilizer, and pulp, were offset by increases in soybeans, feed, and corn. Pulpboard and pulp shipments declined due to decreased demand, equipment availability, service disruptions, and production down time. Lower fertilizer shipments were driven by high fertilizer prices causing customers to draw down on existing inventories or delay purchases as well as production disruptions. Soybean volumes were higher due to increased opportunity for exports. Feed shipments were higher due to increased customer demand. Increased corn shipments were due to improved equipment cycle times.",
+          "rank": -7.188980272045793
+        },
+        {
+          "id": 2762,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 12,
+          "text": "| | 2022 | | 2021 | | 2020\n| Track miles of rail installed | 559  | | | 584  | | | 541  | | | 458  | | | 418  |\n| Miles of track surfaced | 3,957  | | | 4,013  | | | 4,155  | | | 4,225  | | | 4,785  |\n| Crossties installed (millions) | 2.1  | | | 2.1  | | | 2.2  | | | 2.0  | | | 1.8  |\nTraffic Control – Of the 16,200 route miles we dispatch, 11,300 miles are equipped with signalization. This includes 8,500 miles governed by Centralized Traffic Control (CTC) and 2,800 miles utilizing Automatic Block Signals.  Within the 8,500 CTC miles, 7,600 miles are controlled wirelessly through our data radio network and other infrastructure.\nENVIRONMENTAL MATTERS – Compliance with laws and regulations relating to the protection of the environment is one of our principal goals.  With the exception of our response to the Eastern Ohio Incident (the “Incident” as defined in Note 18) such compliance has not had a material effect on our financial position, results of operations, or liquidity. For further information on the Incident and environmental matters, see Note 18 in Item 8 “Notes to Consolidated Financial Statements.”\nHUMAN CAPITAL MANAGEMENT\nWorkforce – We employed an average of 20,200 employees during 2024 and 19,600 employees at the end of 2024. Approximately 80% of our railroad employees are covered by collective bargaining agreements with various labor unions and referred to as “craft” employees. See the discussion of “Labor Agreements” in Item 7 “Management’s Discussion and Analysis of Financial Condition and Results of Operations.”  The remainder of our workforce is composed of management employees.",
+          "rank": -7.1358687547705495
+        },
+        {
+          "id": 2546,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 12,
+          "text": "| | 2021 | | 2020 | | 2019\n| Track miles of rail installed | 584  | | | 541  | | | 458  | | | 418  | | | 449  |\n| Miles of track surfaced | 4,013  | | | 4,155  | | | 4,225  | | | 4,785  | | | 5,012  |\n| Crossties installed (millions) | 2.1  | | | 2.2  | | | 2.0  | | | 1.8  | | | 2.4  |\nTraffic Control – Of the 16,200 route miles we dispatch, 11,300 miles incorporate signalization. This includes 8,500 miles governed by centralized traffic control (CTC) and 2,800 miles utilizing automatic block signals.  Within the 8,500 miles of CTC, 7,600 miles are controlled by data radio systems originating from 355 base station radio sites.\nENVIRONMENTAL MATTERS – Compliance with federal, state, and local laws and regulations relating to the protection of the environment is one of our principal goals.  With the exception of our response to the Eastern Ohio Incident (the “Incident” as defined in Note 17) such compliance has not had a material effect on our financial position, results of operations, liquidity, or competitive position. For further information on the Incident and environmental matters, see Note 17 in Item 8 “Notes to Consolidated Financial Statements.”\nHUMAN CAPITAL MANAGEMENT\nWorkforce – We employed an average of 20,300 employees during 2023, and 20,700 employees at the end of 2023. Approximately 80% of our railroad employees are covered by collective bargaining agreements with various labor unions, and referred to as “craft” employees. See the discussion of “Labor Agreements” in Item 7 “Management’s Discussion and Analysis of Financial Condition and Results of Operations.”  The remainder of our workforce is composed of management employees.",
+          "rank": -7.077665091216402
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.008401999999477994
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 7461,
+    "completion_tokens": 5340,
+    "total_tokens": 12801
+  },
+  "elapsed_seconds": 90.78843369999959,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

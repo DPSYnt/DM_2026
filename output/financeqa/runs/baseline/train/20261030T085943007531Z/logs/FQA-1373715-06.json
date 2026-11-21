@@ -1,0 +1,144 @@
+{
+  "question_id": "FQA-1373715-06",
+  "events": [
+    {
+      "round": 1,
+      "tool": "discover_facts",
+      "arguments": {
+        "query": "debt levels and structure",
+        "limit": 10
+      },
+      "result": [
+        {
+          "fact_name": "AvailableForSaleSecuritiesDebtSecurities",
+          "unit": "USD",
+          "records": 65,
+          "first_end": "2013-06-30",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+          "unit": "USD",
+          "records": 60,
+          "first_end": "2017-03-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "AvailableForSaleSecuritiesDebtSecuritiesNoncurrent",
+          "unit": "USD",
+          "records": 60,
+          "first_end": "2017-03-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "AvailableForSaleDebtSecuritiesAccumulatedGrossUnrealizedGainBeforeTax",
+          "unit": "USD",
+          "records": 58,
+          "first_end": "2017-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "AvailableForSaleDebtSecuritiesAccumulatedGrossUnrealizedLossBeforeTax",
+          "unit": "USD",
+          "records": 58,
+          "first_end": "2017-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "AvailableForSaleDebtSecuritiesAmortizedCostBasis",
+          "unit": "USD",
+          "records": 58,
+          "first_end": "2017-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "DebtSecuritiesAvailableForSaleUnrealizedLossPosition",
+          "unit": "USD",
+          "records": 55,
+          "first_end": "2017-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "AmortizationOfDebtDiscountPremium",
+          "unit": "USD",
+          "records": 47,
+          "first_end": "2010-06-30",
+          "last_end": "2017-03-31"
+        },
+        {
+          "fact_name": "ConvertibleDebt",
+          "unit": "USD",
+          "records": 44,
+          "first_end": "2012-12-31",
+          "last_end": "2019-12-31"
+        },
+        {
+          "fact_name": "DebtInstrumentFaceAmount",
+          "unit": "USD",
+          "records": 39,
+          "first_end": "2013-11-01",
+          "last_end": "2017-03-31"
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.028744199999891862
+    },
+    {
+      "round": 2,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "debt levels and structure",
+        "limit": 5
+      },
+      "result": [
+        {
+          "id": 590,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 190,
+          "text": " | 2,078  |\n| Mortgage-backed and asset-backed securities | 102  | | | —  | | | (16) | | | 86  |\n| Total available-for-sale debt securities | $ | 6,205  | | | $ | 13  | | | $ | (35) | | | $ | 6,183  |\nAs of December 31, 2024, the contractual maturities of our available-for-sale debt securities, excluding those securities classified within cash and cash equivalents on the consolidated balance sheet and mortgage-backed and asset-backed securities that do not have a single maturity, did not exceed 37 months. The fair values of available-for-sale debt securities, by remaining contractual maturity, are as follows (in millions):\n| | | | | |\n| | December 31, 2024\n| Due within 1 year | $ | 3,458  |\n| Due in 1 year through 5 years | 4,025  |\n| Instruments not due in single maturity | 86  |\n| Total | $ | 7,569  |\nAs of December 31, 2024, unrealized losses of $18 million from available-for-sale debt securities are from securities in a continuous unrealized loss position greater than 12 months. As of December 31, 2024, the fair value of available-for-sale debt securities in a continuous unrealized loss position totaled $2,419 million, the majority of which has been in a continuous unrealized loss position for less than 12 months. As of December 31, 2023, the fair value of available-for-sale debt securities in a continuous unrealized loss position totaled $3,731 million and unrealized losses of $26 million from available-for-sale debt securities are from securities in a continuous unrealized loss position greater than 12 months.\n69\nTable of Contents",
+          "rank": -4.993318776119286
+        },
+        {
+          "id": 589,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 189,
+          "text": "| | | | | | | | | | | | |\n|   | December 31, 2024\n| | Amortized\nCost | | Gross\nUnrealized\nGains | | Gross\nUnrealized\nLosses | | Estimated\nFair Value\n|\nAvailable-for-sale debt securities:\n| | | | | | |\n| Commercial paper | $ | 336  | | | $ | —  | | | $ | —  | | | $ | 336  |\n| Corporate notes and bonds | 4,966  | | | 15  | | | (5) | | | 4,976  |\n| Certificates of deposit | 67  | | | —  | | | —  | | | 67  |\n| U.S. government and agency securities | 2,103  | | | 3  | | | (2) | | | 2,104  |\n| Mortgage-backed and asset-backed securities | 104  | | | —  | | | (18) | | | 86  |\n|\nTotal available-for-sale debt securities\n| $ | 7,576  | | | $ | 18  | | | $ | (25) | | | $ | 7,569  |\n| | | | | | | | | | | | | | | | | | | | | | | |\n| | December 31, 2023\n| | Amortized\nCost | | Gross\nUnrealized\nGains | | Gross\nUnrealized\nLosses | | Estimated\nFair Value\n| Available-for-sale debt securities: | | | | | | |\n| Commercial paper | $ | 349  | | | $ | —  | | | $ | —  | | | $ | 349  |\n| Corporate notes and bonds | 3,579  | | | 10  | | | (13) | | | 3,576  |\n| Certificates of deposit | 94  | | | —  | | | —  | | | 94  |\n| U.S. government and agency securities | 2,081  | | | 3  | | | (6) | | | 2,078  |\n| Mortgage-backed and asset-backed securities | 102  | | | —  | | | (16) | | | 86  |\n| Total available-for-sale debt securities | $ | 6,205  | | | $ | 13  | | | $ | (35) | | | $ | 6,183  |",
+          "rank": -4.8416164758342966
+        },
+        {
+          "id": 490,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 90,
+          "text": "and disruption. Furthermore, inflation rates in the U.S. and other key markets have recently increased to levels not seen in decades resulting in federal action to increase interest rates, affecting capital markets. Such economic volatility could adversely affect our business, financial condition, results of operations and cash flows, and future market disruptions could negatively impact us. These unfavorable economic conditions could increase our operating costs and, because our typical contracts with customers lock in our price for a few years, our profitability could be negatively affected. Geopolitical destabilization and warfare have impacted and may continue to impact global currency exchange rates, commodity prices, energy markets, trade and movement of resources, which may adversely affect the buying power of our customers, our access to and cost of resources from our suppliers, and ability to operate or grow our business. In addition, from time to time, the U.S. and other key international economies have been impacted and may continue to be impacted by geopolitical and economic instability, high levels of credit defaults, international trade disputes, changes in demand for various goods and services, high levels of persistent unemployment, wage and income stagnation, restricted credit, poor liquidity, reduced corporate profitability, volatility in credit, equity and foreign exchange markets, inflation, bankruptcies, international trade agreements, export controls, economic and trade sanctions, health crises and overall economic uncertainty. These conditions can arise suddenly and affect the rate of digital transformation spending and could adversely affect our customers’ or prospective customers’ ability or willingness to purchase our services, delay purchasing",
+          "rank": -4.742919139937027
+        },
+        {
+          "id": 601,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 201,
+          "text": "ment. The estimated fair value of the 2030 Notes based on the closing trading price per $100, was $1,247 million and $1,236 million at December 31, 2024 and December 31, 2023, respectively.\n2030 Notes\nIn August 2020, we issued 1.40% fixed rate ten-year notes with an aggregate principal amount of $1.5 billion due on September 1, 2030 (the “2030 Notes”). The 2030 Notes were issued at 99.63% of principal and we incurred $13 million for debt issuance costs. The effective interest rate for the 2030 Notes was 1.53% and included interest payable, amortization of debt issuance cost and amortization of debt discount. Interest is payable semi-annually in arrears on March 1 and September 1 of each year, beginning on March 1, 2021, and the entire outstanding principal amount is due at maturity on September 1, 2030. The 2030 Notes are unsecured obligations and the indentures governing the 2030 Notes contain customary events of default and covenants that, among others and subject to exceptions, restrict our ability to incur or guarantee debt secured by liens on specified assets or enter into sale and lease-back transactions with respect to specified properties.\n2022 Notes, Note Hedge and Warrants\nIn May and June 2017, we issued an aggregate of $782.5 million of 0% convertible senior notes (the “2022 Notes”), which were converted prior to or settled on June 1, 2022, in accordance with their terms.",
+          "rank": -4.491904495603546
+        },
+        {
+          "id": 551,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 151,
+          "text": "tical 100 basis point increase in interest rates would have resulted in an approximate $60 million decline of the fair value of our available-for-sale debt securities.\n52\nTable of Contents\nMarket Risk\nIn August 2020, we issued 1.40% fixed rate ten-year notes with an aggregate principal amount of $1.5 billion due on September 1, 2030. The 2030 Notes were issued at 99.63% of principal and we incurred approximately $13 million of debt issuance costs. Interest is payable semi-annually in arrears on March 1 and September 1 of each year, beginning on March 1, 2021, and the entire outstanding principal amount is due at maturity on September 1, 2030. The 2030 Notes are unsecured obligations and the indentures governing the 2030 Notes contain customary events of default and covenants that, among others and subject to exceptions, restrict our ability to incur or guarantee debt secured by liens on specified assets or enter into sale and lease-back transactions with respect to specified properties.\nWe hold cash balances with multiple financial institutions in various countries and these balances routinely exceed deposit insurance limits.",
+          "rank": -4.377138288134612
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.039860099999714294
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6590,
+    "completion_tokens": 4394,
+    "total_tokens": 10984
+  },
+  "elapsed_seconds": 89.4626446000002,
+  "rounds": 3,
+  "tool_calls": 2,
+  "status": "completed",
+  "answer_origin": "model"
+}

@@ -1,0 +1,2 @@
+{"question_id": "FQA-1640147-01", "timestamp": "2026-10-29T16:10:09.559421+00:00", "type": "model_request", "round": 1, "messages": 2}
+{"question_id": "FQA-1640147-01", "timestamp": "2026-10-29T16:10:35.428626+00:00", "type": "model_response", "round": 1, "usage": {"prompt_tokens": 1229, "completion_tokens": 2048, "total_tokens": 3277}, "timings": {"total_duration": 25838149700, "load_duration": 10585900, "prompt_eval_duration": 327608000, "eval_duration": 25193340000}, "elapsed_seconds": 25.868383300003188, "tool_names": [], "answer_characters": 0}

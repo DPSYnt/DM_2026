@@ -1,0 +1,53 @@
+{
+  "split": "train",
+  "source_question_count": 37,
+  "subset_evaluation": true,
+  "mode": "judge_api",
+  "model_calls": 2,
+  "judge_model": "finance-qwen3:4b",
+  "expected_questions": 2,
+  "missing_predictions": 0,
+  "empty_answers": 0,
+  "correct_info": 0,
+  "incorrect_info": 0,
+  "insufficient_info": 0,
+  "api_failed": 2,
+  "evaluation_complete": false,
+  "support_percentage": 0.0,
+  "incorrect_percentage": 0.0,
+  "insufficient_percentage": 0.0,
+  "api_failed_percentage": 100.0,
+  "results": [
+    {
+      "question_id": "FQA-1640147-01",
+      "company_cik": "1640147",
+      "status": "JUDGE_ERROR",
+      "context_quality": "API_FAILED",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "question_id": "FQA-1640147-02",
+      "company_cik": "1640147",
+      "status": "JUDGE_ERROR",
+      "context_quality": "API_FAILED",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    }
+  ],
+  "per_company": {
+    "1640147": {
+      "expected_questions": 2,
+      "missing_predictions": 0,
+      "empty_answers": 0,
+      "correct_info": 0,
+      "incorrect_info": 0,
+      "insufficient_info": 0,
+      "api_failed": 2,
+      "evaluation_complete": false,
+      "support_percentage": 0.0,
+      "incorrect_percentage": 0.0,
+      "insufficient_percentage": 0.0,
+      "api_failed_percentage": 100.0
+    }
+  },
+  "average_support_percentage": 0.0
+}

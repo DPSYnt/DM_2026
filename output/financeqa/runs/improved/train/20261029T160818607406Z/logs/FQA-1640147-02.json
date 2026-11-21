@@ -1,0 +1,26 @@
+{
+  "question_id": "FQA-1640147-02",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "geographic footprint",
+        "limit": 5,
+        "source": "annual"
+      },
+      "result": [],
+      "ok": true,
+      "elapsed_seconds": 0.0007326000049943104
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2234,
+    "completion_tokens": 2914,
+    "total_tokens": 5148
+  },
+  "elapsed_seconds": 35.311277400003746,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed"
+}

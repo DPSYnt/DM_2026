@@ -1,0 +1,109 @@
+{
+  "question_id": "FQA-1682852-09",
+  "events": [
+    {
+      "round": 1,
+      "tool": "discover_facts",
+      "arguments": {
+        "query": "interest rate risk investment portfolio",
+        "limit": 5
+      },
+      "result": [
+        {
+          "fact_name": "InvestmentIncomeInterest",
+          "unit": "USD",
+          "records": 87,
+          "first_end": "2016-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "InvestmentIncomeNetAmortizationOfDiscountAndPremium",
+          "unit": "USD",
+          "records": 61,
+          "first_end": "2016-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+          "unit": "USD",
+          "records": 58,
+          "first_end": "2017-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+          "unit": "USD",
+          "records": 52,
+          "first_end": "2019-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "InterestReceivableCurrent",
+          "unit": "USD",
+          "records": 48,
+          "first_end": "2017-12-31",
+          "last_end": "2025-06-30"
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.03836249999949359
+    },
+    {
+      "round": 2,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "interest rate risk investment portfolio",
+        "limit": 5
+      },
+      "result": [
+        {
+          "id": 2180,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 344,
+          "text": "hat were material or reasonably likely to become material to our financial condition or results of operations.\n95\nItem 7A. Quantitative and Qualitative Disclosures about Market Risk\nInterest Rate Risk\nAs of December 31, 2024 and 2023, we had cash, cash equivalents, restricted cash, and investments in marketable securities of $9.5 billion and $13.3 billion, respectively. Our investment portfolio comprises money market funds and marketable debt securities (including U.S. Treasury securities, debt securities of U.S. government agencies and corporate entities, and commercial paper), which are classified as available-for-sale securities. Our primary investment objectives are the preservation of capital and the maintenance of liquidity, and our investment policy defines allowable investments based on quality of the institutions and financial instruments designed to minimize risk exposure. Our exposure to interest rate sensitivity is affected by changes in the general level of U.S. interest rates.\nOur marketable securities are subject to interest rate risk and will fall in value if market interest rates increase. Due to the short-term maturities and low risk profiles of our investments, we do not anticipate a significant exposure to interest rate risk. If market interest rates were to increase immediately and uniformly by one percentage point from levels at December 31, 2024, the net fair value of our marketable securities would decrease by approximately $53 million.\nForeign Currency Risk",
+          "rank": -18.534038230796074
+        },
+        {
+          "id": 1720,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 342,
+          "text": " assuming we would not cancel these agreements. The actual amounts we pay in the future to the vendors under such agreements may differ from the cancelable open purchase order amounts of $3.0 billion.\nIn addition to the above obligations, we enter into a variety of agreements and financial commitments in the normal course of business. The terms generally allow us the option to cancel, reschedule, and adjust our requirements based on our business needs, prior to the delivery of goods or performance of services. It is not possible to predict the maximum potential amount of future payments under these agreements due to the conditional nature of our obligations and the unique facts and circumstances involved in each particular agreement.\nAs of December 31, 2023, we did not have any off-balance sheet arrangements that were material or reasonably likely to become material to our financial condition or results of operations.\n98\nItem 7A. Quantitative and Qualitative Disclosures about Market Risk\nInterest Rate Risk\nAs of December 31, 2023 and 2022, we had cash, cash equivalents, restricted cash, and investments in marketable securities of $13.3 billion and $18.2 billion, respectively. Our investment portfolio comprises money market funds and marketable debt securities (including U.S. Treasury securities, debt securities of U.S. government agencies and corporate entities, and commercial paper), which are classified as available-for-sale securities. Our primary investment objectives are the preservation of capital and the maintenance of liquidity, and our investment policy defines allowable investments based on quality of the institutions and financial instruments designed to minimize risk exposure. Our exposure to interest rate sensitivity is affected by changes in the general le",
+          "rank": -15.42696215107468
+        },
+        {
+          "id": 2075,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 239,
+          "text": "and elsewhere in this Annual Report on Form 10-K.\nThe investment of our cash, cash equivalents and investments is subject to risks which may cause losses and affect the liquidity of these investments.\nAs of December 31, 2024, we had approximately $9.5 billion in cash, cash equivalents and investments, which are subject to general credit, liquidity, market, inflation and interest rate risks. We may realize losses in the fair value of these investments. In addition, if our investments cease paying or reduce the amount of interest paid to us, our interest income would suffer. These and other market risks associated with our investment portfolio may adversely affect our results of operations, liquidity and financial condition.\nRisks related to our business and operations\nWe may encounter difficulties in managing the development and expansion of our company.\nWe have expanded our scope of operations and number of employees rapidly over the last several years and we must continue to implement and improve our managerial, operational and financial systems. Our management may need to divert significant attention away from our day-to-day activities to manage these development activities.",
+          "rank": -13.554285941419883
+        },
+        {
+          "id": 1620,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 242,
+          "text": "and elsewhere in this Annual Report on Form 10-K.\nThe investment of our cash, cash equivalents and investments is subject to risks which may cause losses and affect the liquidity of these investments.\nAs of December 31, 2023, we had approximately $13.3 billion in cash, cash equivalents and investments, which are subject to general credit, liquidity, market, inflation and interest rate risks. We may realize losses in the fair value of these investments. In addition, if our investments cease paying or reduce the amount of interest paid to us, our interest income would suffer. These and other market risks associated with our investment portfolio may adversely affect our results of operations, liquidity and financial condition.\nRisks related to our business and operations\nWe may encounter difficulties in managing the development and expansion of our company.\nAs of December 31, 2023, we had approximately 5,600 full-time employees in 19 countries, and we may increase our number of employees and the scope of our operations. To manage this global expansion, we must continue to implement and improve our managerial, operational and financial systems, expand our facilities and recruit and train qualified personnel. Our management may need to divert significant attention away from our day-to-day activities to manage these development activities.",
+          "rank": -13.05678122825854
+        },
+        {
+          "id": 1721,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 343,
+          "text": "owable investments based on quality of the institutions and financial instruments designed to minimize risk exposure. Our exposure to interest rate sensitivity is affected by changes in the general level of U.S. interest rates.\nOur marketable securities are subject to interest rate risk and will fall in value if market interest rates increase. Due to the short-term maturities and low risk profiles of our investments, we do not anticipate a significant exposure to interest rate risk. If market interest rates were to increase immediately and uniformly by one percentage point from levels at December 31, 2023, the net fair value of our marketable securities would decrease by approximately $83 million.\nForeign Currency Risk\nWe transact business in various foreign currencies and have international sales and expenses denominated in foreign currencies. Therefore, we are exposed to certain risks arising from both our business operations and economic conditions. For the year ended December 31, 2023, our revenue generating activities and operations continued to be primarily denominated in U.S. dollars. However, we maintained a significant exposure to foreign currency risk, particularly in the Euro, Japanese Yen and Swiss Franc markets, Our significant foreign currency revenue exposure was the equivalent of $1.4 billion in Japanese Yen and $518 million in Euros for 2023. As we pursue our international expansion strategy, our results of operations and cash flows remain subject to fluctuations in foreign currency exchange rates. To manage the exposure to foreign currency exchange rate fluctuations, we have implemented cash flow hedging and balance sheet hedging programs.\nCash Flow Hedging Activities",
+          "rank": -10.317984769712679
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.0716549999997369
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5411,
+    "completion_tokens": 3782,
+    "total_tokens": 9193
+  },
+  "elapsed_seconds": 75.05711869999959,
+  "rounds": 3,
+  "tool_calls": 2,
+  "status": "completed",
+  "answer_origin": "model"
+}

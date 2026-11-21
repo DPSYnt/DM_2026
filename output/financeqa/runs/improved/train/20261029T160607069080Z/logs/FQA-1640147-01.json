@@ -1,0 +1,26 @@
+{
+  "question_id": "FQA-1640147-01",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "strategic initiative",
+        "limit": 5,
+        "source": "annual"
+      },
+      "result": [],
+      "ok": true,
+      "elapsed_seconds": 0.13482269999803975
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3296,
+    "completion_tokens": 2595,
+    "total_tokens": 5891
+  },
+  "elapsed_seconds": 40.081546000001254,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed"
+}

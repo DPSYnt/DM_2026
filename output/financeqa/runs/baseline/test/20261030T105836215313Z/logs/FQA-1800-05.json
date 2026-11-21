@@ -1,0 +1,62 @@
+{
+  "question_id": "FQA-1800-05",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "limit": 5,
+        "query": "acquisitions risks dispositions risks strategic alliances risks"
+      },
+      "result": [
+        {
+          "id": 2322,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 29,
+          "text": "dversely affected by any of these risks.\nBusiness and Operational Risks\nDisruptions to Abbott’s global supply chain, which is large and complex, could negatively affect Abbott’s results of operations.\nAbbott’s operations and performance depend on its ability to manage its large and complex global supply chain. While Abbott has taken and will continue to take actions to mitigate the risks of disruptions to its global supply chain, disruptions to it could negatively affect Abbott's results of operations. For example, the COVID-19 pandemic and macroeconomic conditions such as inflationary pressures and labor shortages contributed to global supply chain challenges in the early part of the decade, which adversely impacted the cost and availability of certain raw materials, supplies, and services.\nAbbott may acquire other businesses, license rights to technologies or products, form alliances, or dispose of or spin-off businesses, which could cause it to incur significant expenses and could negatively affect profitability.\nFrom time to time, Abbott pursues acquisitions, licensing arrangements, and strategic alliances, or may dispose of or spin-off some of its businesses, as part of its business strategy. Abbott may not complete these transactions in a timely manner, on a cost-effective basis, or at all, and may not realize the expected benefits. If Abbott is successful in making an acquisition, the products and technologies that are acquired may not be successful or may require significantly greater resources and investments than originally anticipated. Abbott may not be able to integrate acquisitions successfully into its existing business or transition disposed businesses efficiently, and could incur or assume significant debt and unknown or contingent liabilities. Abbott co",
+          "rank": -14.68833938292553
+        },
+        {
+          "id": 2419,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 126,
+          "text": "ities — | | | | |\n| Depreciation | 1,340  | | | 1,277  | | | 1,254  |\n| Amortization of intangible assets | 1,878  | | | 1,966  | | | 2,013  |\n| Share-based compensation | 673  | | | 644  | | | 685  |\n| Investing and financing losses, net | 482  | | | 126  | | | 215  |\n| | | | | |\n| Trade receivables | (691) | | | (356) | | | (68) |\n| Inventories | (58) | | | (232) | | | (1,413) |\n| Prepaid expenses and other assets | (796) | | | (542) | | | (75) |\n| Trade accounts payable and other liabilities | 356  | | | (760) | | | 420  |\n| Income taxes | (8,028) | | | (585) | | | (383) |\n| Net Cash From Operating Activities | 8,558  | | | 7,261  | | | 9,581  |\n| | | | | |\n| Cash Flow From (Used in) Investing Activities: | | | | |\n| Acquisitions of property and equipment | (2,207) | | | (2,202) | | | (1,777) |\n| Acquisitions of businesses and technologies, net of cash acquired | —  | | | (877) | | | —  |\n| Proceeds from business dispositions | 1  | | | 40  | | | 48  |\n| Purchases of investment securities | (169) | | | (159) | | | (185) |\n| Proceeds from sales of investment securities | 28  | | | 43  | | | 152  |\n| Other | 9  | | | 22  | | | 22  |\n| Net Cash From (Used in) Investing Activities | (2,338) | | | (3,133) | | | (1,740) |\n| | | | | |\n| Cash Flow From (Used in) Financing Activities: | | | | |\n| Proceeds from issuance of (repayments of) short-term debt, net and other | (100) | | | 21  | | | 47  |\n| Proceeds from issuance of long-term debt and debt with maturities over 3 months | 223  | | | 2  | | | 7  |\n| Repayments of long-term debt and debt with maturities over 3 months | (660) | | | (2,498) | | | (753) |\n| Purchases of common shares | (1,295) | | | (1,227) | | | (3,795) |\n| Proceeds from stock options exercised | 264  | | | 167  | | | 167  |",
+          "rank": -10.133491502159913
+        },
+        {
+          "id": 2506,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 213,
+          "text": "ocedures as we considered necessary in the circumstances. We believe that our audit provides a reasonable basis for our opinion.\nDefinition and Limitations of Internal Control Over Financial Reporting\nA company’s internal control over financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements for external purposes in accordance with generally accepted accounting principles. A company’s internal control over financial reporting includes those policies and procedures that (1) pertain to the maintenance of records that, in reasonable detail, accurately and fairly reflect the transactions and dispositions of the assets of the company; (2) provide reasonable assurance that transactions are recorded as necessary to permit preparation of financial statements in accordance with generally accepted accounting principles, and that receipts and expenditures of the company are being made only in accordance with authorizations of management and directors of the company; and (3) provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use, or disposition of the company’s assets that could have a material effect on the financial statements.\nBecause of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Also, projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate.\n/s/ Ernst & Young LLP\nChicago, Illinois\nFebruary 21, 2025\n79\nTable of Contents",
+          "rank": -5.1999138879529445
+        },
+        {
+          "id": 2509,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 216,
+          "text": "Statement will be filed on or about March 14, 2025. Also incorporated herein by reference is the text found under the caption, “Information About Our Executive Officers” on pages 19 through 20 hereof.\nAbbott has a code of ethics that applies to its principal executive officer, principal financial officer, and principal accounting officer and controller. That code is part of Abbott’s code of business conduct which is available free of charge through Abbott’s investor relations website (www.abbottinvestor.com). Abbott intends to include on its website any amendment to, or waiver from, a provision of its code of ethics that applies to Abbott’s principal executive officer, principal financial officer, and principal accounting officer and controller that relates to any element of the code of ethics definition enumerated in Item 406(b) of Regulation S-K.\nAbbott has an insider trading policy governing the purchase, sale, and other dispositions of Abbott securities by its directors, officers and employees, as well as Abbott itself, that Abbott believes is reasonably designed to promote compliance with insider trading laws, rules and regulations, and New York Stock Exchange listing standards.\nITEM 11. EXECUTIVE COMPENSATION\nThe material required by this Item 11 will be included in the 2025 Proxy Statement under the headings “Director Compensation” and “Executive Compensation”, and such material is incorporated herein by reference. The 2025 Proxy Statement will be filed on or about March 14, 2025.\nITEM 12. SECURITY OWNERSHIP OF CERTAIN BENEFICIAL OWNERS AND MANAGEMENT AND RELATED STOCKHOLDER MATTERS\n(a)Equity Compensation Plan Information.",
+          "rank": -5.156327827893417
+        },
+        {
+          "id": 2329,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 36,
+          "text": "ms, this could have a material adverse effect on Abbott’s revenues and profitability.\nAbbott has indebtedness, which could adversely affect its business, including decreasing its business flexibility.\nAs of December 31, 2024, Abbott's consolidated indebtedness was approximately $14.1 billion. This consolidated indebtedness could have the effect, among other things, of reducing Abbott's flexibility to respond to changing business\n10\nTable of Contents\nand economic conditions, and reducing funds available for working capital, capital expenditures, acquisitions, and other general corporate purposes.\nFurther, Abbott may be required to raise additional financing for working capital, capital expenditures, future acquisitions or other general corporate purposes. Abbott's ability to arrange additional financing or refinancing will depend on, among other factors, Abbott's financial position and performance, as well as prevailing market conditions and other factors beyond Abbott's control. Consequently, Abbott cannot assure that it will be able to obtain additional financing or refinancing on terms acceptable to Abbott or at all, which could adversely impact Abbott's ability to make scheduled payments with respect to its consolidated indebtedness and its profitability and financial condition.",
+          "rank": -4.813920304581674
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.04570909999893047
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4261,
+    "completion_tokens": 2824,
+    "total_tokens": 7085
+  },
+  "elapsed_seconds": 45.967118700000356,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

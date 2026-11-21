@@ -1,0 +1,318 @@
+{
+  "question_id": "FQA-702165-03",
+  "events": [
+    {
+      "round": 1,
+      "tool": "discover_facts",
+      "arguments": {
+        "query": "freight volumes operating revenue"
+      },
+      "result": [
+        {
+          "fact_name": "OperatingIncomeLoss",
+          "unit": "USD",
+          "records": 296,
+          "first_end": "2007-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "OtherNonoperatingIncomeExpense",
+          "unit": "USD",
+          "records": 208,
+          "first_end": "2007-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "Revenues",
+          "unit": "USD",
+          "records": 177,
+          "first_end": "2007-12-31",
+          "last_end": "2018-03-31"
+        },
+        {
+          "fact_name": "IncreaseDecreaseInOtherOperatingLiabilities",
+          "unit": "USD",
+          "records": 144,
+          "first_end": "2007-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "OperatingExpenses",
+          "unit": "USD",
+          "records": 134,
+          "first_end": "2007-12-31",
+          "last_end": "2019-09-30"
+        },
+        {
+          "fact_name": "OtherOperatingActivitiesCashFlowStatement",
+          "unit": "USD",
+          "records": 128,
+          "first_end": "2009-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD",
+          "records": 120,
+          "first_end": "2016-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD",
+          "records": 117,
+          "first_end": "2007-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "OtherCostAndExpenseOperating",
+          "unit": "USD",
+          "records": 100,
+          "first_end": "2014-12-31",
+          "last_end": "2024-06-30"
+        },
+        {
+          "fact_name": "RentalIncomeNonoperating",
+          "unit": "USD",
+          "records": 30,
+          "first_end": "2008-12-31",
+          "last_end": "2019-12-31"
+        },
+        {
+          "fact_name": "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+          "unit": "USD",
+          "records": 27,
+          "first_end": "2012-09-30",
+          "last_end": "2017-12-31"
+        },
+        {
+          "fact_name": "OperatingLeasesRentExpenseMinimumRentals",
+          "unit": "USD",
+          "records": 27,
+          "first_end": "2009-12-31",
+          "last_end": "2018-12-31"
+        },
+        {
+          "fact_name": "RoyaltyRevenueFromCoal",
+          "unit": "USD",
+          "records": 24,
+          "first_end": "2008-12-31",
+          "last_end": "2017-12-31"
+        },
+        {
+          "fact_name": "OperatingLeaseCost",
+          "unit": "USD",
+          "records": 19,
+          "first_end": "2019-03-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "OperatingLeasesFutureMinimumPaymentsDue",
+          "unit": "USD",
+          "records": 19,
+          "first_end": "2010-12-31",
+          "last_end": "2018-12-31"
+        },
+        {
+          "fact_name": "RoyaltyIncomeNonoperating",
+          "unit": "USD",
+          "records": 18,
+          "first_end": "2008-12-31",
+          "last_end": "2015-12-31"
+        },
+        {
+          "fact_name": "IncreaseDecreaseInOtherOperatingAssets",
+          "unit": "USD",
+          "records": 16,
+          "first_end": "2007-12-31",
+          "last_end": "2011-03-31"
+        },
+        {
+          "fact_name": "OperatingLeaseLiabilityNoncurrent",
+          "unit": "USD",
+          "records": 15,
+          "first_end": "2018-12-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "OperatingLeasesRentExpenseContingentRentals",
+          "unit": "USD",
+          "records": 15,
+          "first_end": "2013-12-31",
+          "last_end": "2018-12-31"
+        },
+        {
+          "fact_name": "LesseeOperatingLeaseLiabilityPaymentsDue",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2019-03-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "LesseeOperatingLeaseLiabilityPaymentsDueAfterYearFive",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2019-03-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "LesseeOperatingLeaseLiabilityPaymentsDueYearFive",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2019-03-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "LesseeOperatingLeaseLiabilityPaymentsDueYearFour",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2019-03-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "LesseeOperatingLeaseLiabilityPaymentsDueYearThree",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2019-03-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "LesseeOperatingLeaseLiabilityPaymentsDueYearTwo",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2019-03-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "LesseeOperatingLeaseLiabilityUndiscountedExcessAmount",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2019-03-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "OperatingLeaseExpense",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2021-12-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "OperatingLeaseLiability",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2019-03-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "OperatingLeaseLiabilityCurrent",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2019-03-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "OperatingLeasePayments",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2019-03-31",
+          "last_end": "2024-12-31"
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.04766010000003007
+    },
+    {
+      "round": 2,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "freight volumes",
+        "limit": 10
+      },
+      "result": [
+        {
+          "id": 2829,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 79,
+          "text": " expenses as a result of higher volumes. In 2023, the increase was due to increased intermodal equipment expenses, higher freight car lease costs, and decreased equity in TTX Company's (TTX) earnings.\nFuel expense, which includes the cost of locomotive fuel as well as other fuel used in railway operations, decreased in both 2024 and 2023. The decrease in both periods was due to lower locomotive fuel prices (down 15% in 2024 and 20% in 2023), which decreased fuel expense by $159 million and $275 million in 2024 and 2023, respectively. Locomotive fuel consumption was down in 2024 and nearly flat in 2023 compared to prior periods. We consumed 373 million gallons of diesel fuel in 2024, compared with 377 million gallons in 2023 and 376 million gallons in 2022.\nDepreciation expense increased in both periods compared to the prior years, reflecting reinvestment in our infrastructure, rolling stock, and technology.\nMaterials expense increased in both 2024 and 2023. The increase in 2024 was due to higher freight car repairs expense, partially offset by lower locomotive materials spending. The increase in 2023 was due to increased locomotive, freight car, and track materials costs.",
+          "rank": -12.055722648632402
+        },
+        {
+          "id": 2828,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 78,
+          "text": "(up $9 million),\n•incentive and stock-based compensation (down $30 million), and\n•other (down $5 million).\nOur employment averaged 20,200 in 2024, compared with 20,300 in 2023, and 18,900 in 2022.\nK32\nPurchased services includes the costs of services purchased from external vendors and contractors, including the net costs of operating joint facilities with other railroads. The decrease in purchased services in 2024 was due to lower lease costs and declines in technology-related and operational expenses, partially offset by higher volume-related expenses and Conrail-related activity. The increase in purchased services in 2023 was due to higher technology-related costs, increased operational and transportation expenses, and higher engineering activity.\nEquipment rents, which includes our cost of using equipment (mostly freight cars) owned by other railroads or private owners less the rent paid to us for the use of our equipment, increased in both periods. In 2024, the increase was due to increased automotive and intermodal equipment expenses as a result of higher volumes. In 2023, the increase was due to increased intermodal equipment expenses, higher freight car lease costs, and decreased equity in TTX Company's (TTX) earnings.",
+          "rank": -11.233386579186398
+        },
+        {
+          "id": 2600,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 66,
+          "text": "% change) |\n| | | | | | | | | | |\n| Domestic | 2,371.6  | | | 2,573.6  | | | 2,630.6  | | | (8  | %) | | (2  | %) |\n| International | 1,450.8  | | | 1,339.5  | | | 1,473.5  | | | 8  | % | | (9  | %) |\n| | | | | | | | | | |\n| Total | 3,822.4  | | | 3,913.1  | | | 4,104.1  | | | (2  | %) | | (5  | %) |\nDomestic volume decreased in both 2023 and 2022 compared with the prior years. In 2023, volume declined due to a decrease in freight demand as a result of reduced consumer consumption combined with high inventories, and increased truck competition. In 2022, volume declined due to service disruptions, terminal congestion, strong over-the-road competition, and increased truck availability.\nInternational volume increased in 2023 but decreased in 2022. The increase in 2023 was driven by ocean carriers favoring inland point intermodal traffic, partially offset by a decrease in imports. The decline in 2022 was the result of supply chain constraints, chassis shortages, and excess retail inventory.\nK28\nCOAL revenues decreased in 2023 but increased in 2022 compared with the prior years. The decrease in 2023 was a result of decreased volumes. Average revenue per unit was flat as lower fuel surcharge revenue and pricing declines were offset by positive mix. The increase in 2022 was due to higher average revenue per unit, driven by pricing gains and higher fuel surcharge revenue, and increased volumes.\nAs shown in the following table, total tonnage decreased in 2023 but increased 2022.\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n|   | | | | | | | 2023 | | 2022 |\n| | 2023 | | 2022 | | 2021 | | vs. 2022 | | vs. 2021 |\n|   | (tons in thousands) | | (% change) |\n| | | | | | | | | | |\n| Utility | 30,419  | | | 35,705  | | | 33,169  | | | (15  | %) | | 8  | % |",
+          "rank": -10.483860411294955
+        },
+        {
+          "id": 2797,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 47,
+          "text": "vely impacted by changes in general economic conditions. Because our business is dependent on the rail shipping needs of our customers, negative changes in domestic and global economic conditions,\nK18\nincluding reduced import and export volumes, could affect the producers and consumers of the freight we carry. Recessionary economic cycles and downturns in customers’ business cycles, especially in market segments and industries where we have a significant concentration of customers, may substantially reduce our volumes, and lead to excess capacity in the industry, resulting in pressure on rates we are able to obtain for our services. Economic conditions could also result in bankruptcies of one or more of our customers. Changes in general economic conditions are beyond our control, and it may be difficult for us to adjust our business model. We are impacted by industrial production, inflation, unemployment, and consumer spending. We have been and may in the future be, materially impacted by adverse developments in these aspects of the economy.\nThe state of capital markets could adversely affect our liquidity. We rely on the capital markets to provide some of our capital requirements, including the issuance of debt instruments and the sale of certain receivables. Significant instability or disruptions of the capital markets, including the credit markets, or deterioration of our financial position due to internal or external factors could restrict or eliminate our access to, and/or significantly increase the cost of, various financing sources, including bank credit facilities and issuance of corporate bonds. Instability or disruptions of the capital markets and deterioration of our financial position, alone or in combination, could also result in a reduction of our credit r",
+          "rank": -10.091543563111891
+        },
+        {
+          "id": 2788,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 38,
+          "text": "cal suppliers from working. To the extent such diseases adversely affect our business and financial results, they may also have the effect of heightening many of the other risks described in the risk factors included herein or may affect our operating and financial results in a manner that is not presently known to us.\nOur business is capital intensive, and we must make capital decisions based upon expectations of future usage of our assets. We make significant investments in our railroad infrastructure, including railroad property, track infrastructure, locomotives, freight cars, intermodal equipment, technology, and other assets to support our network, much of which is costly and requires significant capital outlay. The amount and timing of capital investments depend on various factors, including expectations of future carload traffic. In many cases, we must make advance commitments to purchase or modify equipment prior to such equipment being needed. As a result, we must predict volume levels and other requirements and make commitments based on those projections. A significant variance in our expectations or projections could result in too much or too little equipment relative to our actual needs and volumes, thereby negatively impacting our operations or financial results.\nTECHNOLOGY RISKS",
+          "rank": -9.545105646632532
+        },
+        {
+          "id": 2574,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 40,
+          "text": "ons, caps, taxes, or other legislative or regulatory controls on GHG emissions, including diesel exhaust, could significantly increase our operating costs and decrease the amount of traffic we handle.\nIn addition, legislation and regulation related to climate change or GHG emissions could negatively affect the markets we serve and our customers. Even without legislation or regulation, government incentives and adverse publicity relating to climate change or GHG emissions could negatively affect the markets for certain of the commodities we carry, or our customers that use commodities we carry to produce energy (including coal), use significant amounts of energy in producing or delivering the commodities we carry, or manufacture or produce goods that consume significant amounts of energy associated with GHG emissions.\nK16\nMACROECONOMIC AND MARKET RISKS\nWe may be negatively impacted by changes in general economic conditions. Negative changes in domestic and global economic conditions, including reduced import and export volumes, could affect the producers and consumers of the freight we carry. Economic conditions could also result in bankruptcies of one or more large customers.\nWe may be negatively affected by energy prices. Volatility in energy prices could have a significant effect on a variety of items including, but not limited to: the economy; demand for transportation services; business related to the energy sector, including crude oil, natural gas, and coal; fuel prices; and, fuel surcharges.",
+          "rank": -9.07416692954886
+        },
+        {
+          "id": 2824,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 74,
+          "text": "| | 2024 | | 2023 | | 2022 | | vs. 2023 | | vs. 2022 |\n|   | (units in thousands) | | (% change) |\n| | | | | | | | | | |\n| Domestic | 2,500.0  | | | 2,371.6  | | | 2,573.6  | | | 5  | % | | (8  | %) |\n| International | 1,607.7  | | | 1,450.8  | | | 1,339.5  | | | 11  | % | | 8  | % |\n| | | | | | | | | | |\n| Total | 4,107.7  | | | 3,822.4  | | | 3,913.1  | | | 7  | % | | (2  | %) |\nDomestic volume increased in 2024 but decreased in 2023 compared with the prior years. In 2024, volume increased due to growth in new and existing customers and improved service, partially offset by reduced demand for premium shipments. In 2023, volume declined due to a decrease in freight demand as a result of reduced consumer consumption combined with high inventories, and increased truck competition.\nInternational volume increased in both 2024 and 2023. The increase in 2024 was driven by increased demand, growth in existing customers, and increased movements of empty containers. The increase in 2023 was driven by ocean carriers favoring inland point intermodal traffic, partially offset by a decrease in imports.\nK30\nCOAL revenues decreased in 2024 and 2023 compared with the prior years. The decrease in 2024 was a result of lower average revenue per unit, driven by decreased pricing and lower fuel surcharge revenue, partially offset by positive mix and increased volume. The decrease in 2023 was a result of decreased volumes. Average revenue per unit was flat as lower fuel surcharge revenue and pricing declines were offset by positive mix.\nAs shown in the following table, total tonnage increased in 2024 but decreased in 2023 compared to prior years.\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n|   | | | | | | | 2024 | | 2023 |",
+          "rank": -8.691297872526315
+        },
+        {
+          "id": 2760,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 10,
+          "text": "—  |\n| Switching | 4  | | | —  | | | 4  | | | 4,400  |\n| | | | | | | |\n| Total locomotives | 3,245  | | | —  | | | 3,245  | | | 12,077,900  |\n| | | | | | | |\n| Freight cars: |   | |   | |   | | (Tons)\n| Gondola | 17,007  | | | 3,739  | | | 20,746  | | | 2,346,243  |\n| Hopper | 6,875  | | | —  | | | 6,875  | | | 787,764  |\n| Covered hopper | 5,107  | | | 310  | | | 5,417  | | | 602,841  |\n| Box | 1,743  | | | 513  | | | 2,256  | | | 211,489  |\n| Flat | 1,038  | | | 670  | | | 1,708  | | | 122,369  |\n| Other | 121  | | | —  | | | 121  | | | —  |\n| | | | | | | |\n| Total freight cars | 31,891  | | | 5,232  | | | 37,123  | | | 4,070,706  |\n| | | | | | | |\n| Intermodal equipment: | | | | | | |\n| Chassis | 39,037  | | | —  | | | 39,037  | | |\n| Containers | 17,443  | | | —  | | | 17,443  | | |\n| | | | | | | |\n| | | | | | | |\n| | | | | | | |\n| | | | | | | |\n| | | | | | | |\n| Total intermodal equipment | 56,480  | | | —  | | | 56,480  | | |\nThe following table indicates the number and year built for locomotives and freight cars owned at December 31, 2024:\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n| | 2024 | | 2023 | | 2022 | | 2021 | | 2020 | | 2015-\n2019 | | 2010-\n2014 | | 2009 &\nBefore | | Total\n| Locomotives: | | |   | |   | |   | |   | |   | |   | |   | |\n| No. of units | — | | — | | — | | 1 | | 10 | | 178 | | 325 | | 2,731 | | 3,245\n| % of fleet | —  | % | | —  | % | | —  | % | | —  | % | | —  | % | | 6  | % | | 10  | % | | 84  | % | | 100  | %\n| | | | | | | | | | | | | | | | | |\n| Freight cars: | | | | |   | |   | |   | |   | |   | |   | |\n| No. of units | 254 | | 1,059 | | 236 | | — | | — | | 3,505 | | 6,745 | | 20,092 | | 31,891",
+          "rank": -7.78123366636275
+        },
+        {
+          "id": 2544,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 10,
+          "text": "| |\n| Total locomotives | 3,306  | | | 30  | | | 3,336  | | | 12,476,195  |\n| | | | | | | |\n| Freight cars: |   | |   | |   | | (Tons)\n| Gondola | 18,011  | | | 3,741  | | | 21,752  | | | 2,443,624  |\n| Hopper | 7,672  | | | —  | | | 7,672  | | | 876,433  |\n| Covered hopper | 5,384  | | | —  | | | 5,384  | | | 598,451  |\n| Box | 2,189  | | | 610  | | | 2,799  | | | 257,694  |\n| Flat | 1,213  | | | 676  | | | 1,889  | | | 135,106  |\n| Other | 1,086  | | | —  | | | 1,086  | | | 46,815  |\n| | | | | | | |\n| Total freight cars | 35,555  | | | 5,027  | | | 40,582  | | | 4,358,123  |\n| | | | | | | |\n| Intermodal equipment: | | | | | | |\n| Chassis | 38,397  | | | 1,063  | | | 39,460  | | |\n| Containers | 17,662  | | | —  | | | 17,662  | | |\n| Roadrailers | 1,110  | | | —  | | | 1,110  | | |\n| | | | | | | |\n| | | | | | | |\n| | | | | | | |\n| | | | | | | |\n| Total intermodal equipment | 57,169  | | | 1,063  | | | 58,232  | | |\nThe following table indicates the number and year built for locomotives and freight cars owned at December 31, 2023:\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n| | 2023 | | 2022 | | 2021 | | 2020 | | 2019 | | 2014-\n2018 | | 2009-\n2013 | | 2008 &\nBefore | | Total\n| Locomotives: | | |   | |   | |   | |   | |   | |   | |   | |\n| No. of units | — | | — | | 1 | | 10 | | 36 | | 225 | | 242 | | 2,792 | | 3,306\n| % of fleet | —  | % | | —  | % | | —  | % | | —  | % | | 1  | % | | 7  | % | | 7  | % | | 85  | % | | 100  | %\n| | | | | | | | | | | | | | | | | |\n| Freight cars: | | | | |   | |   | |   | |   | |   | |   | |\n| No. of units | 1,043 | | 236 | | — | | — | | 198 | | 4,195 | | 6,401 | | 23,482 | | 35,555",
+          "rank": -7.721314125492104
+        },
+        {
+          "id": 2595,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 61,
+          "text": " | | | |\n| other | 115  | | | (298) | | | 22  | | | 303  | | | 248  | | | 291  |\n| | | | | | | | | | | |\n| Total | $ | 22  | | | $ | (591) | | | $ | (20) | | | $ | 662  | | | $ | 518  | | | $ | 423  |\nApproximately 95% of our revenue base is covered by contracts that include negotiated fuel surcharges. Fuel surcharge revenues totaled $1.2 billion, $1.6 billion, and $622 million in 2023, 2022, and 2021, respectively. The change in fuel surcharge revenues in each period was primarily driven by fluctuations in fuel commodity prices.\nFor 2024, we expect that revenue will increase modestly driven by higher volumes.\nMERCHANDISE revenues increased in both 2023 and 2022 compared with the prior years. In 2023, revenues were slightly higher as pricing and volume gains were nearly offset by lower fuel surcharge revenue and unfavorable mix. Increased volumes in automotive and agriculture, forest and consumer shipments were partially offset by decreased chemicals shipments. In 2022, revenues rose due to higher average revenue per unit, driven by higher fuel surcharge revenue and increased pricing, partially offset by lower volume. Decreased volumes in metal and construction and automotive shipments more than offset higher chemical shipments.",
+          "rank": -7.63919506844678
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.016227799999796844
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 12223,
+    "completion_tokens": 7432,
+    "total_tokens": 19655
+  },
+  "elapsed_seconds": 156.74586420000014,
+  "rounds": 3,
+  "tool_calls": 2,
+  "status": "completed",
+  "answer_origin": "model"
+}

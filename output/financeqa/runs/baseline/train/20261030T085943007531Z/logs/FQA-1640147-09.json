@@ -1,0 +1,74 @@
+{
+  "question_id": "FQA-1640147-09",
+  "events": [
+    {
+      "round": 1,
+      "tool": "discover_facts",
+      "arguments": {
+        "limit": 5,
+        "query": "profitability"
+      },
+      "result": [],
+      "ok": true,
+      "elapsed_seconds": 0.010325400000056106
+    },
+    {
+      "round": 2,
+      "tool": "search_reports",
+      "arguments": {
+        "limit": 5,
+        "query": "net income",
+        "source": ""
+      },
+      "result": [
+        {
+          "id": 1192,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 205,
+          "text": "ition, we expect our general and administrative expenses to increase during fiscal 2026 due to anticipated asset impairment charges upon the cease-use of our San Mateo office facility.\nInterest Income\nInterest income consists primarily of interest income earned on our cash and cash equivalents and short-term and long-term investments, including amortization of premiums and accretion of discounts related to our available-for-sale marketable debt securities, net of associated fees.\nInterest Expense\nInterest expense consists of amortization of debt issuance costs incurred in connection with the issuance of our convertible senior notes.\nOther Income (Expense), Net\nOther income (expense), net consists primarily of (i) net realized and unrealized gains (losses) on our strategic investments in equity securities, and (ii) the effect of exchange rates on our foreign currency-denominated asset and liability balances.\nProvision for (Benefit from) Income Taxes\nProvision for (benefit from) income taxes consists primarily of income taxes in certain foreign and U.S. federal and state jurisdictions in which we conduct business. We maintain a full valuation allowance against our U.S. and U.K. deferred tax assets because we have concluded that it is more likely than not that the deferred tax assets will not be realized.\nNet Income (Loss) Attributable to Noncontrolling Interest",
+          "rank": -5.582157648098035
+        },
+        {
+          "id": 1235,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 248,
+          "text": "administrative | 412,262  | | | 323,008  | | | 295,821  |\n| Total operating expenses | 3,867,733  | | | 3,002,704  | | | 2,190,386  |\n| Operating loss | (1,456,010) | | | (1,094,773) | | | (842,267) |\n| Interest income | 209,009  | | | 200,663  | | | 73,839  |\n|\nInterest expense\n| (2,759) | | | —  | | | —  |\n| Other income (expense), net | (35,339) | | | 44,887  | | | (47,565) |\n| Loss before income taxes | (1,285,099) | | | (849,223) | | | (815,993) |\n|\nProvision for (benefit from) income taxes\n| 4,113  | | | (11,233) | | | (18,467) |\n| Net loss | (1,289,212) | | | (837,990) | | | (797,526) |\n| Less: net loss attributable to noncontrolling interest | (3,572) | | | (1,893) | | | (821) |\n| Net loss attributable to Snowflake Inc. | $ | (1,285,640) | | | $ | (836,097) | | | $ | (796,705) |\n| | | | | |\n| | | | | |\n|\nNet loss per share attributable to Snowflake Inc. Class A common stockholders—basic and diluted\n| $ | (3.86) | | | $ | (2.55) | | | $ | (2.50) |\n|\nWeighted-average shares used in computing net loss per share attributable to Snowflake Inc. Class A common stockholders—basic and diluted\n| 332,707  | | | 328,001  | | | 318,730  |\n| | | | | |\n| | | | | |\nSee accompanying notes to consolidated financial statements.\n84\nTable of Contents\nSNOWFLAKE INC.\nCONSOLIDATED STATEMENTS OF COMPREHENSIVE LOSS\n(in thousands)\n| | | | | | | | | | | | | | | | | |\n| | Fiscal Year Ended January 31,\n| | 2025 | | 2024 | | 2023\n| | | | | |\n| Net loss | $ | (1,289,212) | | | $ | (837,990) | | | $ | (797,526) |\n|\nOther comprehensive income (loss):\n| | | | |\n|\nNet change in unrealized gains or losses on available-for-sale debt securities\n| 5,982  | | | 30,760  | | | (20,619) |\n|\nOther\n| 2  | | | (708) | | | (1,367) |\n|\nTotal other comprehensive income (loss)",
+          "rank": -5.547643220056635
+        },
+        {
+          "id": 825,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 183,
+          "text": " 61  |\n| Research and development | | | | | 46  | | | 38  | | | 38  |\n| General and administrative | | | | | 11  | | | 14  | | | 22  |\n| Total operating expenses | | | | | 107  | | | 106  | | | 121  |\n| Operating loss | | | | | (39) | | | (41) | | | (59) |\n| Interest income | | | | | 7  | | | 3  | | | 1  |\n| Other income (expense), net | | | | | 2  | | | (2) | | | 2  |\n| Loss before income taxes | | | | | (30) | | | (40) | | | (56) |\n| Provision for (benefit from) income taxes | | | | | —  | | | (1) | | | —  |\n| Net loss | | | | | (30) | | (39) | | (56)\n| Less: net loss attributable to noncontrolling interest | | | | | —  | | | —  | | | —  |\n| Net loss attributable to Snowflake Inc. | | | | | (30%) | | (39%) | | (56%)\n________________\n(1)Stock-based compensation included in the table above as a percentage of revenue as follows:\n| | | | | | | | | | | | | | | | | | | | | |\n| | | | Fiscal Year Ended January 31,\n| | | | | | 2024 | | 2023 | | 2022\n| | | | | | | | | |\n| Cost of revenue | | | | | 4  | % | | 5  | % | | 7  | %\n| Sales and marketing | | | | | 11  | | | 12  | | | 15  |\n| Research and development | | | | | 23  | | | 20  | | | 19  |\n| General and administrative | | | | | 4  | | | 5  | | | 9  |\n| Total stock-based compensation | | | | | 42  | % | | 42  | % | | 50  | %\nComparison of the Fiscal Years Ended January 31, 2024 and 2023\nRevenue\n| | | | | | | | | | | | | | | | | | | | | | | |\n| | | | | | Fiscal Year Ended January 31, | |\n| | | | | | | | 2024 | | 2023 | | % Change\n| | | | | | | | | | | |\n| | | | | | (dollars in thousands) | |\n| Revenue: | | | | | | | | | | |\n| Product | | | | | | | $ | 2,666,849  | | | $ | 1,938,783 | | 38%\n| Professional services and other | | | | | | | 139,640  | | | 126,876 | | 10%",
+          "rank": -5.266511466187282
+        },
+        {
+          "id": 836,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 194,
+          "text": "\n|\nNet unrealized gains (losses) on strategic investments in marketable equity securities\n| 15,197 | | (12,524) | | (221%)\n|\nRealized gains on strategic investments in non-marketable equity securities\n| 34,713 | | — | | NM\n| Other | (1,922) | | (1,130) | | 70%\n|\nOther income (expense), net\n| $ | 44,887 | | $ | (47,565) | | (194%)\nNM - Not meaningful.\nOther income (expense), net increased $92.5 million for the fiscal year ended January 31, 2024, compared to the prior fiscal year, primarily due to (i) a decrease in impairments recorded on our strategic investments in non-marketable equity securities, (ii) a remeasurement gain recognized on a previously held equity interest as a result of a business combination completed during the fiscal year ended January 31, 2024, and (iii) changes in net unrealized gains or losses on our strategic investments in marketable equity securities. See Note 5, “Fair Value Measurements,” and Note 7, “Business Combinations,” to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K for further details.\nBenefit from Income Taxes\n| | | | | | | | | | | | | | | | | | | | | | | |\n| | | | | | Fiscal Year Ended January 31, | |\n| | | | | | | | 2024 | | 2023 | | % Change\n| | | | | | | | | | | |\n| | | | | | (dollars in thousands) | |\n| Loss before income taxes | | | | | | | $ | (849,223) | | $ | (815,993) | | 4%\n|\nBenefit from income taxes\n| | | | | | | (11,233) | | (18,467) | | (39%)\n| Effective tax rate | | | | | | | 1.3% | | 2.3% | |",
+          "rank": -5.26067560654546
+        },
+        {
+          "id": 1194,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 207,
+          "text": " 412,262  | | | 323,008  | | | 295,821  |\n| Total operating expenses | | | | | 3,867,733  | | | 3,002,704  | | | 2,190,386  |\n| Operating loss | | | | | (1,456,010) | | | (1,094,773) | | | (842,267) |\n| Interest income | | | | | 209,009  | | | 200,663  | | | 73,839  |\n| Interest expense | | | | | (2,759) | | | —  | | | —  |\n| Other income (expense), net | | | | | (35,339) | | | 44,887  | | | (47,565) |\n| Loss before income taxes | | | | | (1,285,099) | | | (849,223) | | | (815,993) |\n| Provision for (benefit from) income taxes | | | | | 4,113  | | | (11,233) | | | (18,467) |\n| Net loss | | | | | (1,289,212) | | | (837,990) | | | (797,526) |\n| Less: net loss attributable to noncontrolling interest | | | | | (3,572) | | | (1,893) | | | (821) |\n| Net loss attributable to Snowflake Inc. | | | | | $ | (1,285,640) | | | $ | (836,097) | | | $ | (796,705) |\n________________\n(1)Includes stock-based compensation as follows (in thousands):\n| | | | | | | | | | | | | | | | | | | | | |\n| | | | Fiscal Year Ended January 31,\n| | | | | | 2025 | | 2024 | | 2023\n| | | | | | | | | |\n| Cost of revenue | | | | | $ | 142,163  | | | $ | 123,363  | | | $ | 106,302  |\n| Sales and marketing | | | | | 331,807  | | | 299,657  | | | 246,811  |\n| Research and development | | | | | 852,027  | | | 644,928  | | | 407,524  |\n| General and administrative | | | | | 153,317  | | | 100,067  | | | 100,896  |\n| Total stock-based compensation | | | | | $ | 1,479,314  | | | $ | 1,168,015  | | | $ | 861,533  |",
+          "rank": -5.246280765378067
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.053217599999697995
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6528,
+    "completion_tokens": 5266,
+    "total_tokens": 11794
+  },
+  "elapsed_seconds": 100.23438889999989,
+  "rounds": 3,
+  "tool_calls": 2,
+  "status": "completed",
+  "answer_origin": "model"
+}

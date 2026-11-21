@@ -1,0 +1,97 @@
+{
+  "question_id": "FQA-1682852-09",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "limit": 10,
+        "query": "investment portfolio"
+      },
+      "result": [
+        {
+          "id": 2209,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 373,
+          "text": "e price changes in orderly transactions for identical or similar securities. Such adjustments are recorded in other expense, net, in our consolidated statements of operations.\nAccounts Receivable, net\nAccounts receivable, net represent amounts due from customers less wholesalers chargebacks, discounts and fees (please refer to our “Revenue Recognition” policy within Note 2 for product sales provision) and allowance for expected credit losses. Amounts payable to us are recorded as accounts receivable when our right to consideration is unconditional. To estimate the allowance for credit losses, we determine the allowance based on ongoing credit evaluation, historical experience and the aging of such receivables, among other factors. There was no allowance for doubtful accounts at December 31, 2024 or 2023. Additionally, bad debt expenses were immaterial for the years ended December 31, 2024, 2023 and 2022.\nConcentrations of Credit Risk\nFinancial instruments that subject us to significant concentrations of credit risk consist primarily of cash, cash equivalents, restricted cash, marketable debt securities, and accounts receivable, net. Our investment portfolio comprises money market funds and marketable debt securities, including U.S. Treasury securities, debt securities of U.S. government agencies and corporate entities and commercial paper. Our cash management and investment policy limits investment instruments to investment-grade securities with the objective to preserve capital and to maintain liquidity until the funds can be used in business operations. We invest in a variety of financial instruments and limit the amount of credit exposure with any individual financial institution. Bank accounts in the United\n109",
+          "rank": -7.975335446899692
+        },
+        {
+          "id": 1866,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 30,
+          "text": "flects the breadth of biology addressable using mRNA technology, and spans four franchises: respiratory virus vaccines, latent and other vaccines, oncology therapeutics, and rare disease therapeutics.\nOur selection process for advancing new product candidates reflects both program-specific and portfolio-wide considerations. Program-specific criteria include, among other relevant factors, the severity of the unmet medical need, the biology risk of our chosen target or disease, the feasibility of clinical development, the costs of development and the commercial opportunity. Portfolio-wide considerations include the ability to demonstrate technical success for our platform components within a modality, thereby increasing the probability of success and learnings for subsequent programs. We are currently focusing our efforts on delivering up to ten prioritized products over the next three years to drive sales growth and fund the next wave of research and development investment.\nThe diversity of proteins made from mRNA within our development pipeline is shown in the figure below.\n11\nTable of Contents\nOur full pipeline is shown in the figure below:\n12\nTable of Contents\nRESPIRATORY FRANCHISE\nWe have two commercial respiratory virus vaccines—Spikevax (our COVID vaccine) and mRESVIA (our RSV vaccine for older adults). Additionally, we have achieved four positive Phase 3 data readouts for our next-generation COVID vaccine (mRNA-1283), our RSV vaccine for high-risk adults aged 18 to 59 (mRNA-1345), our seasonal flu+COVID vaccine (mRNA-1083), and our seasonal flu vaccine (mRNA-1010). We have a total of 15 respiratory programs in our current portfolio, summarized below.\nCOVID vaccines (Spikevax/mRNA-1273, next-generation mRNA-1283)",
+          "rank": -7.972308536328594
+        },
+        {
+          "id": 1751,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 373,
+          "text": "e price changes in orderly transactions for identical or similar securities. Such adjustments are recorded in other expense, net, in our consolidated statements of operations.\nAccounts Receivable, net\nAccounts receivable, net represent amounts due from customers less wholesalers chargebacks, discounts and fees (please refer to our “Revenue Recognition” policy within Note 2 for product sales provision) and allowance for expected credit losses. Amounts payable to us are recorded as accounts receivable when our right to consideration is unconditional. To estimate the allowance for credit losses, we determine the allowance based on ongoing credit evaluation, historical experience and the aging of such receivables, among other factors. There was no allowance for doubtful accounts at December 31, 2023 or 2022. Additionally, bad debt expenses were immaterial for the years ended December 31, 2023, 2022 and 2021.\nConcentrations of Credit Risk\nFinancial instruments that subject us to significant concentrations of credit risk consist primarily of cash, cash equivalents, restricted cash, marketable debt securities, and accounts receivable, net. Our investment portfolio comprises money market funds and marketable debt securities, including U.S. Treasury securities, debt securities of U.S. government agencies and corporate entities and commercial paper. Our cash management and investment policy limits investment instruments to investment-grade securities with the objective to preserve capital and to maintain liquidity until the funds can be used in business operations. We invest in a variety of financial instruments and limit the amount of credit exposure with any individual financial institution. Bank accounts in the United States are insured by the Federal Deposit Insurance Corpora",
+          "rank": -7.903665314464743
+        },
+        {
+          "id": 2180,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 344,
+          "text": "hat were material or reasonably likely to become material to our financial condition or results of operations.\n95\nItem 7A. Quantitative and Qualitative Disclosures about Market Risk\nInterest Rate Risk\nAs of December 31, 2024 and 2023, we had cash, cash equivalents, restricted cash, and investments in marketable securities of $9.5 billion and $13.3 billion, respectively. Our investment portfolio comprises money market funds and marketable debt securities (including U.S. Treasury securities, debt securities of U.S. government agencies and corporate entities, and commercial paper), which are classified as available-for-sale securities. Our primary investment objectives are the preservation of capital and the maintenance of liquidity, and our investment policy defines allowable investments based on quality of the institutions and financial instruments designed to minimize risk exposure. Our exposure to interest rate sensitivity is affected by changes in the general level of U.S. interest rates.\nOur marketable securities are subject to interest rate risk and will fall in value if market interest rates increase. Due to the short-term maturities and low risk profiles of our investments, we do not anticipate a significant exposure to interest rate risk. If market interest rates were to increase immediately and uniformly by one percentage point from levels at December 31, 2024, the net fair value of our marketable securities would decrease by approximately $53 million.\nForeign Currency Risk",
+          "rank": -7.85426322215395
+        },
+        {
+          "id": 2075,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 239,
+          "text": "and elsewhere in this Annual Report on Form 10-K.\nThe investment of our cash, cash equivalents and investments is subject to risks which may cause losses and affect the liquidity of these investments.\nAs of December 31, 2024, we had approximately $9.5 billion in cash, cash equivalents and investments, which are subject to general credit, liquidity, market, inflation and interest rate risks. We may realize losses in the fair value of these investments. In addition, if our investments cease paying or reduce the amount of interest paid to us, our interest income would suffer. These and other market risks associated with our investment portfolio may adversely affect our results of operations, liquidity and financial condition.\nRisks related to our business and operations\nWe may encounter difficulties in managing the development and expansion of our company.\nWe have expanded our scope of operations and number of employees rapidly over the last several years and we must continue to implement and improve our managerial, operational and financial systems. Our management may need to divert significant attention away from our day-to-day activities to manage these development activities.",
+          "rank": -7.79184886356621
+        },
+        {
+          "id": 1620,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 242,
+          "text": "and elsewhere in this Annual Report on Form 10-K.\nThe investment of our cash, cash equivalents and investments is subject to risks which may cause losses and affect the liquidity of these investments.\nAs of December 31, 2023, we had approximately $13.3 billion in cash, cash equivalents and investments, which are subject to general credit, liquidity, market, inflation and interest rate risks. We may realize losses in the fair value of these investments. In addition, if our investments cease paying or reduce the amount of interest paid to us, our interest income would suffer. These and other market risks associated with our investment portfolio may adversely affect our results of operations, liquidity and financial condition.\nRisks related to our business and operations\nWe may encounter difficulties in managing the development and expansion of our company.\nAs of December 31, 2023, we had approximately 5,600 full-time employees in 19 countries, and we may increase our number of employees and the scope of our operations. To manage this global expansion, we must continue to implement and improve our managerial, operational and financial systems, expand our facilities and recruit and train qualified personnel. Our management may need to divert significant attention away from our day-to-day activities to manage these development activities.",
+          "rank": -7.487043150340616
+        },
+        {
+          "id": 1850,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 14,
+          "text": " of our second commercial product, mRESVIA, our mRNA respiratory syncytial virus (RSV) vaccine for older adults. In 2024, we achieved net product sales of $3.1 billion, largely from sales of Spikevax.\nBeyond our commercial products, we continue to demonstrate the potential of our platform technology. In 2024, we shared four positive Phase 3 data readouts across our respiratory portfolio—for our next-generation COVID vaccine, our RSV vaccine for high-risk adults aged 18 to 59, our seasonal flu+COVID combination vaccine and our seasonal flu vaccine. In the area of oncology therapeutics, we continue to demonstrate the potential clinical benefit of our individualized neoantigen therapy (INT) (mRNA-4157), which is being developed in collaboration with Merck. We and Merck have rapidly expanded clinical studies to several tumor types and completed enrollment of the Phase 3 clinical trial for adjuvant melanoma in 2024. Additionally, in 2024, we also took steps to move two of our rare disease therapeutics programs—targeting propionic acidemia (PA) and methylmalonic acidemia (MMA)—toward registrational trials. We also achieved milestones in our latent and other vaccines franchise, including the initiation of a Phase 3 study of our norovirus vaccine.\nOur success in research and development is a testament to our platform. Moving forward, we are taking a paced approach to our research and development investment. We entered 2025 with a focus on a prioritized portfolio addressing our four franchises where there is unmet need.\nTHE mRNA OPPORTUNITY\nmRNA, the software of life",
+          "rank": -7.418438594905519
+        },
+        {
+          "id": 1720,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 342,
+          "text": " assuming we would not cancel these agreements. The actual amounts we pay in the future to the vendors under such agreements may differ from the cancelable open purchase order amounts of $3.0 billion.\nIn addition to the above obligations, we enter into a variety of agreements and financial commitments in the normal course of business. The terms generally allow us the option to cancel, reschedule, and adjust our requirements based on our business needs, prior to the delivery of goods or performance of services. It is not possible to predict the maximum potential amount of future payments under these agreements due to the conditional nature of our obligations and the unique facts and circumstances involved in each particular agreement.\nAs of December 31, 2023, we did not have any off-balance sheet arrangements that were material or reasonably likely to become material to our financial condition or results of operations.\n98\nItem 7A. Quantitative and Qualitative Disclosures about Market Risk\nInterest Rate Risk\nAs of December 31, 2023 and 2022, we had cash, cash equivalents, restricted cash, and investments in marketable securities of $13.3 billion and $18.2 billion, respectively. Our investment portfolio comprises money market funds and marketable debt securities (including U.S. Treasury securities, debt securities of U.S. government agencies and corporate entities, and commercial paper), which are classified as available-for-sale securities. Our primary investment objectives are the preservation of capital and the maintenance of liquidity, and our investment policy defines allowable investments based on quality of the institutions and financial instruments designed to minimize risk exposure. Our exposure to interest rate sensitivity is affected by changes in the general le",
+          "rank": -7.389868077772572
+        },
+        {
+          "id": 1783,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 405,
+          "text": "| | | 3,757  |\n| Corporate debt securities | | (1) | | | 562  | | | (79) | | | 3,518  | | | (80) | | | 4,080  |\n| Government debt securities | | —  | | | 8  | | | (4) | | | 143  | | | (4) | | | 151  |\n| Total | | $ | (4) | | | $ | 1,369  | | | $ | (147) | | | $ | 6,644  | | | $ | (151) | | | $ | 8,013  |\n| | | | | | | | | | | | |\n|\nAs of December 31, 2022:\n| | | | | | | | | | | |\n| | | | | | | | | | | | |\n| U.S. treasury securities | | $ | —  | | | $ | 128  | | | $ | —  | | | $ | —  | | | $ | —  | | | $ | 128  |\n| U.S. treasury notes | | (101) | | | 3,956  | | | (128) | | | 3,541  | | | (229) | | | 7,497  |\n| Corporate debt securities | | (138) | | | 3,505  | | | (88) | | | 1,890  | | | (226) | | | 5,395  |\n| Government debt securities | | (2) | | | 46  | | | (7) | | | 93  | | | (9) | | | 139  |\n| Total | | $ | (241) | | | $ | 7,635  | | | $ | (223) | | | $ | 5,524  | | | $ | (464) | | | $ | 13,159  |\nAt December 31, 2023 and 2022, we held 392 and 582 available-for-sale securities, respectively, out of our total investment portfolio that were in a continuous unrealized loss position. We neither intend to sell these investments nor conclude that we are more-likely-than-not that we will have to sell them before recovery of their carrying values. We also believe that we will be able to collect both principal and interest amounts due to us at maturity.\n124\nAssets and Liabilities Measured at Fair Value on a Recurring Basis\nThe following tables summarize our financial assets measured at fair value on a recurring basis as of December 31, 2023 and 2022 (in millions):\n| | | | | | | | | | | | | | | | | | | | |\n| | | Fair value at December 31, 2023 | | Fair Value Measurement Using\n| | | | Level 1 | | Level 2\n| Assets: | | | | | |",
+          "rank": -6.446977166617236
+        },
+        {
+          "id": 1851,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 15,
+          "text": "r research and development investment. We entered 2025 with a focus on a prioritized portfolio addressing our four franchises where there is unmet need.\nTHE mRNA OPPORTUNITY\nmRNA, the software of life\nmRNA transfers the information stored in our genes to the cellular machinery that makes all the proteins required for life. Our genes are stored as sequences of DNA which contain the instructions to make specific proteins. DNA serves as a hard drive, safely storing these instructions in the cell’s nucleus until they are needed by the cell.\nWhen a cell needs to produce a protein, the instructions to make that protein are copied from the DNA to mRNA, which serves as the template for protein production. Each mRNA molecule contains the instructions to produce a specific protein with a distinct function in the body. mRNA transmits those instructions to cellular machinery, called ribosomes, that make copies of the required protein.\nWe see mRNA functioning as the “software of life.” Every cell uses mRNA to provide real time instructions to make the proteins necessary to drive all aspects of biology, including in human health and disease. This was codified as the central dogma of molecular biology over 60 years ago, and is exemplified in the schematic below.\n6\nTable of Contents\nThe structure of mRNA",
+          "rank": -6.435434017425807
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.040844299999662326
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6747,
+    "completion_tokens": 1898,
+    "total_tokens": 8645
+  },
+  "elapsed_seconds": 41.27121670000088,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

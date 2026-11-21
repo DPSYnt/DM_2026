@@ -1,0 +1,62 @@
+{
+  "question_id": "FQA-1373715-08",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "deferred revenue",
+        "limit": 5
+      },
+      "result": [
+        {
+          "id": 572,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 172,
+          "text": "ing delivered on-site or through publicly available classes. Typical payment terms require our customers to pay us within 30 days from the invoice date.\nContracts with multiple performance obligations\nWe enter into contracts that can include various combinations of products and services, which are generally capable of being distinct and accounted for as separate performance obligations. We evaluate the terms and conditions included within our customer contracts to ensure appropriate revenue recognition, including whether products and services are considered distinct performance obligations that should be accounted for separately versus together. For contracts with multiple performance obligations, the transaction price is allocated to the separate performance obligations on a relative SSP basis. We determine SSP by considering the historical selling price of these performance obligations in similar transactions as well as other factors, including, but not limited to, competitive pricing of similar products, other software vendor pricing, industry publications and current pricing practices.\n62\nTable of Contents\nContract balances\nDeferred revenue consists primarily of payments received related to unsatisfied performance obligations at the end of the period. Once our services are available to customers, we record amounts due in accounts receivable and in deferred revenue. To the extent we bill customers in advance of the billing period commencement date, the accounts receivable and corresponding deferred revenue amounts are netted to zero on our consolidated balance sheets, unless such amounts have been paid as of the balance sheet date.\nDeferred Commissions",
+          "rank": -6.617665153618352
+        },
+        {
+          "id": 573,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 173,
+          "text": "ounts receivable and corresponding deferred revenue amounts are netted to zero on our consolidated balance sheets, unless such amounts have been paid as of the balance sheet date.\nDeferred Commissions\nDeferred commissions are the incremental selling costs that are associated with acquiring customer contracts and consist primarily of sales commissions paid to our sales organization and referral fees paid to independent third parties. Deferred commissions also include the associated payroll taxes and fringe benefit costs associated with payments to our sales employees to the extent they are incremental. Commissions and referral fees earned upon the execution of initial and expansion contracts are primarily deferred and amortized over a period of benefit that we have determined to be five years. Commissions earned upon the renewal of customer contracts are deferred and amortized over the average renewal term. Additionally, for self-hosted offerings, consistent with the recognition of subscription revenue for self-hosted offerings, a portion of the commission cost is expensed upfront when the self-hosted offering is made available, and the remaining portion of the commission cost is expensed over the period of benefit. We determine the period of benefit by taking into consideration our customer contracts, our technology life cycle and other factors. The amortization of deferred commissions is included in sales and marketing expense in our consolidated statements of comprehensive income. There was no impairment loss in relation to the incremental selling costs capitalized for all periods presented.\nFair Value Measurements",
+          "rank": -6.572081141494785
+        },
+        {
+          "id": 559,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 159,
+          "text": "3\n| Assets | | |\n| Current assets: | | |\n| Cash and cash equivalents | $ | 2,304  | | | $ | 1,897  |\n| Short-term investments | 3,458  | | | 2,980  |\n| Accounts receivable, net | 2,240  | | | 2,036  |\n| Current portion of deferred commissions | 517  | | | 461  |\n| Prepaid expenses and other current assets | 668  | | | 403  |\n| | | |\n| Total current assets | 9,187  | | | 7,777  |\n| Deferred commissions, less current portion | 999  | | | 919  |\n| Long-term investments | 4,111  | | | 3,203  |\n| Property and equipment, net | 1,763  | | | 1,358  |\n| Operating lease right-of-use assets | 693  | | | 715  |\n| Intangible assets, net | 209  | | | 224  |\n| Goodwill | 1,273  | | | 1,231  |\n| Deferred tax assets | 1,385  | | | 1,508  |\n| Other assets | 763  | | | 452  |\n| Total assets | $ | 20,383  | | | $ | 17,387  |\n| Liabilities and Stockholders’ Equity | | |\n| Current liabilities: | | |\n| Accounts payable | $ | 68  | | | $ | 126  |\n| Accrued expenses and other current liabilities | 1,369  | | | 1,365  |\n| Current portion of deferred revenue | 6,819  | | | 5,785  |\n| Current portion of operating lease liabilities | 102  | | | 89  |\n| | | |\n| | | |\n| Total current liabilities | 8,358  | | | 7,365  |\n| Deferred revenue, less current portion | 95  | | | 81  |\n| | | |\n| Operating lease liabilities, less current portion | 687  | | | 707  |\n| Long-term debt, net | 1,489  | | | 1,488  |\n| Other long-term liabilities | 145  | | | 118  |\n| Total liabilities | 10,774  | | | 9,759  |\n| Commitments and contingencies | | |\n| Stockholders’ equity: | | |\n|\nPreferred stock, $0.001 par value; 10,000 shares authorized; no shares issued or outstanding\n| —  | | | —  |\n|",
+          "rank": -6.52220093118134
+        },
+        {
+          "id": 599,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 199,
+          "text": "ues of $2.2 billion and $1.7 billion, respectively, which were not designated as hedging instruments. The gross fair value of these foreign currency forward contracts was immaterial as of December 31, 2024 and 2023. The gains (losses) recognized for foreign currency forward contracts from derivatives not designated as hedging instruments were immaterial for the years ended December 31, 2024, 2023 and 2022. Realized gains (losses) from settlement of the derivative assets and liabilities are classified as investing activities in the consolidated statements of cash flows.\nAll foreign currency forward contracts, both designated and not designated as hedging instruments, are classified within Level 2 as the valuation inputs are based on quoted prices and market observable data of similar instruments in active markets, such as currency spot and forward rates.\n(9) Deferred Revenue and Performance Obligations\nRevenues recognized from beginning period deferred revenue during the years ended December 31, 2024 and 2023 were $5.7 billion and $4.6 billion, respectively.\nRemaining Performance Obligations\nTransaction price allocated to remaining performance obligations (“RPO”) represents contracted revenue that has not yet been recognized, which includes deferred revenue and non-cancellable amounts that will be invoiced and recognized as revenues in future periods. RPO excludes contracts that are billed in arrears, such as certain time and materials contracts, as we apply the “right to invoice” practical expedient under relevant accounting guidance.",
+          "rank": -6.383604233876371
+        },
+        {
+          "id": 565,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 165,
+          "text": " | | 1,604  | | | 1,401  |\n| Deferred income taxes | 98  | | | (857) | | | 15  |\n| | | | | |\n| | | | | |\n| | | | | |\n| | | | | |\n| | | | | |\n| | | | | |\n| | | | | |\n| Other | (51) | | | —  | | | 17  |\n| Changes in operating assets and liabilities, net of effect of business combinations: | | | | |\n| Accounts receivable | (254) | | | (300) | | | (340) |\n| Deferred commissions | (713) | | | (717) | | | (566) |\n| Prepaid expenses and other assets | (332) | | | (203) | | | (39) |\n| Accounts payable | (52) | | | (142) | | | 172  |\n| Deferred revenue | 1,179  | | | 1,085  | | | 904  |\n| Accrued expenses and other liabilities | 107  | | | 176  | | | 43  |\n| Net cash provided by operating activities | 4,267  | | | 3,398  | | | 2,723  |\n| Cash flows from investing activities: | | | | |\n| Purchases of property and equipment | (852) | | | (694) | | | (550) |\n| Business combinations, net of cash acquired | (113) | | | (279) | | | (91) |\n| Purchases of other intangibles | (40) | | | (3) | | | —  |\n| Purchases of investments | (5,031) | | | (4,634) | | | (4,038) |\n| Purchases of non-marketable investments | (181) | | | (75) | | | (167) |\n| Sales and maturities of investments | 3,752  | | | 3,522  | | | 2,245  |\n| Other | (36) | | | (4) | | | 18  |\n| Net cash used in investing activities | (2,501) | | | (2,167) | | | (2,583) |\n| Cash flows from financing activities: | | | | |\n| Repayments of convertible senior notes attributable to principal | —  | | | —  | | | (94) |\n| Proceeds from employee stock plans | 237  | | | 194  | | | 177  |\n|\nRepurchases of common stock\n| (696) | | | (538) | | | —  |\n| Taxes paid related to net share settlement of equity awards | (700) | | | (459) | | | (427) |\n| Business combination | (184) | | | —  | | | —  |\n| | | | | |\n|",
+          "rank": -5.587895166960109
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.04791769999974349
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4664,
+    "completion_tokens": 3130,
+    "total_tokens": 7794
+  },
+  "elapsed_seconds": 64.26758830000017,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

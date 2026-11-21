@@ -1,0 +1,179 @@
+{
+  "question_id": "FQA-1373715-04",
+  "events": [
+    {
+      "round": 1,
+      "tool": "discover_facts",
+      "arguments": {
+        "query": "operating expense",
+        "limit": 10
+      },
+      "result": [
+        {
+          "fact_name": "GeneralAndAdministrativeExpense",
+          "unit": "USD",
+          "records": 177,
+          "first_end": "2010-06-30",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "IncomeTaxExpenseBenefit",
+          "unit": "USD",
+          "records": 177,
+          "first_end": "2010-06-30",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "OperatingExpenses",
+          "unit": "USD",
+          "records": 177,
+          "first_end": "2010-06-30",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "OperatingIncomeLoss",
+          "unit": "USD",
+          "records": 177,
+          "first_end": "2010-06-30",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "ResearchAndDevelopmentExpense",
+          "unit": "USD",
+          "records": 177,
+          "first_end": "2010-06-30",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "SellingAndMarketingExpense",
+          "unit": "USD",
+          "records": 177,
+          "first_end": "2010-06-30",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "NonoperatingIncomeExpense",
+          "unit": "USD",
+          "records": 126,
+          "first_end": "2010-06-30",
+          "last_end": "2021-09-30"
+        },
+        {
+          "fact_name": "IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities",
+          "unit": "USD",
+          "records": 123,
+          "first_end": "2010-06-30",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
+          "unit": "USD",
+          "records": 123,
+          "first_end": "2010-06-30",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD",
+          "records": 123,
+          "first_end": "2010-06-30",
+          "last_end": "2025-06-30"
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.035250599999926635
+    },
+    {
+      "round": 2,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "operating expense",
+        "limit": 10
+      },
+      "result": [
+        {
+          "id": 569,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 169,
+          "text": "r the year ended December 31, 2024, was a reduction in depreciation expense of $101 million and an increase in net income of $81 million, or $0.39 per share basic and $0.39 per share diluted.\nSegments\nOur chief operating decision maker (“CODM”), the Chief Executive Officer, manages the Company’s business activities as a single operating and reportable segment at the consolidated level. Accordingly, our CODM uses consolidated net income to measure segment profit or loss, allocate resources and assess performance. Further, the CODM reviews and utilizes functional expenses (cost of revenues, sales and marketing, research and development, and general and administrative) at the consolidated level to manage the Company’s operations. Other segment items included in consolidated net income are interest income, other expense, net and the provision for (benefit from) income taxes, which are reflected in the consolidated statements of comprehensive income.\n61\nTable of Contents\nForeign Currency Translation and Transactions\nThe functional currency for most of our foreign subsidiaries is their respective local currency. Assets and liabilities of the wholly-owned non-U.S. Dollar functional currency subsidiaries are translated into U.S. Dollars at exchange rates in effect at each period end. Amounts classified in stockholders’ equity are translated at historical exchange rates. Revenues and expenses are translated at the average exchange rates during the period. The resulting translation adjustments are recorded in accumulated other comprehensive income (loss) as a component of stockholders’ equity. Foreign currency transaction gains and losses are included in other expense, net within the consolidated statements of comprehensive income, and were immaterial for all periods presented.",
+          "rank": -5.3732792074262345
+        },
+        {
+          "id": 580,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 180,
+          "text": "ts for all other leases are generally accounted for separately. Additionally, we do not record leases on the balance sheet that, at the lease commencement date, have a lease term of 12 months or less.\nOperating leases are included in operating lease right-of-use assets, current portion of operating lease liabilities, and operating lease liabilities, less current portion in our consolidated balance sheets. We did not have any financing leases in any of the periods presented.\nBusiness Combinations\nWe allocate the acquisition purchase price to the tangible and intangible assets acquired and liabilities assumed, based on their estimated fair values. The excess of the purchase price over the fair value of these assets acquired and liabilities assumed is recorded as goodwill. Allocation of the purchase price requires significant estimates in determining the fair value of acquired assets and assumed liabilities, especially with respect to intangible assets. Critical estimates include, but are not limited to, future expected cash flows, discount rates, revenue growth rates, the time and expense to recreate the assets and profit margin a market participant would receive. These estimates are inherently uncertain and unpredictable and, as a result, actual results may differ from estimates. During the measurement period, which may not be later than one year from the acquisition date, the Company may record adjustments to the fair value of these tangible and intangible assets acquired and liabilities assumed, with the corresponding offset to goodwill.\n65\nTable of Contents\nGoodwill and Intangible Assets",
+          "rank": -4.7371128461796435
+        },
+        {
+          "id": 561,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 161,
+          "text": "| | |\n| Sales and marketing | 3,854  | | | 3,301  | | | 2,814  |\n| Research and development | 2,543  | | | 2,124  | | | 1,768  |\n| General and administrative | 936  | | | 863  | | | 735  |\n| | | | | |\n| Total operating expenses | 7,333  | | | 6,288  | | | 5,317  |\n| Income from operations | 1,364  | | | 762  | | | 355  |\n| Interest income | 419  | | | 302  | | | 82  |\n|\nOther expense, net\n| (45) | | | (56) | | | (38) |\n| Income before income taxes | 1,738  | | | 1,008  | | | 399  |\n| Provision for (benefit from) income taxes | 313  | | | (723) | | | 74  |\n| Net income | $ | 1,425  | | | $ | 1,731  | | | $ | 325  |\n| Net income per share - basic | $ | 6.92  | | | $ | 8.48  | | | $ | 1.61  |\n| Net income per share - diluted | $ | 6.84  | | | $ | 8.42  | | | $ | 1.60  |\n| Weighted-average shares used to compute net income per share - basic | 205,834  | | | 204,137  | | | 201,430  |\n| Weighted-average shares used to compute net income per share - diluted | 208,423  | | | 205,591  | | | 203,535  |\n| Other comprehensive (loss) income: | | | | |\n| Foreign currency translation adjustments | $ | (93) | | | $ | 27  | | | $ | (70) |\n| Unrealized gains (losses) on investments, net of tax | 12  | | | 38  | | | (66) |\n|\nUnrealized gains (losses) on derivative instruments, net of tax\n| 50  | | | —  | | | —  |\n| Other comprehensive (loss) income | (31) | | | 65  | | | (136) |\n| Comprehensive income | $ | 1,394  | | | $ | 1,796  | | | $ | 189  |\n(1)Includes stock-based compensation as follows:\n| | | | | | | | | | | | | | | | | |\n|   | Year Ended December 31,\n|   | 2024 | | 2023 | | 2022\n| Cost of revenues: | | | | |\n| Subscription | $ | 250  | | | $ | 202  | | | $ | 157  |\n| Professional services and other | 46  | | | 52  | | | 67  |\n| Operating expenses: | | | | |",
+          "rank": -4.484757313779944
+        },
+        {
+          "id": 514,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 114,
+          "text": "rch 31 and September 30 due to payouts under our annual commission plans, purchases under our employee stock purchase plan, payouts under our bonus plans and coupon payments related to our 2030 Notes.\nNon-GAAP consolidated income from operations. Non-GAAP consolidated income from operations is identified as an additional measure of profit or loss. This non-GAAP measure is used by the chief operating decision maker to allocate resources and assess performance. We define non-GAAP consolidated income from operations as income from operations excluding certain non-cash or non-recurring items, including stock-based compensation expense, amortization of purchased intangibles, legal settlements and business combination and other related costs. We believe these adjustments provide useful supplemental information to investors and facilitate the analysis of our operating results and comparison of those results across reporting periods. The following table shows the reconciliation of our reported consolidated income from operations to non-GAAP consolidated income from operations.\n| | | | | | | | | | | | | | | | | |\n| | Year Ended December 31,\n| | 2024 | | 2023 | | 2022\n| |\n(in millions)\n|\nGAAP income from operations\n| $ | 1,364  | | | $ | 762  | | | $ | 355  |\n|\nStock-based compensation\n| 1,746  | | | 1,604  | | | 1,401  |\n|\nAmortization of purchased intangibles\n| 94  | | | 85  | | | 80  |\n|\nBusiness combination and other related costs\n| 33  | | | 38  | | | 24  |\n|\nLegal settlements\n| 17  | | | —  | | | —  |\n|\nNon-GAAP income from operations\n| $ | 3,254  | | | $ | 2,489  | | | $ | 1,860  |\n| | | | | |\n39\nTable of Contents",
+          "rank": -4.423875885852519
+        },
+        {
+          "id": 622,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 222,
+          "text": "| Gross increases | 73  | | | 63  | | | 38  |\n| | | | | |\n| | | | | |\n| Settlements | (3) | | | (1) | | | (2) |\n| Balance, end of period | $ | 291  | | | $ | 221  | | | $ | 159  |\n83\nTable of Contents\nAs of December 31, 2024, we had gross unrecognized tax benefits of approximately $291 million, of which $210 million would impact the effective tax rate, if recognized. We recognize accrued interest and penalties related to unrecognized tax benefits as income tax expense. Accrued interest and penalties included in our liability related to unrecognized tax benefits were $9 million and $6 million as of December 31, 2024 and 2023, respectively. The amount of unrecognized tax benefits could be reduced upon expiration of the applicable statutes of limitations. The potential reduction in unrecognized tax benefits during the next 12 months is not expected to be material. Interest and penalties accrued on these uncertain tax positions are recognized as income tax expense and will be released upon the expiration of the statutes of limitations. These amounts are also not material for any periods presented. Further, $68 million and $51 million of unrecognized tax benefits have been recorded as liabilities as of December 31, 2024 and 2023, respectively.\nWe are subject to taxation in the United States and foreign jurisdictions. As of December 31, 2024, our tax years 2004 to 2024 remain subject to examination in most jurisdictions.\nDue to differing interpretations of tax laws and regulations, tax authorities may dispute our tax filing positions. We periodically evaluate our exposures associated with our tax filing positions and believe that adequate amounts have been reserved for adjustments that may result from tax examinations.\n(17) Commitments and Contingencies\nOperating Leases",
+          "rank": -4.362286132199424
+        },
+        {
+          "id": 579,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 179,
+          "text": " software |    |\n3-5 years\n| Furniture and fixtures |    |\n3-7 years\n| Leasehold and other improvements |    | shorter of the lease term or estimated useful life\nCapitalized Software Development Costs\nSoftware development costs for software to be sold, leased or otherwise marketed are expensed as incurred until the establishment of technological feasibility, at which time those costs are capitalized until the product is available for general release to customers and amortized over the estimated life of the product. Costs and time incurred between the establishment of technological feasibility and product release have not been material, and all software development costs have been charged to research and development expense in our consolidated statements of comprehensive income.\nLeases\nWe determine if an arrangement is or contains a lease at inception. Operating lease right-of-use assets and liabilities are recognized at the lease commencement date based on the present value of lease payments over the lease term. Lease payments consist primarily of the fixed payments under the arrangement, less any lease incentives. We generally use an incremental borrowing rate estimated based on the information available at the lease commencement date to determine the present value of lease payments, unless the implicit rate is readily determinable. Lease expense for lease payments is recognized on a straight-line basis over the lease term.\nWe account for lease and non-lease components as a single lease component for office leases. Lease and non-lease components for all other leases are generally accounted for separately. Additionally, we do not record leases on the balance sheet that, at the lease commencement date, have a lease term of 12 months or less.",
+          "rank": -4.322314133652701
+        },
+        {
+          "id": 540,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 140,
+          "text": " movement of the U.S. Dollar had an immaterial impact on our expenses for the year ended December 31, 2024.\nInterest Income\n| | | | | | | | | | | | | | | | | |\n| | Year Ended December 31, | | % Change\n| | 2024 | | 2023 |\n| | | | | |\n| | (dollars in millions) | |\n|\nInterest income\n| $ | 419  | | | $ | 302  | | | 39  | %\n| Percentage of revenues | 4  | % | | 3  | % | |\nInterest income increased during the year ended December 31, 2024, compared to the prior year, primarily driven by an increase in investment income from our managed portfolio resulting from higher portfolio balances with higher interest rates.\n48\nTable of Contents\nOther Expense, net\n| | | | | | | | | | | | | | | | | |\n|   | Year Ended December 31, | | % Change\n|   | 2024 | | 2023 |\n| | | | | |\n|   | (dollars in millions) | |\n| Interest expense | $ | (23) | | | $ | (24) | | | (4  | %)\n| | | | | |\n| | | | | |\n| Other | (22) | | | (32) | | | (31  | %)\n|\nOther expense, net\n| $ | (45) | | | $ | (56) | | | (20  | %)\n| Percentage of revenues | —  | % | | (1%) | | |\n| | | | | |\nOther expense, net decreased by $11 million during the year ended December 31, 2024, compared to the prior year, primarily due to a decrease in net losses on equity investments.\nTo mitigate our risks associated with fluctuations in foreign currency exchange rates, we enter into foreign currency forward contracts with maturities of 12 months or less to hedge a portion of our net outstanding monetary assets and liabilities. These hedging contracts may reduce, but cannot entirely eliminate, the impact of adverse currency exchange rate movements. The gains (losses) recognized for these foreign currency forward contracts in other expense, net, were immaterial for each of the years ended December 31, 2024 and 2023.",
+          "rank": -3.863726537468325
+        },
+        {
+          "id": 597,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 197,
+          "text": "gress | 63  | | | 33  |\n| Property and equipment, gross | 3,271  | | | 2,643  |\n| Less: Accumulated depreciation | (1,508) | | | (1,285) |\n| Property and equipment, net | $ | 1,763  | | | $ | 1,358  |\nConstruction in progress consists of costs primarily related to leasehold and other improvements. Depreciation expense was $371 million, $372 million and $261 million for the years ended December 31, 2024, 2023 and 2022, respectively.\n(8) Derivative Contracts\nDerivatives Designated as Hedging Instruments\nWe entered into forward contracts to hedge a portion of our forecasted foreign currency denominated revenues during the year ended December 31, 2024. These forward contracts are recorded at fair value and have maturities of up to 34 months. As of December 31, 2024, we had outstanding cash flow hedges with total notional values of $1.7 billion. We classify cash flows related to our cash flow hedges as operating activities in our consolidated statements of cash flows.\nThe total gross fair values of derivatives designated as hedging instruments recorded within the consolidated balance sheets were as follows (in millions):\n| | | | | | | | | | | |\n| | | December 31, 2024 |\n|\nConsolidated Balance Sheets Location\n| |\n|\nPrepaid expenses and other current assets\n| | $ | 55  | |\n|\nOther assets\n| | $ | 10  | |\n| | | |\n|\nAccrued expenses and other current liabilities\n| | $ | (1) | |\n|\nOther long-term liabilities\n| | $ | —  | |\nAs of December 31, 2024, approximately $54 million of the pre-tax derivative gains from accumulated other comprehensive income (loss) is expected to be recognized in subscription revenues within the next 12 months.",
+          "rank": -3.764413468075433
+        },
+        {
+          "id": 524,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 124,
+          "text": "could result in material increases or decreases in our income tax expense in the period in which we make the change, which could have a material impact on our effective tax rate and operating results.\nWe calculate the current and deferred income tax provision based on estimates and assumptions that could differ from the actual results reflected in income tax returns filed in subsequent years and record adjustments based on filed income tax returns when identified. The amount of income taxes paid is subject to examination by U.S. federal, state and foreign tax authorities. The estimate of the potential outcome of any uncertain tax issue is subject to management’s assessment of relevant risks, facts and circumstances existing at that time. To the extent the assessment of such tax position changes, we record the change in estimate in the period in which we make the determination.\nChange in Accounting Estimate\nIn January 2024, we completed an assessment of the useful life of our data center equipment and determined we should increase the estimated useful life of data center equipment from four to five years. This change in accounting estimate was effective beginning fiscal year 2024. Refer to Note 2 “Summary of Significant Accounting Policies,” in the notes to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K for additional information on our change in estimated useful life of our data center equipment during 2024.\nComponents of Results of Operations\nRevenues",
+          "rank": -3.6554878206526995
+        },
+        {
+          "id": 582,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 182,
+          "text": " amount to the future undiscounted cash flows we expect the asset to generate. Any excess of the carrying value of the asset above its fair value is recognized as an impairment loss.\nAdvertising Costs\nAdvertising costs, excluding costs related to our annual Knowledge user conference and other user forums, are expensed as incurred and are included in sales and marketing expense. These costs for the years ended December 31, 2024, 2023 and 2022 were $295 million, $221 million and $201 million, respectively.\nStock-based Compensation\nWe recognize compensation expense related to stock options and restricted stock units (“RSUs”) with only service conditions on a straight-line basis over the requisite service period. For stock options and RSUs with service, performance and market conditions (performance-based RSUs (“PRSUs”)), expenses are recognized on a graded vesting basis over the requisite service period and for awards with performance conditions, when it is probable that the performance condition will be achieved. The probability of achievement is assessed periodically to determine whether the performance metric continues to be probable. When there is a change in the probability of achievement, any cumulative effect of the change is recognized in the period of the change and the remaining unrecognized compensation will be amortized prospectively over the respective vesting period. We recognize compensation expense related to shares issued pursuant to the employee stock purchase plan (“ESPP”) on a straight-line basis over the six-month offering period. We recognize compensation expense net of estimated forfeiture activity. Amounts withheld related to the minimum statutory tax withholding requirements paid by us on behalf of our employees are recorded as a liability and a re",
+          "rank": -3.5637867673681343
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.05721059999996214
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10025,
+    "completion_tokens": 8168,
+    "total_tokens": 18193
+  },
+  "elapsed_seconds": 169.04651120000017,
+  "rounds": 3,
+  "tool_calls": 2,
+  "status": "completed",
+  "answer_origin": "model"
+}

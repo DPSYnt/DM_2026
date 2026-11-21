@@ -1,0 +1,97 @@
+{
+  "question_id": "FQA-1321655-10",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "customer relationships scaling accounts",
+        "limit": 10
+      },
+      "result": [
+        {
+          "id": 316,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 315,
+          "text": "ng lease agreements, certain customer contracts, and other guarantees and financing arrangements.\n89\nTable of Contents\nPalantir Technologies Inc.\nNotes to Consolidated Financial Statements (continued)\nThe following table provides a reconciliation of cash, cash equivalents, and restricted cash reported within the consolidated balance sheets that sum to the total of the amounts shown in the consolidated statements of cash flows (in thousands):\n| | | | | | | | | | | | | | | | | |\n| | As of December 31,\n| | 2024 | | 2023 | | 2022\n| Cash and cash equivalents | $ | 2,098,524  | | | $ | 831,047  | | | $ | 2,598,540  |\n| Restricted cash included in prepaid expenses and other current assets | 7,704  | | | 370  | | | 16,244  |\n| Restricted cash included in other assets | 13,708  | | | 18,690  | | | 12,551  |\n| Total cash, cash equivalents, and restricted cash | $ | 2,119,936  | | | $ | 850,107  | | | $ | 2,627,335  |\nAccounts Receivable, Net\nAccounts receivable are recorded at the invoiced amount, net of an allowance for credit losses. The Company generally grants non-collateralized credit terms to its customers. Allowance for credit losses is based on the Company’s best estimate of probable losses inherent in its accounts receivable portfolio and is determined based on expectations of the customer’s ability to pay by considering factors such as customer type (commercial or government), historical experience, financial position of the customer, age of the accounts receivable, current economic conditions, and reasonable and supportable forward-looking factors about its portfolio and future economic conditions. Accounts receivable are written-off and charged against an allowance for credit losses when the Company has exhausted collection efforts without success. Based upon the Comp",
+          "rank": -7.6372501160603194
+        },
+        {
+          "id": 319,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 318,
+          "text": "declines in value are determined based on the specific identification method and are reported in other income (expense), net in the consolidated statements of operations.\nConcentrations of Credit Risk\nFinancial instruments that potentially subject the Company to significant concentrations of credit risk consist primarily of cash, cash equivalents, restricted cash, accounts receivable, marketable securities, and privately-held equity securities. Cash equivalents primarily consist of money market funds and U.S. Treasury securities with original maturities of three months or less, which are invested primarily with U.S. financial institutions. Cash deposits with financial institutions, including restricted cash, generally exceed federally insured limits. Management believes minimal credit risk exists with respect to these financial institutions and the Company has not experienced any losses on such amounts.\nThe Company is exposed to concentrations of credit risk with respect to accounts receivable presented in the consolidated balance sheets. The Company’s accounts receivable balances as of December 31, 2024 and 2023 were $575.0 million and $364.8 million, respectively. Customer I represented 26% and 15% of total accounts receivable as of December 31, 2024 and 2023, respectively, and no other customer represented more than 10% of total accounts receivable as of December 31, 2024 or 2023.\nFor the years ended December 31, 2024, 2023, and 2022, no customer represented 10% or more of total revenue.\n90\nTable of Contents\nPalantir Technologies Inc.\nNotes to Consolidated Financial Statements (continued)\nProperty and Equipment, Net",
+          "rank": -7.489594633625788
+        },
+        {
+          "id": 94,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 93,
+          "text": "gies and develop alternative products and services in addition to or in lieu of our platforms, either on their own or in collaboration with others, including our competitors. If we are unsuccessful in establishing or maintaining our relationships with these partners, our ability to compete in a given marketplace, secure certain customer contracts (including contracts for large or complex government procurement programs), or to grow our revenue would be impaired, and our results of operations may suffer. Even if we are successful in establishing and maintaining these relationships with our partners, we cannot assure you that these relationships will result in increased customer usage of our platforms or increased revenue. Additionally, if our partners’ brand, reputation, or products are negatively impacted in any way, that could impact our expected outcomes in those markets.\nEntry into certain joint ventures, channel sales relationships, platform partnerships, or strategic alliances now or in the future may be subject to government regulation, including review by U.S. or foreign government entities related to foreign direct investment. If a joint venture or similar arrangement were subject to regulatory review, such regulatory review might limit our ability to enter into the desired strategic alliance and thus our ability to carry out our long-term business strategy.",
+          "rank": -7.440215647965075
+        },
+        {
+          "id": 45,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 44,
+          "text": " make it more difficult for us to sell our platforms and services. As a result of these and other factors, our sales efforts typically require an extensive effort throughout a customer’s organization, a significant investment of human resources, expense and time, including by our senior management, and there can be no assurances that we will be successful in making a sale to a potential customer. If our sales efforts to a potential customer do not result in sufficient revenue to justify our investments, including in our growing direct sales force, our business, financial condition, and results of operations could be adversely affected.\nHistorically, existing customers have expanded their relationships with us, which has resulted in a limited number of customers accounting for a substantial portion of our revenue. If existing customers do not make subsequent purchases from us or renew their contracts with us, or if our relationships with our largest customers are impaired or terminated, our revenue could decline, and our results of operations would be adversely impacted.\nWe derive a significant portion of our revenue from existing customers that expand their relationships with us. Increasing the size and number of the deployments of our existing customers is a major part of our growth strategy. We may not be effective in executing this or any other aspect of our growth strategy.",
+          "rank": -7.3230407422287636
+        },
+        {
+          "id": 18,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 17,
+          "text": "evenue from our top twenty customers during the trailing twelve months ended December 31, 2023 was $54.6 million, demonstrating our expanding relationships with existing customers.\nSales and Marketing\nOur approach to sales and marketing is built around discussions with existing and prospective customers in order to understand the principal challenges our customers face and identify ways in which our software platforms can provide long-term value and results. We continue to evaluate and refine our sales and marketing approach as we develop relationships with existing and prospective customers. For example, beginning in 2023, we introduced AIP bootcamps to the initial stages of our customer acquisition process, which helped to accelerate these discussions and provide an opportunity for our customers to experience our platforms through their own use cases in days.\nCustomer Acquisition\nOur customer acquisition strategy generally targets large-scale, hard-to-execute opportunities at large government and commercial institutions. The high installation costs, high failure risks, complexity of data environments, and the long sales cycles associated with these opportunities raise the barriers to entry for competition. The larger, more complex, and more technologically demanding the problem, the more likely we are to succeed. Additionally, our focus in the short term remains making our principal software platforms available to an increasingly broad swath of our potential market. We believe that every institution faces challenges that our platforms and products were designed to address.",
+          "rank": -6.674813145542453
+        },
+        {
+          "id": 259,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 258,
+          "text": "f the U.S. Department of Health and Human Services, we treat each of those agencies as a separate customer given that the governing structures and procurement processes of each agency are independent.\nWe have built lasting and significant customer relationships and partnerships with some of the world’s leading government institutions and companies. As of December 31, 2024, we expect to generate revenue from contracts closed during the three months and year ended December 31, 2024 for an additional 4.7 and 3.6 years, respectively, on a dollar-weighted average contract duration basis. Dollar-weighted average contract duration represents the length of time we expect to generate revenue on average, based on the total potential lifetime length and value of contracts entered into with, or awarded by, our customers at the time of contract execution, presuming that our customers will exercise all of the contractual options available to them and no termination of contracts, although many of our contracts are subject to termination provisions, including for convenience, and there can be no guarantee that contracts are not terminated or that contract options will be exercised. We calculate this duration on a dollar-weighted basis to adjust for smaller deals. The timing of our customer billings and receipt of payments varies from contract to contract. Our average revenue for the top twenty customers during the trailing twelve months ended December 31, 2024 was $64.6 million, which grew 18% from an average of $54.6 million in revenue from the top twenty customers during the trailing twelve months ended December 31, 2023, demonstrating our expanding relationships with existing customers.",
+          "rank": -6.424941885318237
+        },
+        {
+          "id": 108,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 107,
+          "text": "nd disputes by third parties, including intellectual property claims and disputes, or may not generate sufficient financial return to offset additional costs and expenses related to such transactions;\n•costs and potential difficulties associated with the requirement to test and assimilate the internal control processes of the acquired business;\n•we may encounter difficulties or unforeseen expenditures assimilating or integrating the businesses, technologies, infrastructure, products, personnel, or operations of the acquired companies, particularly if the key personnel of the\n29\nTable of Contents\nacquired company choose not to work for us or if we are unable to retain key personnel, if their technology is not easily adapted to work with ours, or if we have difficulty retaining the customers of any acquired business due to changes in ownership, management, or otherwise;\n•we may not realize the expected benefits of the transaction;\n•an acquisition may disrupt our ongoing business, divert resources, increase our expenses, result in unfavorable public perception, and distract our management;\n•an acquisition may result in a delay or reduction of customer purchases for both us and the company acquired due to customer uncertainty about continuity and effectiveness of service from either company;\n•the potential impact on relationships with existing customers, vendors, and distributors as business partners as a result of acquiring another company or business that competes with or otherwise is incompatible with those existing relationships;\n•the potential that our due diligence of the applicable company or business does not identify significant problems or liabilities, or that we underestimate the costs and effects of identified liabilities;",
+          "rank": -6.185666109825551
+        },
+        {
+          "id": 260,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 259,
+          "text": " from an average of $54.6 million in revenue from the top twenty customers during the trailing twelve months ended December 31, 2023, demonstrating our expanding relationships with existing customers.\nOrganizations in the commercial and government sectors face similar challenges when it comes to managing data, and we intend to expand our reach in both markets moving forward. Our decisions about which customer relationships require further investment may change over time, based on our assessment of the potential long-term value that our software can generate for them. We conduct pilots and bootcamps with customers, generally at our own expense and without a guarantee of future returns, in order to access a unique set of opportunities that others may pass over for lack of resources and shorter investment horizons. We manage customers at the account level, not by industry or sector, so that we can optimize on the specific growth opportunities for each customer. In the year ended December 31, 2024, 55% of our revenue came from government customers and 45% came from commercial customers.\nOur U.S. customers have been a meaningful source of revenue growth for our business. In the year ended December 31, 2024, we generated 66% of our revenue from customers in the United States and the remaining 34% from non-U.S. customers. Revenue from our U.S. customers during the trailing twelve months ended December 31, 2024 was $1.9 billion, which grew 38% from the prior twelve-month period. We expect that U.S. customers will continue to be a source of significant revenue growth for us.",
+          "rank": -6.128669281774348
+        },
+        {
+          "id": 129,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 128,
+          "text": "ird parties have no obligation to renew their agreements with us on commercially reasonable terms, or at all. In addition, if we fail to meet the minimum usage commitments we have in place with third-party cloud hosting providers, we may be required to pay certain penalties or fees, including the difference between the minimum usage commitments and our actual usage, which could negatively affect our financial condition and results of operations. If AWS, Microsoft Azure, or other third parties increase pricing terms, terminate or seek to terminate our contractual relationship, establish more favorable relationships with our competitors, change or interpret their terms of service or policies in a manner that is unfavorable to us, or fall out of favor with our customers who use our cloud-based services, we may be required to transfer to other cloud providers or invest in a private cloud. If we are required to transfer to other cloud providers or invest in a private cloud, we could incur significant costs and experience possible service interruption in connection with doing so, or risk loss of customer contracts if they are unwilling to accept such a change.\nA failure to maintain our relationships with our third-party providers (or obtain adequate replacements), and to receive services from such providers that do not contain any material errors or defects, could adversely affect our ability to deliver effective products and solutions to our customers and adversely affect our business and results of operations.\nOur policies regarding customer confidential information and support for individual privacy and civil liberties could cause us to experience adverse business and reputational consequences.",
+          "rank": -6.093576604227435
+        },
+        {
+          "id": 84,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 83,
+          "text": "nts in our research, development, services, marketing, and sales functions in order to respond to competition, and there can be no assurance that we will be able to compete successfully in the future.\nMany of our existing competitors have, and some of our potential competitors could have, substantial competitive advantages such as:\n•greater name recognition, longer operating histories, and larger customer bases;\n•larger sales and marketing budgets and resources and the capacity to leverage their sales efforts and marketing expenditures across a broader portfolio of products;\n•broader, deeper, or otherwise more established relationships with technology, channel and distribution partners, and customers;\n•wider geographic presence or greater access to larger potential customer bases;\n•greater focus in specific geographies;\n•lower labor and research and development costs;\n•larger and more mature intellectual property portfolios; and\n•substantially greater financial, technical, and other resources to provide services, to make acquisitions, and to develop and introduce new products and capabilities.",
+          "rank": -5.966580885064057
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.028895100000227103
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6268,
+    "completion_tokens": 2792,
+    "total_tokens": 9060
+  },
+  "elapsed_seconds": 48.49222709999958,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

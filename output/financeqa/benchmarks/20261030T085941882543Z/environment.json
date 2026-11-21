@@ -1,0 +1,32 @@
+﻿{
+    "evaluator_sha256":  "0ff1a77e00f9d5b2e269b8fff3e602eb8c46d70c2d2c2f7254f0d41824906fbe",
+    "ollama_version":  "0.40.13",
+    "test_questions":  19,
+    "model":  {
+                  "name":  "qwen3:4b",
+                  "model":  "qwen3:4b",
+                  "modified_at":  "2026-10-30T00:04:04.0295693+08:00",
+                  "size":  2497293931,
+                  "digest":  "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+                  "details":  {
+                                  "parent_model":  "",
+                                  "format":  "gguf",
+                                  "family":  "qwen3",
+                                  "families":  [
+                                                   "qwen3"
+                                               ],
+                                  "parameter_size":  "4.0B",
+                                  "quantization_level":  "Q4_K_M",
+                                  "context_length":  262144,
+                                  "embedding_length":  2560,
+                                  "runner":  "ggml"
+                              },
+                  "capabilities":  [
+                                       "completion",
+                                       "tools",
+                                       "thinking"
+                                   ]
+              },
+    "captured_at":  "2026-10-30T17:05:37.3221730+08:00",
+    "train_questions":  37
+}

@@ -1,0 +1,1 @@
+{"split": "test", "mode": "judge_api", "expected_questions": 19, "evaluation_complete": true, "support_percentage": 78.94736842105263, "average_support_percentage": 78.33333333333333, "model_calls": 19}

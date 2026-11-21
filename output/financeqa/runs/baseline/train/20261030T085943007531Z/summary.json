@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "questions": 37,
+  "usage": {
+    "prompt_tokens": 255236,
+    "completion_tokens": 182414,
+    "total_tokens": 437650
+  },
+  "elapsed_seconds": 3689.9999079999975,
+  "tool_calls": 68,
+  "model_answers": 37,
+  "abstentions": 0
+}

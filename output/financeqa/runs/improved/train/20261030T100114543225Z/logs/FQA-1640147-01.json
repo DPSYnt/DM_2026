@@ -1,0 +1,63 @@
+{
+  "question_id": "FQA-1640147-01",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "strategic initiative",
+        "limit": 5,
+        "source": ""
+      },
+      "result": [
+        {
+          "id": 1205,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 218,
+          "text": "valents and investments.\nOther Income (Expense), Net\n| | | | | | | | | | | | | | | | | |\n| | Fiscal Year Ended January 31, | |\n| | 2025 | | 2024 | | % Change\n| | | | | |\n| | (dollars in thousands) | |\n| | | | | |\n| | | | | |\n|\nImpairments related to strategic investments in non-marketable equity securities\n| $ | (11,578) | | $ | (3,101) | | 273%\n|\nNet unrealized gains (losses) on strategic investments in marketable equity securities\n| (2,428) | | 15,197 | | (116%)\n|\nNet realized gains (losses) on strategic investments in equity securities(1)\n| (17,414) | | 34,713 | | (150%)\n| | | | | |\n| Other | (3,919) | | (1,922) | | 104%\n|\nOther income (expense), net\n| $ | (35,339) | | $ | 44,887 | | (179%)\n________________\n(1)The net realized gains on strategic investments in equity securities for the fiscal year ended January 31, 2024 include primarily a remeasurement gain of $34.0 million recognized on a previously held equity interest as a result of a business combination completed during fiscal 2024. See Note 7, “Business Combinations,” to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K for further details. For strategic investments in equity securities sold, the realized gains or losses represent the difference between the sale proceeds and the carrying value of the securities at the beginning of the period or the purchase date, if later.",
+          "rank": -4.564368285218713
+        },
+        {
+          "id": 1296,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 309,
+          "text": "in other assets | | | | | $ | 301,232  | | | $ | 234,365  |\nThe following table summarizes the gains and losses associated with the Company’s strategic investments in equity securities (in thousands):\n| | | | | | | | | | | | | | | | | | | |\n| | Fiscal Year Ended January 31, | |\n| | 2025 | | 2024 | | 2023 | |\n| | | | | | | |\n|\nUnrealized gains (losses) on non-marketable equity securities under Measurement Alternative:\n| | | | | | |\n| Impairments | $ | (11,578) | | | $ | (3,101) | | | $ | (38,036) | | |\n| Upward adjustments | —  | | | —  | | | 4,125  | | |\n| | | | | | | |\n|\nNet unrealized gains (losses) on marketable equity securities\n| (2,428) | | | 15,197  | | | (12,524) | | |\n|\nNet unrealized gains (losses) on strategic investments in equity securities\n| (14,006) | | | 12,096  | | | (46,435) | | |\n|\nNet realized gains (losses) on strategic investments in equity securities(1)\n| (17,414) | | | 34,713  | | | —  | | |\n| | | | | | | |\n| Total—included in other income (expense), net | $ | (31,420) | | | $ | 46,809  | | | $ | (46,435) | | |\n| | | | | | | |\n| | | | | | | |\n________________\n(1)The net realized gains on strategic investments in equity securities for the fiscal year ended January 31, 2024 include primarily a remeasurement gain of $34.0 million recognized on a previously held equity interest as a result of a business combination completed during fiscal 2024. See Note 7, “Business Combinations,” for further details. For strategic investments in equity securities sold, the realized gains or losses represent the difference between the sale proceeds and the carrying value of the securities at the beginning of the period or the purchase date, if later.",
+          "rank": -4.507289228995998
+        },
+        {
+          "id": 1224,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 237,
+          "text": "dging activities. In addition, a strengthening of the U.S. dollar makes our platform more expensive for international customers, which may slow down consumption.\n78\nTable of Contents\nOther Market Risk\nOur strategic investments consist primarily of (i) non-marketable equity securities recorded at cost minus impairment, if any, and adjusted for observable transactions for the same or similar investments of the same issuer (referred to as the Measurement Alternative), and (ii) marketable equity securities. These strategic investments are subject to a wide variety of market-related risks, including volatility in the public and private markets, that could substantially reduce or increase the carrying value of our investments, causing our financial results to fluctuate. Strategic investments are subject to periodic impairment analyses, which involves an assessment of both qualitative and quantitative factors, including the investee’s financial metrics, market acceptance of the investee’s product or technology, and the rate at which the investee is using its cash.\nThe following table presents our strategic investments by type (in thousands):\n| | | | | | | | | | | | | | | |\n| | | | | | January 31, 2025 | | January 31, 2024\n| | | | | | | |\n| Equity securities: | | | | | | |\n| Non-marketable equity securities under Measurement Alternative | | | | | $ | 281,158  | | | $ | 190,238  |\n| Non-marketable equity securities under equity method | | | | | 5,491  | | | 5,307  |\n| Marketable equity securities | | | | | 13,833  | | | 37,320  |\n| Debt securities: | | | | | | |\n| Non-marketable debt securities | | | | | 750  | | | 1,500  |\n| Total strategic investments—included in other assets | | | | | $ | 301,232  | | | $ | 234,365  |",
+          "rank": -4.454370904306523
+        },
+        {
+          "id": 836,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 194,
+          "text": "\n|\nNet unrealized gains (losses) on strategic investments in marketable equity securities\n| 15,197 | | (12,524) | | (221%)\n|\nRealized gains on strategic investments in non-marketable equity securities\n| 34,713 | | — | | NM\n| Other | (1,922) | | (1,130) | | 70%\n|\nOther income (expense), net\n| $ | 44,887 | | $ | (47,565) | | (194%)\nNM - Not meaningful.\nOther income (expense), net increased $92.5 million for the fiscal year ended January 31, 2024, compared to the prior fiscal year, primarily due to (i) a decrease in impairments recorded on our strategic investments in non-marketable equity securities, (ii) a remeasurement gain recognized on a previously held equity interest as a result of a business combination completed during the fiscal year ended January 31, 2024, and (iii) changes in net unrealized gains or losses on our strategic investments in marketable equity securities. See Note 5, “Fair Value Measurements,” and Note 7, “Business Combinations,” to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K for further details.\nBenefit from Income Taxes\n| | | | | | | | | | | | | | | | | | | | | | | |\n| | | | | | Fiscal Year Ended January 31, | |\n| | | | | | | | 2024 | | 2023 | | % Change\n| | | | | | | | | | | |\n| | | | | | (dollars in thousands) | |\n| Loss before income taxes | | | | | | | $ | (849,223) | | $ | (815,993) | | 4%\n|\nBenefit from income taxes\n| | | | | | | (11,233) | | (18,467) | | (39%)\n| Effective tax rate | | | | | | | 1.3% | | 2.3% | |",
+          "rank": -4.337243692444764
+        },
+        {
+          "id": 721,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 79,
+          "text": "ly mitigate and that may be amplified by our existing business. Finally, our acquisitions or investments may result in disputes or litigation, including in connection with the achievement of earnouts.\nAs part of our corporate development program, we invest in companies to support our key business initiatives. These companies range from early, growth stage companies still defining their strategic direction to mature companies with established revenue streams. Our strategic investments are subject to risk of inability to achieve the desired strategic synergies and partial or total loss of investment capital. Furthermore, our competitors may invest in these companies alongside us, and may obtain information about our corporate development program or other business plans. The financial success of our investment is typically dependent on an exit in favorable market conditions. To the extent any of the companies in which we invest are not successful, which can include failure to achieve strategic business objectives as well as failure to achieve a favorable exit, we could recognize an impairment or loss on all or part of our investment. In addition, in certain cases we may be required to consolidate one or more of our strategic investee’s financial results into ours. Fluctuations in any such investee’s financial results, due to general market conditions, bank failures, or otherwise, could negatively affect our consolidated financial condition, results of operations, cash flows, or the price of our common stock. If one or more of such investees fails to timely provide us with information necessary for the preparation of our consolidated financial statements and disclosures, we may be unable to report our financial results in a timely manner, which would negatively affect our b",
+          "rank": -4.315698050383564
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.009041000000252097
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5169,
+    "completion_tokens": 3224,
+    "total_tokens": 8393
+  },
+  "elapsed_seconds": 66.15061539999988,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

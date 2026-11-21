@@ -1,0 +1,131 @@
+{
+  "question_id": "FQA-1640147-09",
+  "events": [
+    {
+      "round": 1,
+      "tool": "discover_facts",
+      "arguments": {
+        "query": "profit",
+        "limit": 10
+      },
+      "result": [
+        {
+          "fact_name": "GrossProfit",
+          "unit": "USD",
+          "records": 65,
+          "first_end": "2019-01-31",
+          "last_end": "2025-07-31"
+        },
+        {
+          "fact_name": "NetIncomeLoss",
+          "unit": "USD",
+          "records": 65,
+          "first_end": "2019-01-31",
+          "last_end": "2025-07-31"
+        },
+        {
+          "fact_name": "OperatingIncomeLoss",
+          "unit": "USD",
+          "records": 65,
+          "first_end": "2019-01-31",
+          "last_end": "2025-07-31"
+        },
+        {
+          "fact_name": "ProfitLoss",
+          "unit": "USD",
+          "records": 39,
+          "first_end": "2021-01-31",
+          "last_end": "2025-07-31"
+        },
+        {
+          "fact_name": "NetIncomeLossAttributableToNoncontrollingInterest",
+          "unit": "USD",
+          "records": 38,
+          "first_end": "2021-01-31",
+          "last_end": "2025-07-31"
+        },
+        {
+          "fact_name": "BusinessAcquisitionsProFormaNetIncomeLoss",
+          "unit": "USD",
+          "records": 2,
+          "first_end": "2022-01-31",
+          "last_end": "2023-01-31"
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.016876600000614417
+    },
+    {
+      "round": 2,
+      "tool": "sql_query",
+      "arguments": {
+        "sql": "SELECT end_date, value FROM financial_facts WHERE cik = 1640147 AND fact_name = 'NetIncomeLoss' ORDER BY end_date DESC LIMIT 2"
+      },
+      "result": {
+        "error": "ValueError: Use the named parameter :cik to filter this company"
+      },
+      "ok": false,
+      "elapsed_seconds": 0.0001019000001178938
+    },
+    {
+      "round": 3,
+      "tool": "sql_query",
+      "arguments": {
+        "sql": "SELECT end_date, value FROM financial_facts WHERE fact_name = 'NetIncomeLoss' AND cik = :cik ORDER BY end_date DESC LIMIT 2"
+      },
+      "result": {
+        "error": "OperationalError: no such column: value"
+      },
+      "ok": false,
+      "elapsed_seconds": 0.0005183000002944027
+    },
+    {
+      "round": 4,
+      "tool": "sql_query",
+      "arguments": {
+        "sql": "SELECT end_date, amount FROM financial_facts WHERE fact_name = 'NetIncomeLoss' AND cik = :cik ORDER BY end_date DESC LIMIT 2"
+      },
+      "result": {
+        "error": "OperationalError: no such column: amount"
+      },
+      "ok": false,
+      "elapsed_seconds": 0.00043449999975564424
+    },
+    {
+      "round": 5,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "profitability",
+        "limit": 2
+      },
+      "result": [
+        {
+          "id": 1037,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 50,
+          "text": "r operating and financial results could differ materially from our expectations, and our business could suffer.\nWe may not have visibility into our future financial position and results of operations.\nCustomers generally consume our platform by using compute, storage, and/or data transfer resources. Unlike a subscription-based business model, in which revenue is recognized ratably over the term of the subscription, we generally recognize revenue on consumption. Because our customers have flexibility in the timing of their consumption, we do not have the visibility into the timing of revenue recognition that a typical subscription-based software company has. Customer consumption fluctuates from time to time, and there is a risk that customers will consume our platform at lower levels than we expect, including in response to new software releases or hardware improvements that may make our platform more efficient, adverse macroeconomic conditions, or holidays. Unexpected fluctuations in customer consumption may cause actual results to differ from our forecasts. As a result, our results of operations in a given period should not be relied upon as indicative of future performance.\n19\nTable of Contents\nWe have a history of operating losses and may not achieve or sustain profitability in the future.",
+          "rank": -3.7281757099416684
+        },
+        {
+          "id": 692,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 50,
+          "text": "ciated with our growth, including costs related to internal systems, operating as a public company, and targeting regulated industries or markets. Our efforts to grow our business may be costlier than we expect, or our revenue growth rate may be slower than we expect, and we may not be able to increase our revenue enough to offset the increase in operating expenses resulting from these investments. If we are unable to achieve and sustain profitability, or if we are unable to achieve the revenue growth that we expect from these investments, the value of our business and common stock may significantly decrease.\nThe markets in which we operate are highly competitive, and if we do not compete effectively, our business, financial condition, and results of operations could be harmed.\nOur go-to-market strategy is focused on acquiring new customers and driving increased use of our platform by existing customers. The markets in which we operate are rapidly evolving and highly competitive. As these markets continue to mature and new technologies and competitors enter such markets, we expect competition to intensify. Our current competitors include:\n•large, well-established, public cloud providers that generally compete in all of our markets, including AWS, Azure, and GCP;\n•less-established public and private cloud companies with products that compete in some of our markets;\n•other established vendors of legacy database solutions or big data offerings; and\n•new or emerging entrants seeking to develop competing technologies.",
+          "rank": -3.472168530600389
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.017415600000276754
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10625,
+    "completion_tokens": 9492,
+    "total_tokens": 20117
+  },
+  "elapsed_seconds": 186.3255165999999,
+  "rounds": 6,
+  "tool_calls": 5,
+  "status": "completed",
+  "answer_origin": "model"
+}

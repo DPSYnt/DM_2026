@@ -1,0 +1,51 @@
+Run directory: C:\Users\zhn12\Desktop\DM_2026_Dataset\DM_2026_Dataset\output\financeqa\runs\baseline\test\20261030T105836215313Z
+  FQA-1321655-01 round 1: discover_facts, ok=True
+  FQA-1321655-01 round 2: sql_query, ok=False
+  FQA-1321655-01 round 3: sql_query, ok=False
+  FQA-1321655-01 round 4: search_reports, ok=True
+FQA-1321655-01: 4 tool calls, 107.6s
+  FQA-1321655-02 round 1: search_reports, ok=True
+FQA-1321655-02: 1 tool calls, 65.4s
+  FQA-1321655-03 round 1: search_reports, ok=True
+FQA-1321655-03: 1 tool calls, 37.0s
+  FQA-1321655-04 round 1: discover_facts, ok=True
+  FQA-1321655-04 round 2: sql_query, ok=False
+  FQA-1321655-04 round 3: search_reports, ok=True
+FQA-1321655-04: 3 tool calls, 92.4s
+  FQA-1321655-05 round 1: discover_facts, ok=True
+  FQA-1321655-05 round 2: sql_query, ok=False
+  FQA-1321655-05 round 3: search_reports, ok=True
+FQA-1321655-05: 3 tool calls, 97.7s
+  FQA-1321655-06 round 1: search_reports, ok=True
+FQA-1321655-06: 1 tool calls, 35.6s
+  FQA-1321655-07 round 1: discover_facts, ok=True
+  FQA-1321655-07 round 2: sql_query, ok=False
+  FQA-1321655-07 round 3: search_reports, ok=True
+FQA-1321655-07: 3 tool calls, 112.0s
+  FQA-1321655-08 round 1: discover_facts, ok=True
+  FQA-1321655-08 round 2: search_reports, ok=True
+FQA-1321655-08: 2 tool calls, 82.2s
+  FQA-1321655-09 round 1: search_reports, ok=True
+FQA-1321655-09: 1 tool calls, 29.3s
+  FQA-1321655-10 round 1: search_reports, ok=True
+FQA-1321655-10: 1 tool calls, 48.1s
+  FQA-1800-01 round 1: search_reports, ok=True
+FQA-1800-01: 1 tool calls, 30.7s
+  FQA-1800-02 round 1: discover_facts, ok=True
+  FQA-1800-02 round 2: search_reports, ok=True
+FQA-1800-02: 2 tool calls, 74.6s
+  FQA-1800-03 round 1: search_reports, ok=True
+FQA-1800-03: 1 tool calls, 55.1s
+  FQA-1800-04 round 1: search_reports, ok=True
+FQA-1800-04: 1 tool calls, 83.9s
+  FQA-1800-05 round 1: search_reports, ok=True
+FQA-1800-05: 1 tool calls, 46.0s
+  FQA-1800-06 round 1: search_reports, ok=True
+FQA-1800-06: 1 tool calls, 46.2s
+  FQA-1800-07 round 1: search_reports, ok=True
+FQA-1800-07: 1 tool calls, 37.9s
+  FQA-1800-08 round 1: search_reports, ok=True
+FQA-1800-08: 1 tool calls, 93.1s
+  FQA-1800-09 round 1: search_reports, ok=True
+FQA-1800-09: 1 tool calls, 57.2s
+Saved full batch: C:\Users\zhn12\Desktop\DM_2026_Dataset\DM_2026_Dataset\output\financeqa\runs\baseline\test\20261030T105836215313Z\predictions.json

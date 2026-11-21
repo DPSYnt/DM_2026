@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "origin": "Generic rules from the supplied schema and business_rules.md; no reference answers or evaluation feedback used.",
+  "rules": [
+    "Resolve CIK and annual report periods before interpreting latest results.",
+    "Revenue tags differ by company; discover candidate tags and verify their definitions.",
+    "Annual comparisons require matching concept, unit and period, deduplication and source traceability.",
+    "Missing start dates limit annual-flow inference from the database; verify in report tables.",
+    "Answer qualitative questions from report evidence; co-movement alone is not a cause.",
+    "Keep this memory read-only and reset the model conversation for every question."
+  ],
+  "aliases": {
+    "revenue": ["Revenue", "Revenues", "SalesRevenueNet", "RevenueFromContractWithCustomerExcludingAssessedTax"],
+    "profit": ["NetIncomeLoss", "ProfitLoss", "OperatingIncomeLoss"],
+    "cash": ["CashAndCashEquivalentsAtCarryingValue", "NetCashProvidedByUsedInOperatingActivities"],
+    "buyback": ["PaymentsForRepurchaseOfCommonStock"],
+    "dividend": ["PaymentsOfDividends", "CommonStockDividendsPerShareDeclared"],
+    "research": ["ResearchAndDevelopmentExpense"],
+    "tax": ["IncomeTaxExpenseBenefit", "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"]
+  }
+}

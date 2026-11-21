@@ -1,0 +1,10 @@
+{
+  "provider": "ollama",
+  "base_url": "http://127.0.0.1:11434",
+  "model": "qwen3:4b",
+  "num_ctx": 16384,
+  "num_predict": 8192,
+  "timeout_seconds": 600,
+  "think": true,
+  "seed": 2026
+}

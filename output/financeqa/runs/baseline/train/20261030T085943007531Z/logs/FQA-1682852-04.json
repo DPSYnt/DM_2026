@@ -1,0 +1,62 @@
+{
+  "question_id": "FQA-1682852-04",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "market risk",
+        "limit": 5
+      },
+      "result": [
+        {
+          "id": 2180,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 344,
+          "text": "hat were material or reasonably likely to become material to our financial condition or results of operations.\n95\nItem 7A. Quantitative and Qualitative Disclosures about Market Risk\nInterest Rate Risk\nAs of December 31, 2024 and 2023, we had cash, cash equivalents, restricted cash, and investments in marketable securities of $9.5 billion and $13.3 billion, respectively. Our investment portfolio comprises money market funds and marketable debt securities (including U.S. Treasury securities, debt securities of U.S. government agencies and corporate entities, and commercial paper), which are classified as available-for-sale securities. Our primary investment objectives are the preservation of capital and the maintenance of liquidity, and our investment policy defines allowable investments based on quality of the institutions and financial instruments designed to minimize risk exposure. Our exposure to interest rate sensitivity is affected by changes in the general level of U.S. interest rates.\nOur marketable securities are subject to interest rate risk and will fall in value if market interest rates increase. Due to the short-term maturities and low risk profiles of our investments, we do not anticipate a significant exposure to interest rate risk. If market interest rates were to increase immediately and uniformly by one percentage point from levels at December 31, 2024, the net fair value of our marketable securities would decrease by approximately $53 million.\nForeign Currency Risk",
+          "rank": -5.360743745633715
+        },
+        {
+          "id": 2211,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 375,
+          "text": " | | | | | | | | | | |\n|\nUnited Kingdom Health Security Agency\n| 16  | % | | * | | * | | 65  | % | | 35  | % | |\n| FFF Enterprises | 13  | % | | * | | * | | * | | 39  | % | |\n| | | | | | | | | | | |\n|\nTaiwan Food and Drug Administration\n| * | | * | | * | | 10  | % | | * | |\n| European Commission | * | | * | | 28  | % | | * | | * | |\n| U.S. Government (excluding BARDA) | * | | * | | 23  | % | | * | | * | |\n| Takeda Pharmaceutical Company | * | | * | | 10  | % | | * | | * | |\n| | | | | | | | | | | |\n| | | | | | | | | | | |\n| | | | | | | | | | | |\n| Ministry of Health, Labor, and Welfare of Japan | * | | 21  | % | | * | | * | | * | |\n| | | | | | | | | | | |\n| | | | | | | | | | | |\n| | | | | | | | | | | |\n| | | | | | | | | | | |\n| | | | | | | | | | | |\n________\n* - Represents an amount of less than 10%\nFair Value Measurements\nFair value is defined as the price that would be received from selling an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date. When determining the fair value measurements for assets and liabilities, which are required to be recorded at fair value, we consider the principal or most advantageous market in which we would transact and the market-based risk measurements or assumptions that market participants would use in pricing the asset or liability, such as risks inherent in valuation techniques, transfer restrictions and credit risk. ASC 820 (Fair Value Measurement) establishes a fair value hierarchy for instruments measured at fair value that distinguishes between assumptions based on market data (observable inputs) and our assumptions (unobservable inputs). Observable inputs are inputs that market participants would use in pricing the asset or liability based on market data obtained fro",
+          "rank": -4.9177368085265085
+        },
+        {
+          "id": 1753,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 375,
+          "text": "n Commission | * | | 28  | % | | 32  | % | | * | | 29  | %\n| U.S. Government (excluding BARDA) | * | | 23  | % | | 29  | % | | * | | *\n| Takeda Pharmaceutical Company | * | | 10  | % | | * | | * | | *\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n| Ministry of Health, Labor, and Welfare of Japan | 21  | % | | * | | * | | * | | 30  | %\n| UK Health Security Agency | * | | * | | * | | 35  | % | | 11  | %\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n| | | | | | | | | |\n________\n* - Represents an amount of less than 10%\nFair Value Measurements\nFair value is defined as the price that would be received from selling an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date. When determining the fair value measurements for assets and liabilities, which are required to be recorded at fair value, we consider the principal or most advantageous market in which we would transact and the market-based risk measurements or assumptions that market participants would use in pricing the asset or liability, such as risks inherent in valuation techniques, transfer restrictions and credit risk. ASC 820 (Fair Value Measurement) establishes a fair value hierarchy for instruments measured at fair value that distinguishes between assumptions based on market data (observable inputs) and our assumptions (unobservable inputs). Observable inputs are inputs that market participants would use in pricing the asset or liability based on market data obtained from our independent sources. Unobservable inputs are inputs that reflect our assumptions about the inputs that market participants would use in pricing the asset or liability, and are developed based on the best information available in the c",
+          "rank": -4.846079669969672
+        },
+        {
+          "id": 1721,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 343,
+          "text": "owable investments based on quality of the institutions and financial instruments designed to minimize risk exposure. Our exposure to interest rate sensitivity is affected by changes in the general level of U.S. interest rates.\nOur marketable securities are subject to interest rate risk and will fall in value if market interest rates increase. Due to the short-term maturities and low risk profiles of our investments, we do not anticipate a significant exposure to interest rate risk. If market interest rates were to increase immediately and uniformly by one percentage point from levels at December 31, 2023, the net fair value of our marketable securities would decrease by approximately $83 million.\nForeign Currency Risk\nWe transact business in various foreign currencies and have international sales and expenses denominated in foreign currencies. Therefore, we are exposed to certain risks arising from both our business operations and economic conditions. For the year ended December 31, 2023, our revenue generating activities and operations continued to be primarily denominated in U.S. dollars. However, we maintained a significant exposure to foreign currency risk, particularly in the Euro, Japanese Yen and Swiss Franc markets, Our significant foreign currency revenue exposure was the equivalent of $1.4 billion in Japanese Yen and $518 million in Euros for 2023. As we pursue our international expansion strategy, our results of operations and cash flows remain subject to fluctuations in foreign currency exchange rates. To manage the exposure to foreign currency exchange rate fluctuations, we have implemented cash flow hedging and balance sheet hedging programs.\nCash Flow Hedging Activities",
+          "rank": -4.750670121012052
+        },
+        {
+          "id": 1720,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 342,
+          "text": " assuming we would not cancel these agreements. The actual amounts we pay in the future to the vendors under such agreements may differ from the cancelable open purchase order amounts of $3.0 billion.\nIn addition to the above obligations, we enter into a variety of agreements and financial commitments in the normal course of business. The terms generally allow us the option to cancel, reschedule, and adjust our requirements based on our business needs, prior to the delivery of goods or performance of services. It is not possible to predict the maximum potential amount of future payments under these agreements due to the conditional nature of our obligations and the unique facts and circumstances involved in each particular agreement.\nAs of December 31, 2023, we did not have any off-balance sheet arrangements that were material or reasonably likely to become material to our financial condition or results of operations.\n98\nItem 7A. Quantitative and Qualitative Disclosures about Market Risk\nInterest Rate Risk\nAs of December 31, 2023 and 2022, we had cash, cash equivalents, restricted cash, and investments in marketable securities of $13.3 billion and $18.2 billion, respectively. Our investment portfolio comprises money market funds and marketable debt securities (including U.S. Treasury securities, debt securities of U.S. government agencies and corporate entities, and commercial paper), which are classified as available-for-sale securities. Our primary investment objectives are the preservation of capital and the maintenance of liquidity, and our investment policy defines allowable investments based on quality of the institutions and financial instruments designed to minimize risk exposure. Our exposure to interest rate sensitivity is affected by changes in the general le",
+          "rank": -4.231591466217098
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.06576599999971222
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4261,
+    "completion_tokens": 3264,
+    "total_tokens": 7525
+  },
+  "elapsed_seconds": 63.78924579999966,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

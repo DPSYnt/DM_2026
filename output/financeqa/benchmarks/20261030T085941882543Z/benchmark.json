@@ -1,0 +1,117 @@
+{
+  "created_utc": "20261030T085941882543Z",
+  "status": "completed",
+  "model": "qwen3:4b",
+  "config": "finance_agent/local_model.json",
+  "runs": {
+    "baseline_train": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\baseline\\train\\20261030T085943007531Z",
+    "improved_train": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\improved\\train\\20261030T100114543225Z",
+    "baseline_test": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\baseline\\test\\20261030T105836215313Z",
+    "improved_test": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\improved\\test\\20261030T111909185185Z"
+  },
+  "evaluations": {
+    "baseline_train": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\benchmarks\\20261030T085941882543Z\\baseline_train-judge.json",
+    "improved_train": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\benchmarks\\20261030T085941882543Z\\improved_train-judge.json",
+    "baseline_test": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\benchmarks\\20261030T085941882543Z\\baseline_test-judge.json",
+    "improved_test": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\benchmarks\\20261030T085941882543Z\\improved_test-judge.json"
+  },
+  "stages": [
+    {
+      "stage": "baseline_train",
+      "status": "completed",
+      "started_utc": "2026-10-30T08:59:41.882543+00:00",
+      "run_directory": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\baseline\\train\\20261030T085943007531Z",
+      "returncode": 0,
+      "elapsed_seconds": 3692.1534815
+    },
+    {
+      "stage": "improved_train",
+      "status": "completed",
+      "started_utc": "2026-10-30T10:01:14.058501+00:00",
+      "run_directory": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\improved\\train\\20261030T100114543225Z",
+      "returncode": 0,
+      "elapsed_seconds": 3441.0187462000004
+    },
+    {
+      "stage": "freeze",
+      "status": "completed",
+      "started_utc": "2026-10-30T10:58:35.105565+00:00",
+      "returncode": 0,
+      "elapsed_seconds": 0.6578408999994281
+    },
+    {
+      "stage": "baseline_test",
+      "status": "completed",
+      "started_utc": "2026-10-30T10:58:35.766907+00:00",
+      "run_directory": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\baseline\\test\\20261030T105836215313Z",
+      "returncode": 0,
+      "elapsed_seconds": 1232.8062504999998
+    },
+    {
+      "stage": "improved_test",
+      "status": "completed",
+      "started_utc": "2026-10-30T11:19:08.592741+00:00",
+      "run_directory": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\improved\\test\\20261030T111909185185Z",
+      "returncode": 0,
+      "elapsed_seconds": 1507.170356499999
+    },
+    {
+      "stage": "baseline_train_format",
+      "status": "completed",
+      "started_utc": "2026-10-30T11:44:15.780096+00:00",
+      "returncode": 0,
+      "elapsed_seconds": 0.5634769000007509
+    },
+    {
+      "stage": "baseline_train_judge",
+      "status": "completed",
+      "started_utc": "2026-10-30T11:44:16.348609+00:00",
+      "returncode": 0,
+      "elapsed_seconds": 146.67767899999853
+    },
+    {
+      "stage": "improved_train_format",
+      "status": "completed",
+      "started_utc": "2026-10-30T11:46:43.030913+00:00",
+      "returncode": 0,
+      "elapsed_seconds": 0.32439739999972517
+    },
+    {
+      "stage": "improved_train_judge",
+      "status": "completed",
+      "started_utc": "2026-10-30T11:46:43.363287+00:00",
+      "returncode": 0,
+      "elapsed_seconds": 151.49390999999923
+    },
+    {
+      "stage": "baseline_test_format",
+      "status": "completed",
+      "started_utc": "2026-10-30T11:49:14.862710+00:00",
+      "returncode": 0,
+      "elapsed_seconds": 0.30716560000109894
+    },
+    {
+      "stage": "baseline_test_judge",
+      "status": "completed",
+      "started_utc": "2026-10-30T11:49:15.178525+00:00",
+      "returncode": 0,
+      "elapsed_seconds": 75.28860720000011
+    },
+    {
+      "stage": "improved_test_format",
+      "status": "completed",
+      "started_utc": "2026-10-30T11:50:30.470887+00:00",
+      "returncode": 0,
+      "elapsed_seconds": 0.2740670000002865
+    },
+    {
+      "stage": "improved_test_judge",
+      "status": "completed",
+      "started_utc": "2026-10-30T11:50:30.747384+00:00",
+      "returncode": 0,
+      "elapsed_seconds": 79.76783430000069
+    }
+  ],
+  "protocol": "All four prediction batches finish before independent grading; no feedback adaptation.",
+  "freeze_manifest": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\benchmarks\\20261030T085941882543Z\\frozen.json"
+}

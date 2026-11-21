@@ -1,0 +1,97 @@
+{
+  "question_id": "FQA-702165-08",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "operating efficiency profitability",
+        "limit": 10
+      },
+      "result": [
+        {
+          "id": 2781,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 31,
+          "text": "hat our projected volume growth may differ from actual results, and prior capital investments based on our projections may contribute to excess capacity that could negatively impact our profitability.\nAs a common carrier by rail, we must offer to transport hazardous materials, which exposes us to significant costs and claims. Transportation of certain hazardous materials or third party-owned equipment (typically used to transport such materials) creates risks of significant losses in terms of personal injury and property (including environmental) damage and compromises critical parts of our rail network. The costs of a catastrophic rail accident involving hazardous materials or third party-owned equipment could exceed our insurance coverage. We have obtained insurance for potential losses for third-party liability and first-party property damages (see Note 18 in Item 8 “Notes to Consolidated Financial Statements”); however, insurance is available from a limited number of insurers and may not continue to be available or, if available, may not be obtainable on terms acceptable to us. Any future legislation preventing the transportation of hazardous materials through specific cities could have negative impacts including increased network congestion and operating costs, reduced operating efficiency, and increased risk of an accident involving hazardous materials.\nWith regard to the risks arising from the transportation of hazardous materials, the Incident and the Incident Proceedings have given rise to significant costs to us and impacts on our rail network, as noted in “Incident Risks” above. With respect to third party-owned equipment, the primary risk arises from the potential for a latent defect we are unable to identify despite robust safety inspection protocols.",
+          "rank": -9.096394933693803
+        },
+        {
+          "id": 2783,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 33,
+          "text": "s providing a wider variety of services and products at competitive prices) which may, either individually or in the aggregate, have a material adverse effect on our business or results of operations.\nCapacity constraints could negatively impact our service and operating efficiency. We have experienced and may again experience capacity constraints on our rail network related to employee or equipment shortages, increased demand for rail services, severe weather, congestion on other railroads, including passenger activities, or impacts from changes to our network structure or composition. Such constraints could result in operational inefficiencies or adversely affect our operations.\nSignificant increases in demand for rail services could result in the unavailability of qualified personnel and resources like locomotives. Changes in workforce demographics, training requirements, and availability of qualified personnel, particularly for engineers and conductors, have negatively impacted and may again negatively impact our ability to meet short-term demand for rail service. Unpredicted increases in demand for rail services may exacerbate such risks and could negatively impact our operational efficiency.",
+          "rank": -7.5907732599866735
+        },
+        {
+          "id": 2566,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 32,
+          "text": "Incident Risks” above. With respect to third party-owned equipment, the primary risk arises from the potential for a latent defect we are unable to identify despite robust safety inspection protocols.\nWe face competition from other transportation providers. We are subject to competition from motor carriers, railroads and, to a lesser extent, ships, barges, and pipelines, on the basis of transit time, pricing, and quality and reliability of service. While we have primarily used internal resources to build or acquire and maintain our rail system, trucks and barges have been able to use public rights-of-way maintained by public entities. Any future improvements, expenditures, legislation, or regulation changing or materially increasing the efficiency or reducing the cost of one or more alternative modes of transportation in the regions in which we operate (such as granting materially greater latitude for motor carriers with respect to size or weight limitations or adoption and utilization of autonomous commercial vehicles) could have a material adverse effect on our ability to compete with other modes of transportation.\nCapacity constraints could negatively impact our service and operating efficiency. We have experienced and may again experience capacity constraints on our rail network related to employee or equipment shortages, increased demand for rail services, severe weather, congestion on other railroads, including passenger activities, or impacts from changes to our network structure or composition. Such constraints could result in operational inefficiencies or adversely affect our operations.",
+          "rank": -6.893532393765106
+        },
+        {
+          "id": 2579,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 45,
+          "text": "data security attachment that articulates the specific security standards, cybersecurity insurance, and mandatory incident reporting protocols applicable to the underlying provision of services.\nRisks\nPlease see Item 1A. Risk Factors – Operational Risks – “A significant cybersecurity incident or other disruption to our technology infrastructure could disrupt our business operations” for our disclosures regarding the most pertinent risks we may experience from cybersecurity threats.\nAs noted therein, regardless of the cause, a significant disruption or failure of one or more information or operational technology systems operated by us or under control of third parties can result in service disruptions, unauthorized access to our systems, viruses, ransomware, and/or compromise, acquisition, or destruction of our data.\nSuch a direct or indirect cybersecurity incident could interrupt our service, cause safety failures or operational difficulties, decrease revenues, increase operating costs, impact our efficiency, damage our corporate reputation, and/or expose us to litigation, government action, increased regulation, penalties, fines or judgments, any or all\nK18\nwhich may ultimately have a materially adverse effect on our results of operations, financial condition, reputation, and business (including our strategy of operating a resilient freight railroad).",
+          "rank": -6.526833359130669
+        },
+        {
+          "id": 2560,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 26,
+          "text": "nt of any new or updated tax laws, could also negatively impact cash flows from our operating activities and, therefore, result in reduced capital spending on our rail network or abandonment of lines.\nRailroads are also subject to the enactment of laws by Congress and regulation by the DOT (including the FRA) and the DHS (including the TSA), which regulate many aspects of our operations related to safety, security and cybersecurity. Additional or updated safety, security, or cybersecurity regulation by Congress, the DOT or DHS could have a negative impact on our business and the efficiency, conduct, or complexity of our operations including (but not limited to) increased operating costs, capital expenditures, claims and litigation.\nOur inability to comply with the requirements of existing or updated laws, regulations, or Executive Orders that govern our operations or the rail industry, including but not limited to those pertaining to commercial, operational, tax, safety, security, or cybersecurity matters, could have a material adverse effect on our financial position, results of operations or liquidity.\nWe are addressing multiple governmental actions as a result of the Incident, as noted in “Incident Risks” above.\nK12",
+          "rank": -6.505058810968047
+        },
+        {
+          "id": 2802,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 52,
+          "text": "ute a data security addendum that articulates specific security standards, cybersecurity insurance, and mandatory incident reporting protocols applicable to the underlying provision of services.\nRisks\nPlease see Item 1A. Risk Factors – Technology Risks – “A significant cybersecurity incident or other disruption to our technology infrastructure resulting from internal and external threats could disrupt our business operations” for our disclosures regarding the most pertinent risks we may experience from cybersecurity threats.\nAs noted therein, regardless of the cause, a significant disruption or failure of one or more information or operational technology systems operated by us or under control of third parties can result in service disruptions, unauthorized access to our systems, viruses, ransomware, and/or compromise, acquisition, or destruction of our data.\nSuch a direct or indirect cybersecurity incident could interrupt our service, cause safety failures or operational difficulties, decrease revenues, increase operating costs, impact our efficiency, damage our corporate reputation, and/or expose us to litigation, government action, increased regulation, penalties, fines or judgments, any or all which may ultimately have a materially adverse effect on our results of operations, financial condition, reputation, and business (including our strategy of operating a resilient freight railroad).\nK20",
+          "rank": -6.451272518858252
+        },
+        {
+          "id": 2564,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 30,
+          "text": "d are in our supply chain. Such a direct or indirect cybersecurity incident could interrupt our service, cause safety failures or operational difficulties, decrease revenues, increase operating costs, impact our efficiency, damage our corporate reputation, and/or expose us to litigation or government action or increased regulation, which could result in penalties, fines or judgments. In addition, our failure to comply with or adhere to privacy-related or data protection laws and regulations could result in government investigations and proceedings against us, or litigation, resulting in adverse reputational impacts, penalties, and legal liability.\nK13\nOur business may be seriously harmed if we fail to develop, implement, maintain, upgrade, enhance, protect and integrate our information technology systems. If we fail to develop, acquire or implement new technology, or otherwise fail to maintain, protect or integrate our information technology systems, we may suffer a competitive disadvantage within the rail industry and with companies providing alternative modes of transportation service.",
+          "rank": -6.315048868409787
+        },
+        {
+          "id": 2786,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 36,
+          "text": "ion of domestic refinery production, damage to refinery or pipeline infrastructure, political unrest, war, or other factors could impact us as well as our customers and other transportation companies.\nDue to the capital-intensive nature, as well as the industry-specific requirements of the rail industry, high barriers of entry exist for potential new suppliers of core railroad items, such as locomotives and rolling stock equipment. As a result, we are dependent on certain key suppliers and manufacturers of locomotive and railroad items. Disruption to one or more of our key suppliers or manufacturers, including as a result of stopped or restricted production, labor stoppage or restriction, or significant supply shortage or outage could negatively impact our operating efficiency\nK15\nand increase costs. Additionally, we compete with other industries for available capacity and raw materials used in the production of locomotives and certain track and rolling stock materials. Changes in the competitive landscapes of these limited supplier markets could also result in significantly increased prices or material shortages.",
+          "rank": -6.178711240000944
+        },
+        {
+          "id": 2776,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 26,
+          "text": "nt of any new or updated tax laws, could also negatively impact cash flows from our operating activities and, therefore, result in reduced capital spending on our rail network or abandonment of lines.\nRailroads are also subject to the enactment of laws by Congress and regulation by the DOT (including the FRA) and the DHS (including the TSA), which regulate many aspects of our operations related to safety, security, and cybersecurity. Additional or updated safety, security, or cybersecurity regulation by Congress, the DOT, or DHS could have a negative impact on our business and the efficiency, conduct, or complexity of our operations including (but not limited to) increased operating costs, capital expenditures, claims, and litigation.\nOur inability to comply with, or operational practices and costs necessary to adhere to, the requirements of existing or updated laws, regulations, or Executive Orders that govern our operations or the rail industry, including but not limited to those pertaining to commercial, operational, tax, safety, security, or cybersecurity matters, as such requirements may be interpreted or enforced from time to time (such as in connection with a pending regulatory or other legal proceedings or lawsuits), could have a material adverse effect on our financial position, results of operations, or liquidity.\nWe are addressing multiple governmental actions as a result of the Incident, as noted in “Incident Risks” above.\nK12",
+          "rank": -6.146859168128957
+        },
+        {
+          "id": 2559,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 25,
+          "text": "m or related to the Incident or the Incident Proceedings may have a material adverse effect on our financial position, results of operations, liquidity, or operations.\nREGULATORY AND LEGISLATIVE RISKS\nGovernmental legislation, regulation, and Executive Orders over commercial, operational, tax, safety, security, or cybersecurity matters could negatively affect us, our customers, the rail industry or the markets we serve. Congress can enact laws, agencies can promulgate regulations, and Executive Orders can be issued that increase or alter regulation in a way that negatively affects us, our customers, the rail industry or the markets we serve. Railroads presently are subject to commercial and operational regulation by the STB, which has jurisdiction to varying extents over rates, routes, customer access provisions, fuel surcharges, conditions of service, and the extension or abandonment of rail lines.\nThe STB also has jurisdiction over the consolidation, merger, or acquisition of control of and by rail common carriers. Additional or updated regulation of the rail industry by Congress or the STB, whether under new, existing or amended laws or regulations, could have a significant negative impact on our ability to negotiate prices for rail services, on our railway operating revenues, and on the efficiency, conduct, or complexity of our operations. Such additional or updated industry regulation, as well as enactment of any new or updated tax laws, could also negatively impact cash flows from our operating activities and, therefore, result in reduced capital spending on our rail network or abandonment of lines.",
+          "rank": -5.9507658913561094
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.043162299998584785
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5628,
+    "completion_tokens": 4985,
+    "total_tokens": 10613
+  },
+  "elapsed_seconds": 83.03562789999887,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

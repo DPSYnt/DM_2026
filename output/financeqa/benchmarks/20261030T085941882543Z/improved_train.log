@@ -1,0 +1,110 @@
+Run directory: C:\Users\zhn12\Desktop\DM_2026_Dataset\DM_2026_Dataset\output\financeqa\runs\improved\train\20261030T100114543225Z
+  FQA-1640147-01 round 1: search_reports, ok=True
+FQA-1640147-01: 1 tool calls, 66.2s
+  FQA-1640147-02 round 1: search_reports, ok=True
+FQA-1640147-02: 1 tool calls, 64.0s
+  FQA-1640147-03 round 1: search_reports, ok=True
+FQA-1640147-03: 1 tool calls, 61.0s
+  FQA-1640147-04 round 1: search_reports, ok=True
+FQA-1640147-04: 1 tool calls, 62.2s
+  FQA-1640147-05 round 1: discover_facts, ok=True
+  FQA-1640147-05 round 2: sql_query, ok=False
+  FQA-1640147-05 round 3: sql_query, ok=False
+  FQA-1640147-05 round 4: sql_query, ok=False
+  FQA-1640147-05 round 5: search_reports, ok=True
+FQA-1640147-05: 5 tool calls, 199.0s
+  FQA-1640147-06 round 1: search_reports, ok=True
+FQA-1640147-06: 1 tool calls, 63.2s
+  FQA-1640147-07 round 1: search_reports, ok=True
+FQA-1640147-07: 1 tool calls, 51.2s
+  FQA-1640147-08 round 1: catalog, ok=True
+  FQA-1640147-08 round 2: search_reports, ok=True
+FQA-1640147-08: 2 tool calls, 121.6s
+  FQA-1640147-09 round 1: discover_facts, ok=True
+  FQA-1640147-09 round 2: sql_query, ok=False
+  FQA-1640147-09 round 3: sql_query, ok=False
+  FQA-1640147-09 round 4: sql_query, ok=False
+  FQA-1640147-09 round 5: search_reports, ok=True
+FQA-1640147-09: 5 tool calls, 186.3s
+  FQA-1682852-01 round 1: search_reports, ok=True
+FQA-1682852-01: 1 tool calls, 88.3s
+  FQA-1682852-02 round 1: search_reports, ok=True
+FQA-1682852-02: 1 tool calls, 69.2s
+  FQA-1682852-03 round 1: search_reports, ok=True
+FQA-1682852-03: 1 tool calls, 48.6s
+  FQA-1682852-04 round 1: search_reports, ok=True
+FQA-1682852-04: 1 tool calls, 54.2s
+  FQA-1682852-05 round 1: discover_facts, ok=True
+  FQA-1682852-05 round 2: sql_query, ok=False
+  FQA-1682852-05 round 3: sql_query, ok=False
+  FQA-1682852-05 round 4: search_reports, ok=True
+FQA-1682852-05: 4 tool calls, 182.0s
+  FQA-1682852-06 round 1: search_reports, ok=True
+FQA-1682852-06: 1 tool calls, 63.5s
+  FQA-1682852-07 round 1: search_reports, ok=True
+FQA-1682852-07: 1 tool calls, 99.0s
+  FQA-1682852-08 round 1: sql_query, ok=True
+  FQA-1682852-08 round 2: search_reports, ok=True
+FQA-1682852-08: 2 tool calls, 88.0s
+  FQA-1682852-09 round 1: search_reports, ok=True
+FQA-1682852-09: 1 tool calls, 41.3s
+  FQA-1682852-10 round 1: discover_facts, ok=True
+  FQA-1682852-10 round 2: sql_query, ok=False
+  FQA-1682852-10 round 3: search_reports, ok=True
+FQA-1682852-10: 3 tool calls, 128.9s
+  FQA-1373715-01 round 1: search_reports, ok=True
+FQA-1373715-01: 1 tool calls, 32.8s
+  FQA-1373715-02 round 1: search_reports, ok=True
+FQA-1373715-02: 1 tool calls, 41.1s
+  FQA-1373715-03 round 1: search_reports, ok=True
+FQA-1373715-03: 1 tool calls, 43.4s
+  FQA-1373715-04 round 1: discover_facts, ok=True
+  FQA-1373715-04 round 2: search_reports, ok=True
+FQA-1373715-04: 2 tool calls, 169.0s
+  FQA-1373715-05 round 1: search_reports, ok=True
+FQA-1373715-05: 1 tool calls, 48.5s
+  FQA-1373715-06 round 1: search_reports, ok=True
+FQA-1373715-06: 1 tool calls, 57.3s
+  FQA-1373715-07 round 1: discover_facts, ok=True
+  FQA-1373715-07 round 2: sql_query, ok=False
+  FQA-1373715-07 round 3: sql_query, ok=False
+  FQA-1373715-07 round 4: search_reports, ok=True
+FQA-1373715-07: 4 tool calls, 158.0s
+  FQA-1373715-08 round 1: discover_facts, ok=True
+  FQA-1373715-08 round 2: search_reports, ok=True
+FQA-1373715-08: 2 tool calls, 58.1s
+  FQA-702165-01 round 1: discover_facts, ok=True
+  FQA-702165-01 round 1: discover_facts, ok=True
+  FQA-702165-01 round 2: search_reports, ok=True
+FQA-702165-01: 3 tool calls, 85.6s
+  FQA-702165-02 round 1: search_reports, ok=True
+FQA-702165-02: 1 tool calls, 48.5s
+  FQA-702165-03 round 1: catalog, ok=True
+  FQA-702165-03 round 2: discover_facts, ok=True
+  FQA-702165-03 round 3: sql_query, ok=False
+  FQA-702165-03 round 4: sql_query, ok=True
+  FQA-702165-03 round 5: search_reports, ok=True
+FQA-702165-03: 5 tool calls, 237.6s
+  FQA-702165-04 round 1: search_reports, ok=True
+FQA-702165-04: 1 tool calls, 90.8s
+  FQA-702165-05 round 1: search_reports, ok=True
+FQA-702165-05: 1 tool calls, 43.4s
+  FQA-702165-06 round 1: search_reports, ok=True
+FQA-702165-06: 1 tool calls, 71.0s
+  FQA-702165-07 round 1: discover_facts, ok=True
+  FQA-702165-07 round 2: search_reports, ok=True
+  FQA-702165-07 round 3: sql_query, ok=False
+  FQA-702165-07 round 4: sql_query, ok=False
+  FQA-702165-07 round 5: search_reports, ok=True
+FQA-702165-07: 5 tool calls, 249.8s
+  FQA-702165-08 round 1: search_reports, ok=True
+FQA-702165-08: 1 tool calls, 83.0s
+  FQA-702165-09 round 1: discover_facts, ok=True
+  FQA-702165-09 round 2: sql_query, ok=False
+  FQA-702165-09 round 3: sql_query, ok=False
+  FQA-702165-09 round 4: search_reports, ok=True
+FQA-702165-09: 4 tool calls, 113.6s
+  FQA-702165-10 round 1: catalog, ok=True
+  FQA-702165-10 round 2: search_reports, ok=True
+FQA-702165-10: 2 tool calls, 70.6s
+Saved full batch: C:\Users\zhn12\Desktop\DM_2026_Dataset\DM_2026_Dataset\output\financeqa\runs\improved\train\20261030T100114543225Z\predictions.json

@@ -1,0 +1,11 @@
+{
+  "created_utc": "20261030T083518327868Z",
+  "status": "failed",
+  "model": "finance-qwen3:4b",
+  "config": "finance_agent/local_model.json",
+  "runs": {},
+  "evaluations": {},
+  "stages": [],
+  "protocol": "All four prediction batches finish before independent grading; no feedback adaptation.",
+  "error": "RuntimeError: Baseline train failed: C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\runs\\baseline\\train\\20261030T083239821516Z\\failure.json"
+}

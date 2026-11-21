@@ -1,0 +1,145 @@
+{
+  "question_id": "FQA-1682852-01",
+  "events": [
+    {
+      "round": 1,
+      "tool": "discover_facts",
+      "arguments": {
+        "query": "vaccine sales revenue COVID RSV",
+        "limit": 10
+      },
+      "result": [
+        {
+          "fact_name": "Revenues",
+          "unit": "USD",
+          "records": 77,
+          "first_end": "2016-12-31",
+          "last_end": "2023-06-30"
+        },
+        {
+          "fact_name": "PaymentsToAcquireAvailableForSaleSecuritiesDebt",
+          "unit": "USD",
+          "records": 61,
+          "first_end": "2016-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities",
+          "unit": "USD",
+          "records": 61,
+          "first_end": "2016-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "ProceedsFromSaleOfAvailableForSaleSecuritiesDebt",
+          "unit": "USD",
+          "records": 61,
+          "first_end": "2016-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "OtherComprehensiveIncomeAvailableforsaleSecuritiesAdjustmentNetOfTaxPortionAttributableToParent",
+          "unit": "USD",
+          "records": 56,
+          "first_end": "2019-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+          "unit": "USD",
+          "records": 54,
+          "first_end": "2017-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "AvailableForSaleSecuritiesDebtSecuritiesNoncurrent",
+          "unit": "USD",
+          "records": 54,
+          "first_end": "2017-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "AvailableForSaleSecuritiesDebtMaturitiesAfterOneThroughFiveYearsAmortizedCost",
+          "unit": "USD",
+          "records": 49,
+          "first_end": "2017-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "AvailableForSaleSecuritiesDebtMaturitiesAfterOneThroughFiveYearsFairValue",
+          "unit": "USD",
+          "records": 49,
+          "first_end": "2017-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "AvailableForSaleSecuritiesDebtMaturitiesSingleMaturityDate",
+          "unit": "USD",
+          "records": 49,
+          "first_end": "2017-12-31",
+          "last_end": "2025-06-30"
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.05696989999978541
+    },
+    {
+      "round": 2,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "vaccine sales revenue COVID RSV",
+        "limit": 5,
+        "source": ""
+      },
+      "result": [
+        {
+          "id": 2228,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 392,
+          "text": "| | | | | | | | | | | | | |\n| | | Years Ended December 31,\n| | | 2024 | | 2023 | | 2022\n| United States | | $ | 1,726  | | | $ | 1,720  | | | $ | 4,405  |\n| Europe | | 573  | | | 1,353  | | | 6,732  |\n|\nRest of world\n| | 810  | | | 3,598  | | | 7,298  |\n| Total | | $ | 3,109  | | | $ | 6,671  | | | $ | 18,435  |\nNet product sales by product were as follows (in millions):\n| | | | | | | | | | | | | | | | | | | | |\n| | | Years Ended December 31,\n| | | 2024 | | 2023 | | 2022\n|\nCOVID\n| | $ | 3,084  | | | $ | 6,671  | | | $ | 18,435  |\n| RSV | | 25  | | | —  | | | —  |\n| | | | | | |\n| Total | | $ | 3,109  | | | $ | 6,671  | | | $ | 18,435  |\nAs of December 31, 2024, we have two commercial products authorized for use, our COVID vaccine and our RSV vaccine. The RSV vaccine was approved by the FDA in May 2024 for adults aged 60 years and older and we commenced sales of our RSV vaccine in the third quarter of 2024. As of December 31, 2023 and 2022, our COVID vaccine was our only commercial product authorized for use.\nPrior to the third quarter of 2023, we sold our COVID vaccine to the U.S. Government, foreign governments and international organizations. The agreements and related amendments with these entities generally do not include variable consideration, such as discounts, rebates or returns. Certain of these agreements entitle us to upfront deposits for our COVID vaccine supply, initially recorded as deferred revenue.",
+          "rank": -19.843616617569523
+        },
+        {
+          "id": 2201,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 365,
+          "text": "ing performance. Additionally, there are no segment managers accountable for operations, operating results, and planning for levels or components below the consolidated unit level.\nRevenue Recognition\nTo determine the appropriate amount of revenue to be recognized for arrangements that we determine are within the scope of ASC 606, we perform the following five steps (the five-step model): (i) identify the contract(s) with our customer; (ii) identify the performance obligations in the contract; (iii) determine the transaction price; (iv) allocate the transaction price to the performance obligations in the contract; and (v) recognize revenue when or as each performance obligation is satisfied.\nNet Product Sales\nPrior to the third quarter of 2023, we sold our COVID vaccine to the U.S. Government, foreign governments and organizations. The agreements and related amendments with these entities generally do not include variable consideration, such as discounts, rebates or returns. Certain of these agreements entitle us to upfront deposits for our COVID vaccine supply, initially recorded as deferred revenue. In the third quarter of 2023, we commenced sales of our COVID vaccine to the U.S. commercial market, in addition to continuing sales to international governments and organizations. We also commenced sales of our RSV vaccine in the third quarter of 2024. In the U.S., our COVID vaccine and RSV vaccine are sold primarily to wholesalers and distributors, and to a lesser extent, directly to retailers and healthcare providers. Wholesalers and distributors typically do not make upfront payments to us.",
+          "rank": -19.15538593301575
+        },
+        {
+          "id": 2229,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 393,
+          "text": " include variable consideration, such as discounts, rebates or returns. Certain of these agreements entitle us to upfront deposits for our COVID vaccine supply, initially recorded as deferred revenue.\nAs of December 31, 2024 and 2023, we had deferred revenue of $188 million and $613 million, respectively, related to customer deposits. We expect $130 million of our deferred revenue related to customer deposits as of December 31, 2024 to be realized in less than one year. Timing of product delivery and manufacturing, and receipt of marketing approval for the applicable COVID vaccine will determine the period in which net product sales are recognized.\nIn the third quarter of 2023, we commenced sales of our COVID vaccine to the U.S. commercial market, in addition to continuing sales to foreign governments and international organizations. We also commenced sales of our RSV vaccine in the third quarter of 2024. In the U.S., our COVID and RSV vaccines are sold primarily to wholesalers and distributors, and to a lesser extent, directly to retailers and healthcare providers. Wholesalers and distributors typically do not make upfront payments to us.\nNet product sales are recognized net of estimated wholesaler chargebacks, invoice discounts for prompt payments and pre-orders, provisions for sales returns and government rebates, and other related deductions.\n115\nThe following table summarizes product sales provision for the periods presented (in millions):\n| | | | | | | | | | | | | | | | | | | | | | | | |\n| | | | | Years Ended December 31,\n| | | | | | | 2024 | | 2023 | | 2022\n| Gross product sales | | | | | | $ | 4,517  | | | $ | 8,203  | | | $ | 18,435  |\n|\nProduct sales provision:\n| | | | | | | | | |\n|\nWholesaler chargebacks, discounts and fees",
+          "rank": -18.981314918267273
+        },
+        {
+          "id": 2150,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 314,
+          "text": "of December 31, 2024, we have two commercial products authorized for use, our COVID vaccine and our RSV vaccine. The RSV vaccine was approved by the FDA in May 2024 for adults aged 60 years and older.\nIn the third quarter of 2023, we commenced sales of our COVID vaccine to the U.S. commercial market, in addition to continuing sales to foreign governments and international organizations. We also commenced sales of our RSV vaccine in the third quarter of 2024. In the U.S., our COVID and RSV vaccines are sold primarily to wholesalers and distributors, and to a lesser extent, directly to retailers and healthcare providers. Net product sales are recognized net of estimated wholesaler chargebacks, invoice discounts for prompt payments and pre-orders, provisions for sales returns and government rebates, and other related deductions.\nThe following table summarizes product sales provision for the periods presented (in millions):\n| | | | | | | | | | | | | | | | | | | | | | | | |\n| | | | | Years Ended December 31,\n| | | | | | | 2024 | | 2023 | | 2022\n| Gross product sales | | | | | | $ | 4,517  | | | $ | 8,203  | | | $ | 18,435  |\n|\nProduct sales provision:\n| | | | | | | | | |\n|\nWholesaler chargebacks, discounts and fees\n| | | | | | (1,141) | | | (976) | | | —  |\n|\nReturns, rebates and other fees\n| | | | | | (267) | | | (556) | | | —  |\n|\nTotal product sales provision(1)\n| | | | | | $ | (1,408) | | | $ | (1,532) | | | $ | —  |\n| Net product sales | | | | | | $ | 3,109  | | | $ | 6,671  | | | $ | 18,435  |\n_______\n(1)Includes an adjustment of approximately $216 million for the full year 2024, reflecting a reduction in prior year provision estimates, primarily related to returns and chargebacks for the previous COVID vaccine season.",
+          "rank": -18.3998786586948
+        },
+        {
+          "id": 2149,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 313,
+          "text": "significant step in enabling our Canadian facility to become fully operational, supporting domestic manufacturing of mRNA vaccines, including COVID vaccines, with production expected to begin in 2025.\nIn January 2025, we entered into a new agreement with the RRPV, funded by BARDA. The agreement provides up to $590 million to support the late-stage development and licensure of mRNA-based pre-pandemic influenza vaccines. In addition, the funding will enable the expansion of clinical studies for up to five additional subtypes of pandemic influenza, enhancing our preparedness to address emerging public health threats.\n85\nFinancial Operations Overview\nRevenue\nNet product sales\nNet product sales by customer geographic location were as follows for the periods presented (in millions):\n| | | | | | | | | | | | | | | | | | | | | | | | |\n| | | | |\nYears Ended December 31,\n| | | | | | | 2024 | | 2023 | | 2022\n| United States | | | | | | $ | 1,726  | | | $ | 1,720  | | | $ | 4,405  |\n| Europe | | | | | | 573  | | | 1,353  | | | 6,732  |\n|\nRest of world\n| | | | | | 810  | | | 3,598  | | | 7,298  |\n| Total | | | | | | $ | 3,109  | | | $ | 6,671  | | | $ | 18,435  |\nNet product sales by product were as follows (in millions):\n| | | | | | | | | | | | | | | | | | | | |\n| | | Years Ended December 31,\n| | | 2024 | | 2023 | | 2022\n|\nCOVID\n| | $ | 3,084  | | | $ | 6,671  | | | $ | 18,435  |\n| RSV | | 25  | | | —  | | | —  |\n| | | | | | |\n| Total | | $ | 3,109  | | | $ | 6,671  | | | $ | 18,435  |\nAs of December 31, 2024, we have two commercial products authorized for use, our COVID vaccine and our RSV vaccine. The RSV vaccine was approved by the FDA in May 2024 for adults aged 60 years and older.",
+          "rank": -18.082993137225962
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.06894319999992149
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 7139,
+    "completion_tokens": 5292,
+    "total_tokens": 12431
+  },
+  "elapsed_seconds": 96.04142899999988,
+  "rounds": 3,
+  "tool_calls": 2,
+  "status": "completed",
+  "answer_origin": "model"
+}

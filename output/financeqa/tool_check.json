@@ -1,0 +1,489 @@
+{
+  "status": "passed",
+  "model_called": false,
+  "evidence": [
+    {
+      "company": "1640147",
+      "catalog": {
+        "cik": "1640147",
+        "name": "Snowflake Inc.",
+        "fiscal_year_end": "0131"
+      },
+      "facts": [
+        {
+          "fact_name": "ContractWithCustomerLiabilityRevenueRecognized",
+          "unit": "USD",
+          "records": 65,
+          "first_end": "2019-01-31",
+          "last_end": "2025-07-31"
+        },
+        {
+          "fact_name": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD",
+          "records": 65,
+          "first_end": "2019-01-31",
+          "last_end": "2025-07-31"
+        },
+        {
+          "fact_name": "RevenueRemainingPerformanceObligation",
+          "unit": "USD",
+          "records": 20,
+          "first_end": "2020-10-31",
+          "last_end": "2025-07-31"
+        },
+        {
+          "fact_name": "BusinessAcquisitionsProFormaRevenue",
+          "unit": "USD",
+          "records": 2,
+          "first_end": "2022-01-31",
+          "last_end": "2023-01-31"
+        }
+      ],
+      "sql": {
+        "rows": [
+          {
+            "id": 2503600,
+            "fact_name": "EntityCommonStockSharesOutstanding",
+            "fact_value": 288700000.0,
+            "unit": "shares",
+            "end_date": "2021-03-01"
+          },
+          {
+            "id": 2503601,
+            "fact_name": "EntityCommonStockSharesOutstanding",
+            "fact_value": 296100000.0,
+            "unit": "shares",
+            "end_date": "2021-05-14"
+          }
+        ],
+        "truncated": false
+      },
+      "reports": [
+        {
+          "id": 876,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 234,
+          "text": "e and also on assumptions that management considers reasonable. These estimates are assessed on a regular basis; however, actual results could differ from these estimates.\nConcentration of Credit Risk\nFinancial instruments that potentially subject the Company to concentrations of credit risk primarily consist of cash, cash equivalents, investments in marketable securities, restricted cash, accounts receivable, and foreign currency forward contracts. The Company maintains its cash, cash equivalents, investments in marketable securities, restricted cash and foreign currency forward contracts with high-quality financial institutions that have investment-grade ratings. For accounts receivable, the Company is exposed to credit risk in the event of nonpayment by customers up to the amounts recorded on the consolidated balance sheets. The Company manages its accounts receivable credit risk through ongoing credit evaluation of its customers’ financial conditions. The Company generally does not require collateral from its customers. For information regarding the Company’s significant customers, see Note 3, “Revenue, Accounts Receivable, Deferred Revenue, and Remaining Performance Obligations.”\nForeign Currency\nThe reporting currency of the Company is the U.S. dollar. The functional currency of the Company’s foreign subsidiaries is primarily the U.S. dollar.\nMonetary assets and liabilities denominated in currencies other than the functional currency are remeasured to the functional currency at period-end exchange rates. Foreign currency transaction gains and losses resulting from remeasurement are recognized in other income (expense), net in the consolidated statements of operations, and have not been material for any of the periods presented.",
+          "rank": -4.814558186294603
+        },
+        {
+          "id": 1251,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 264,
+          "text": "e and also on assumptions that management considers reasonable. These estimates are assessed on a regular basis; however, actual results could differ from these estimates.\nConcentration of Credit Risk\nFinancial instruments that potentially subject the Company to concentrations of credit risk primarily consist of cash, cash equivalents, investments in marketable securities, restricted cash, accounts receivable, and foreign currency forward contracts. The Company maintains its cash, cash equivalents, investments in marketable securities, restricted cash and foreign currency forward contracts with high-quality financial institutions that have investment-grade ratings. For accounts receivable, the Company is exposed to credit risk in the event of nonpayment by customers up to the amounts recorded on the consolidated balance sheets. The Company manages its accounts receivable credit risk through ongoing credit evaluation of its customers’ financial conditions. The Company generally does not require collateral from its customers. For information regarding the Company’s significant customers, see Note 3, “Revenue, Accounts Receivable, Deferred Revenue, and Remaining Performance Obligations.”\nForeign Currency\nThe reporting currency of the Company is the U.S. dollar. The functional currency of the Company’s foreign subsidiaries is primarily the U.S. dollar.\nMonetary assets and liabilities denominated in currencies other than the functional currency are remeasured to the functional currency at period-end exchange rates. Foreign currency transaction gains and losses resulting from remeasurement are recognized in other income (expense), net in the consolidated statements of operations, and have not been material for any of the periods presented.",
+          "rank": -4.814558186294603
+        }
+      ],
+      "arithmetic": {
+        "expression": "(120 / 100 - 1) * 100",
+        "value": 19.999999999999996
+      }
+    },
+    {
+      "company": "1682852",
+      "catalog": {
+        "cik": "1682852",
+        "name": "Moderna, Inc.",
+        "fiscal_year_end": "1231"
+      },
+      "facts": [
+        {
+          "fact_name": "Revenues",
+          "unit": "USD",
+          "records": 77,
+          "first_end": "2016-12-31",
+          "last_end": "2023-06-30"
+        },
+        {
+          "fact_name": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD",
+          "records": 32,
+          "first_end": "2019-03-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "ContractWithCustomerLiabilityCumulativeCatchUpAdjustmentToRevenueChangeInMeasureOfProgress",
+          "unit": "USD",
+          "records": 21,
+          "first_end": "2020-06-30",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "ContractWithCustomerLiabilityRevenueRecognized",
+          "unit": "USD",
+          "records": 11,
+          "first_end": "2019-03-31",
+          "last_end": "2022-09-30"
+        },
+        {
+          "fact_name": "RevenueRemainingPerformanceObligation",
+          "unit": "USD",
+          "records": 8,
+          "first_end": "2019-03-31",
+          "last_end": "2020-12-31"
+        }
+      ],
+      "sql": {
+        "rows": [
+          {
+            "id": 2598516,
+            "fact_name": "EntityCommonStockSharesOutstanding",
+            "fact_value": 329000469.0,
+            "unit": "shares",
+            "end_date": "2019-03-06"
+          },
+          {
+            "id": 2598517,
+            "fact_name": "EntityCommonStockSharesOutstanding",
+            "fact_value": 329003270.0,
+            "unit": "shares",
+            "end_date": "2019-04-29"
+          }
+        ],
+        "truncated": false
+      },
+      "reports": [
+        {
+          "id": 1721,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 343,
+          "text": "owable investments based on quality of the institutions and financial instruments designed to minimize risk exposure. Our exposure to interest rate sensitivity is affected by changes in the general level of U.S. interest rates.\nOur marketable securities are subject to interest rate risk and will fall in value if market interest rates increase. Due to the short-term maturities and low risk profiles of our investments, we do not anticipate a significant exposure to interest rate risk. If market interest rates were to increase immediately and uniformly by one percentage point from levels at December 31, 2023, the net fair value of our marketable securities would decrease by approximately $83 million.\nForeign Currency Risk\nWe transact business in various foreign currencies and have international sales and expenses denominated in foreign currencies. Therefore, we are exposed to certain risks arising from both our business operations and economic conditions. For the year ended December 31, 2023, our revenue generating activities and operations continued to be primarily denominated in U.S. dollars. However, we maintained a significant exposure to foreign currency risk, particularly in the Euro, Japanese Yen and Swiss Franc markets, Our significant foreign currency revenue exposure was the equivalent of $1.4 billion in Japanese Yen and $518 million in Euros for 2023. As we pursue our international expansion strategy, our results of operations and cash flows remain subject to fluctuations in foreign currency exchange rates. To manage the exposure to foreign currency exchange rate fluctuations, we have implemented cash flow hedging and balance sheet hedging programs.\nCash Flow Hedging Activities",
+          "rank": -4.99101997769046
+        },
+        {
+          "id": 2232,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 396,
+          "text": " inclusive of all amendments, was approximately $1.8 billion. All contract options have been exercised. As of December 31, 2024, the remaining available funding, net of revenue earned was $63 million.\nIn June 2024, we were awarded up to $176 million through the Rapid Response Partnership Vehicle (RRPV), funded by BARDA, to accelerate the development of mRNA-based pandemic influenza vaccines. The project award will support the late-stage development of an mRNA-based vaccine to enable the licensure of a pre-pandemic vaccine against the H5 influenza virus. This subtype of the influenza virus causes a highly infectious and severe disease in birds known as avian influenza and poses a risk of spillover into the human population. The agreement also includes additional options to prepare for and accelerate responses to future public health threats. Revenue recognized related to this agreement was immaterial as of December 31, 2024.\n116\nThe following table summarizes grant revenue for the periods presented (in millions):\n| | | | | | | | | | | | | | | | | |\n| | Years Ended December 31,\n| | 2024 | | 2023 | | 2022\n| BARDA | $ | 34  | | | $ | 88  | | | $ | 372  |\n| Other grant revenue | 3  | | | 6  | | | 16  |\n| Total grant revenue | $ | 37  | | | $ | 94  | | | $ | 388  |\n| | | | | |\nCollaboration Revenue",
+          "rank": -4.647810583141128
+        }
+      ],
+      "arithmetic": {
+        "expression": "(120 / 100 - 1) * 100",
+        "value": 19.999999999999996
+      }
+    },
+    {
+      "company": "1373715",
+      "catalog": {
+        "cik": "1373715",
+        "name": "ServiceNow, Inc.",
+        "fiscal_year_end": "1231"
+      },
+      "facts": [
+        {
+          "fact_name": "CostOfRevenue",
+          "unit": "USD",
+          "records": 177,
+          "first_end": "2010-06-30",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD",
+          "records": 91,
+          "first_end": "2016-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "SalesRevenueNet",
+          "unit": "USD",
+          "records": 86,
+          "first_end": "2010-06-30",
+          "last_end": "2018-06-30"
+        },
+        {
+          "fact_name": "ContractWithCustomerLiabilityRevenueRecognized",
+          "unit": "USD",
+          "records": 80,
+          "first_end": "2018-03-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "SalesRevenueServicesNet",
+          "unit": "USD",
+          "records": 71,
+          "first_end": "2010-06-30",
+          "last_end": "2017-12-31"
+        }
+      ],
+      "sql": {
+        "rows": [
+          {
+            "id": 1333196,
+            "fact_name": "EntityCommonStockSharesOutstanding",
+            "fact_value": 123201916.0,
+            "unit": "shares",
+            "end_date": "2012-08-06"
+          },
+          {
+            "id": 1333197,
+            "fact_name": "EntityCommonStockSharesOutstanding",
+            "fact_value": 123391232.0,
+            "unit": "shares",
+            "end_date": "2012-10-25"
+          }
+        ],
+        "truncated": false
+      },
+      "reports": [
+        {
+          "id": 509,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 109,
+          "text": ", the majority of our non-marketable equity investments do not have material relationships with any one financial institution, and therefore, we believe that our exposure to loss as a result of bank failure is immaterial. We will continue to monitor the direct and indirect impact of macroeconomic events on our business and financial results.\nSee the “Risk Factors” section in Part I, Item 1A of this Annual Report for further discussion of the possible impact of conflicts and macroeconomic events on our business and financial results.\n37\nTable of Contents\nKey Business Metrics\nRemaining performance obligations. Transaction price allocated to remaining performance obligations (“RPO”) represents contracted revenue that has not yet been recognized, which includes deferred revenue and non-cancellable amounts that will be invoiced and recognized as revenue in future periods. RPO excludes contracts that are billed in arrears, such as certain time and materials contracts, as we apply the “right to invoice” practical expedient under relevant accounting guidance. Current remaining performance obligations (“cRPO”) represents RPO that will be recognized as revenue in the next 12 months.\nAs of December 31, 2024, our RPO was $22.3 billion, of which 46% represented cRPO. RPO and cRPO increased by 23% and 19%, respectively, compared to December 31, 2023. Factors that may cause our RPO to vary from period to period include the following:",
+          "rank": -4.2660217253198205
+        },
+        {
+          "id": 547,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 147,
+          "text": "cquisition of G2K Group GmbH and a $158 million increase in repurchases of common stock, offset by a $43 million increase in proceeds from employee stock plans.\nContractual Obligations and Commitments\nOur estimated future obligations consist of leases, various non-cancellable agreements with cloud service providers and an information technology equipment provider, purchase obligations, debt and unrecognized tax benefits as of December 31, 2024. Refer to Note 17 “Commitments and Contingencies,” and Note 16 “Provision for (Benefit from) Income Taxes” to our consolidated financial statements included in this Annual Report on Form 10-K for more information.\n51\nTable of Contents\n| | | | | |\n| ITEM 7A. | QUALITATIVE AND QUANTITATIVE DISCLOSURES ABOUT MARKET RISK\nForeign Currency Exchange Risk\nWe have foreign currency risks related to our revenue and operating expenses denominated in currencies other than the U.S. Dollar, primarily the Euro and British Pound Sterling. We are a net receiver of Euro and British Pound Sterling, and therefore benefit from a weakening of the U.S. Dollar relative to these currencies and, conversely, are adversely affected by a strengthening of the U.S. Dollar relative to these currencies. Revenues denominated in U.S. Dollar as a percentage of total revenues were 71% for each of the years ended December 31, 2024 and 2023 and 72% for the year ended December 31, 2022.",
+          "rank": -3.8640459974123456
+        }
+      ],
+      "arithmetic": {
+        "expression": "(120 / 100 - 1) * 100",
+        "value": 19.999999999999996
+      }
+    },
+    {
+      "company": "702165",
+      "catalog": {
+        "cik": "702165",
+        "name": "NORFOLK SOUTHERN CORP",
+        "fiscal_year_end": "1231"
+      },
+      "facts": [
+        {
+          "fact_name": "Revenues",
+          "unit": "USD",
+          "records": 177,
+          "first_end": "2007-12-31",
+          "last_end": "2018-03-31"
+        },
+        {
+          "fact_name": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD",
+          "records": 120,
+          "first_end": "2016-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "RoyaltyRevenueFromCoal",
+          "unit": "USD",
+          "records": 24,
+          "first_end": "2008-12-31",
+          "last_end": "2017-12-31"
+        }
+      ],
+      "sql": {
+        "rows": [
+          {
+            "id": 843654,
+            "fact_name": "EntityCommonStockSharesOutstanding",
+            "fact_value": 367893915.0,
+            "unit": "shares",
+            "end_date": "2009-09-30"
+          },
+          {
+            "id": 843655,
+            "fact_name": "EntityCommonStockSharesOutstanding",
+            "fact_value": 369655129.0,
+            "unit": "shares",
+            "end_date": "2010-01-31"
+          }
+        ],
+        "truncated": false
+      },
+      "reports": [
+        {
+          "id": 2800,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 50,
+          "text": "and peers to implement practices to guard against an evolving threat environment and to ensure we remain compliant with relevant regulatory requirements.\nIntegration into our Risk Management Framework\nOur processes to assess, identify, and manage cybersecurity risks are expressly incorporated into our enterprise risk management (ERM) framework. Technology is one of the five primary risk categories addressed by the ERM framework, and cybersecurity is identified as a subcategory of the technology risk. Our ERM leadership team works with the Chief Information and Digital Officer (CIDO), the Senior Director of Information Security (SDIS) and other technology leaders to identify, define, and assess top areas of technology and cybersecurity risks, which are included in our ERM risk framework and mapped to the NIST CSF. Our internal ERM leadership meets regularly with our technology leadership team to review developments in our technology risk profile and works with the cybersecurity team to monitor key risk indicators linked to our cybersecurity risks. Any changes to the threat landscape are discussed and considered as adjustments to our risk profile.\nThird-Party Engagement",
+          "rank": -3.2192798219763463
+        },
+        {
+          "id": 2577,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 43,
+          "text": " asset or its value. We prioritize defensive mechanisms, including administrative,\nK17\nprocedural, and technical controls, according to their relative cost and reduction in risk based on the NIST CSF.\nWe further monitor, test, assess, and update these processes, including working with government agencies and peers to implement practices to guard against an evolving threat environment and to ensure we remain compliant with relevant regulatory requirements.\nIntegration into our Risk Management Framework\nOur processes to assess, identify, and manage cybersecurity risks are expressly incorporated into our enterprise risk management (ERM) framework, which includes technology as one of the five primary risk categories addressed by the ERM framework, with cybersecurity risks being one of the three subcategories within the technology risk category. As a result, our ERM leadership team works with the Chief Information Officer (CIO) and Chief Information Security Officer (CISO) to define the top areas of risk in both the technology and cybersecurity areas, with such risks incorporated into our ERM framework and mapped to the NIST CSF. Our internal ERM leadership also meets on a quarterly basis with our technology risk working group, comprised of leaders across the information technology, information security and law departments, to monitor developments in the threat landscape so that key cybersecurity threats impacting the Company continue to be identified and prioritized.\nThird-Party Engagement",
+          "rank": -3.1050520806133477
+        }
+      ],
+      "arithmetic": {
+        "expression": "(120 / 100 - 1) * 100",
+        "value": 19.999999999999996
+      }
+    },
+    {
+      "company": "1321655",
+      "catalog": {
+        "cik": "1321655",
+        "name": "Palantir Technologies Inc.",
+        "fiscal_year_end": "1231"
+      },
+      "facts": [
+        {
+          "fact_name": "CostOfRevenue",
+          "unit": "USD",
+          "records": 65,
+          "first_end": "2018-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD",
+          "records": 61,
+          "first_end": "2018-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "IncreaseDecreaseInDeferredRevenue",
+          "unit": "USD",
+          "records": 41,
+          "first_end": "2018-12-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "DeferredRevenueCurrent",
+          "unit": "USD",
+          "records": 40,
+          "first_end": "2019-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "DeferredRevenueNoncurrent",
+          "unit": "USD",
+          "records": 40,
+          "first_end": "2019-12-31",
+          "last_end": "2025-06-30"
+        }
+      ],
+      "sql": {
+        "rows": [
+          {
+            "id": 1582486,
+            "fact_name": "EntityPublicFloat",
+            "fact_value": 13300000000.0,
+            "unit": "USD",
+            "end_date": "2020-09-30"
+          },
+          {
+            "id": 1582487,
+            "fact_name": "EntityPublicFloat",
+            "fact_value": 45400000000.0,
+            "unit": "USD",
+            "end_date": "2021-06-30"
+          }
+        ],
+        "truncated": false
+      },
+      "reports": [
+        {
+          "id": 319,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 318,
+          "text": "declines in value are determined based on the specific identification method and are reported in other income (expense), net in the consolidated statements of operations.\nConcentrations of Credit Risk\nFinancial instruments that potentially subject the Company to significant concentrations of credit risk consist primarily of cash, cash equivalents, restricted cash, accounts receivable, marketable securities, and privately-held equity securities. Cash equivalents primarily consist of money market funds and U.S. Treasury securities with original maturities of three months or less, which are invested primarily with U.S. financial institutions. Cash deposits with financial institutions, including restricted cash, generally exceed federally insured limits. Management believes minimal credit risk exists with respect to these financial institutions and the Company has not experienced any losses on such amounts.\nThe Company is exposed to concentrations of credit risk with respect to accounts receivable presented in the consolidated balance sheets. The Company’s accounts receivable balances as of December 31, 2024 and 2023 were $575.0 million and $364.8 million, respectively. Customer I represented 26% and 15% of total accounts receivable as of December 31, 2024 and 2023, respectively, and no other customer represented more than 10% of total accounts receivable as of December 31, 2024 or 2023.\nFor the years ended December 31, 2024, 2023, and 2022, no customer represented 10% or more of total revenue.\n90\nTable of Contents\nPalantir Technologies Inc.\nNotes to Consolidated Financial Statements (continued)\nProperty and Equipment, Net",
+          "rank": -4.273311160276646
+        },
+        {
+          "id": 141,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 140,
+          "text": " their businesses or missions and may have a lower risk tolerance to errors, failures, defects, or bugs in our platforms than in other, less critical, software products. Any errors or delays in releasing new software or new versions of platforms, allegations of unsatisfactory performance, real or perceived errors, defects, or failures, such as data loss, or untimely or ineffective upgrades, patches, or other fixes to address errors, failures, defects, or bugs, could increase the risk of security vulnerabilities, cause us to lose revenue or market share, increase our service costs, cause us to incur substantial costs in redesigning the software, cause us to lose significant customers, cause us to issue credits or refunds, subject us to liability for damages and divert our resources from other tasks, any one of which could materially and adversely affect our business, results of operations and financial condition. In addition, our platforms could be perceived to be ineffective for a variety of reasons outside of our control. Hackers or other malicious parties could circumvent our or our customers’ security measures, and customers may misuse our platforms resulting in a security breach or perceived product failure.",
+          "rank": -4.033297131803273
+        }
+      ],
+      "arithmetic": {
+        "expression": "(120 / 100 - 1) * 100",
+        "value": 19.999999999999996
+      }
+    },
+    {
+      "company": "1800",
+      "catalog": {
+        "cik": "1800",
+        "name": "ABBOTT LABORATORIES",
+        "fiscal_year_end": "1231"
+      },
+      "facts": [
+        {
+          "fact_name": "SalesRevenueNet",
+          "unit": "USD",
+          "records": 191,
+          "first_end": "2007-12-31",
+          "last_end": "2017-12-31"
+        },
+        {
+          "fact_name": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD",
+          "records": 113,
+          "first_end": "2016-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "ContractWithCustomerLiabilityRevenueRecognized",
+          "unit": "USD",
+          "records": 36,
+          "first_end": "2018-03-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "DisposalGroupIncludingDiscontinuedOperationRevenue",
+          "unit": "USD",
+          "records": 24,
+          "first_end": "2012-12-31",
+          "last_end": "2015-12-31"
+        },
+        {
+          "fact_name": "SegmentReportingReconcilingItemsRevenue",
+          "unit": "USD",
+          "records": 17,
+          "first_end": "2008-12-31",
+          "last_end": "2011-06-30"
+        }
+      ],
+      "sql": {
+        "rows": [
+          {
+            "id": 1531339,
+            "fact_name": "EntityCommonStockSharesOutstanding",
+            "fact_value": 1545912443.0,
+            "unit": "shares",
+            "end_date": "2009-06-30"
+          },
+          {
+            "id": 1531340,
+            "fact_name": "EntityCommonStockSharesOutstanding",
+            "fact_value": 1546738426.0,
+            "unit": "shares",
+            "end_date": "2009-09-30"
+          }
+        ],
+        "truncated": false
+      },
+      "reports": [
+        {
+          "id": 2324,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 31,
+          "text": "tigation, increased costs and expenses, manufacturing challenges or disruption, problems with product availability, functionality or safety, damage to customer relations, reputational damage, lost revenue, and fines or penalties.\nAbbott also collects, manages and processes protected personal data, including protected health information, in connection with certain medical products and service offerings. Abbott is subject to numerous data privacy and data protection laws and regulations globally, including data protection laws that prohibit or restrict the transfer of protected data across country borders. For additional information concerning data privacy and security regulation, see the discussion in “Regulation” under Item 1, “Business.” A breach or unauthorized disclosure of protected personal information could result in adverse consequences, including regulatory inquiries or litigation, increased costs and expenses, reputational damage, lost revenue, and fines or penalties.\n9\nTable of Contents\nAbbott invests in its information systems and technology and in the protection of its products and data to reduce the risk of a cybersecurity incident or other significant disruption, and monitors its information systems on an ongoing basis for any current or potential cybersecurity threats or vulnerabilities and for changes in technology and the regulatory environment. There can be no assurance that these measures and efforts will prevent future cybersecurity incidents or other significant disruptions to any of the information systems on which Abbott relies or that related product issues will not arise in the future. Similarly, there can be no assurance that third party information technology providers or other partners with whom Abbott contracts will not suffer a significant ",
+          "rank": -3.6354570314464736
+        },
+        {
+          "id": 2325,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 32,
+          "text": " issues will not arise in the future. Similarly, there can be no assurance that third party information technology providers or other partners with whom Abbott contracts will not suffer a significant cybersecurity incident or disruption that impacts Abbott. Any significant cybersecurity incident or other disruption affecting Abbott’s information systems or products could have a material adverse effect on Abbott’s business, financial condition and results of operations.\nAbbott’s research and development efforts to develop commercially successful products and technologies and its efforts to develop and maintain new business and operating models necessary to support data-driven healthcare solutions may not succeed, either of which may cause Abbott’s revenue and profitability to decline.\nTo remain competitive, Abbott must continue to launch new products and technologies. To accomplish this, Abbott commits substantial efforts, funds, and other resources to research and development. A risk of failure is inherent in the research and development of new products and technologies. Abbott must make ongoing substantial expenditures without any assurance that its efforts will be commercially successful. Failure can occur at any point in the process, including after significant funds have been invested.",
+          "rank": -3.429462573497016
+        }
+      ],
+      "arithmetic": {
+        "expression": "(120 / 100 - 1) * 100",
+        "value": 19.999999999999996
+      }
+    }
+  ]
+}

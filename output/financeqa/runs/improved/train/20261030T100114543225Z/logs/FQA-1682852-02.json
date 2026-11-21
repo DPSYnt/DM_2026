@@ -1,0 +1,97 @@
+{
+  "question_id": "FQA-1682852-02",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "business segments",
+        "limit": 10
+      },
+      "result": [
+        {
+          "id": 1875,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 39,
+          "text": "study evaluating the safety, reactogenicity and immunogenicity of mRNA-1083 in adults aged 18 to 64.\nSafety follow-up continues in our Phase 1 study for mRNA-1365 in children five to 23 months of age.\nWe are evaluating a new COVID, seasonal flu and RSV combination vaccine using our updated mRNA-1010 composition as well as our next-generation COVID vaccine (mRNA-1283), and are planning development in older adults. We also plan to evaluate an updated version of mRNA-1365, our RSV and hMPV combination vaccine in older adults.\nWe have discontinued development of mRNA-1230, our first-generation COVID, seasonal flu and RSV combination vaccine, and mRNA-1045, our seasonal flu and RSV combination vaccine.\nPandemic influenza vaccine (mRNA-1018)\nAn influenza pandemic is a global outbreak of a new influenza A virus that is very different from current and recently circulating human seasonal influenza A viruses. Pandemic strains can arise by antigenic shift, which is the exchange of genetic segments between a (non-human) influenza virus with another influenza virus; this can occur through a simultaneous infection of an animal (e.g., swine) or humans with multiple influenza viruses.\nWe are developing a pandemic influenza vaccine candidate that encodes for hemagglutinin (HA) glycoproteins with the support of Biomedical Advanced Research and Development Authority (BARDA). In 2023, we initiated a Phase 1/2 study to generate safety and immunogenicity data of our investigational pandemic influenza vaccine (mRNA-1018) in healthy adults 18 years of age and older. The study includes vaccine candidates against H5 and H7 avian influenza viruses.",
+          "rank": -4.2884552416342965
+        },
+        {
+          "id": 1895,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 59,
+          "text": "\nand Merck also have multiple Phase 2 and earlier trials ongoing. We have a total of 8 oncology programs in our current portfolio, summarized below.\nIndividualized Neoantigen Therapy (INT) (mRNA-4157)\nAs tumors grow, they acquire mutations, some of which create new protein segments, or neoantigens, that can be presented on human leukocyte antigen (HLA) molecules in the tumor and recognized as non-self by T cells. While some of these neoantigens could be shared across tumors, the majority are completely unique to an individual patient’s tumor, in addition the presentation of those neoantigens is also dependent on a patient’s specific HLA type.\nOur INT, mRNA-4157, uses next generation sequencing and a machine-learning based algorithm to design an mRNA that encodes up to 34 neoantigens against each individual patient’s tumor mutations with specificity to their HLA type, and is predicted to elicit both class I (CD8) and class II (CD4) responses. The neoantigens are encoded in a single mRNA sequence and formulated in our proprietary LNPs designed for intramuscular injection. INT is manufactured using an automated workflow to enable a rapid turnaround time.\nWe are developing mRNA-4157 in collaboration with Merck. In September 2022, Merck exercised its option for personalized cancer vaccines, including mRNA-4157, pursuant to the terms of our existing PCV Collaboration and License Agreement with Merck, which was amended and restated in 2018 (PCV Agreement, also referred to as the INT Agreement). Pursuant to the PCV Agreement, we and Merck will collaborate on further development and commercialization of mRNA-4157, and we will share costs and any profits and losses worldwide related to mRNA-4157 equally.",
+          "rank": -4.198027159377815
+        },
+        {
+          "id": 1435,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 57,
+          "text": " of great interest given the lethality of the infection and potential for use as an agent of bioterrorism. Other diseases associated with the Orthopoxvirus genus include cowpox, horsepox and camelpox.\nThere are two subtypes of the monkeypox virus—Clade I and Clade II. In 2022, an outbreak of the Clade II mpox virus was declared a Public Health Emergency of International Concern by the WHO. The outbreak resulted in approximately 93,000 confirmed cases across 117 countries. More recently, the Clade I monkeypox virus, which is associated with greater mortality, has been reported to be sexual transmitted and there is concern that it may lead to further global outbreaks.\nThe current standard of care for mpox is Jynneos, which is approved by the FDA for the prevention of mpox and smallpox disease. Our mpox vaccine (mRNA-1769) is designed to express four antigens from the monkeypox virus to provide a range of protection.\nWe are conducting a randomized, placebo-controlled, dose-ranging, observer-blind Phase 1/2 study to evaluate the safety, tolerability and immunogenicity of mRNA-1769 in healthy participants.\nCANCER VACCINES AND THERAPEUTICS MODALITY\nOur cancer vaccines and therapeutics modality currently has three development programs, all of which have entered the clinic.\nIndividualized Neoantigen Therapy (INT) (mRNA-4157)\nAs tumors grow, they acquire mutations, some of which create new protein segments, or neoantigens, that can be presented on human leukocyte antigen (HLA) molecules in the tumor and recognized as non-self by T cells. While some of these neoantigens could be shared across tumors, the majority are completely unique to an individual patient’s tumor, in addition the presentation of those neoantigens is also dependent on a patient’s specific HLA type.",
+          "rank": -4.137624964575369
+        },
+        {
+          "id": 1622,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 244,
+          "text": "lity to commercialize our products may be affected negatively, and we may not be able to implement our business strategy.\n67\nWe are subject to the risks of doing business outside of the United States.\nOur business is subject to risks associated with doing business outside of the United States, and we have limited experience operating internationally. We are not permitted to market or promote any of our product candidates before we receive regulatory approval or other authorization from an applicable authority, and we may never receive such approval. To obtain regulatory approval in various jurisdictions, we must comply with numerous regulatory requirements regarding safety and efficacy and governing, among other things, clinical trials, manufacturing, commercial sales, pricing and distribution of our product candidates, and we may fail to obtain approval. We have rapidly expanded our global operations, establishing commercial subsidiaries and entering into arrangements to support the worldwide manufacture and distribution of our products, which is a complex task. For example, we are building regional manufacturing facilities and investing in research and development in several countries. Our business may be adversely affected by many factors associated with our expanding global business, including:\n•efforts to develop an international commercial sales, marketing and supply chain and distribution organization, including efforts to mitigate longer accounts receivable collection times, longer lead times for shipping and potential language barriers;\n•our customers’ ability to obtain reimbursement for our products in foreign markets;\n•our inability to directly control commercial activities because we rely on third parties;",
+          "rank": -0.9441720540389936
+        },
+        {
+          "id": 1666,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 288,
+          "text": "political instability or other adverse economic conditions have and may in the future cause governments to divert spending away from healthcare, negatively impacting the marketability of our products.\nAny severe or prolonged economic downturn could create a variety of risks to our business, including weakened demand for our medicines, and negatively impacting our ability to raise additional capital or financing when needed on favorable terms, if at all. A weak or declining economy could strain our suppliers, possibly resulting in supply disruption, or cause delays in payments for our services by third-party payors or our collaborators. Any of the foregoing could harm our business and we cannot anticipate all the ways in which the current economic climate and financial market conditions could adversely impact our business.\nAdditionally, geopolitical tensions could adversely impact our business and our commercial plans. For instance, restrictions by the U.S. government on the export of mRNA technology or our products to certain markets, or restrictions on the establishment of manufacturing in certain foreign jurisdictions, may prevent us from seeking commercial growth opportunities in a manner that harms our competitive position.\n78\nEmployee litigation and unfavorable publicity could negatively affect our future business.",
+          "rank": -0.9425086749458133
+        },
+        {
+          "id": 2121,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 285,
+          "text": "lict, political instability or other adverse economic conditions have and may in the future cause governments to divert spending away from healthcare, negatively impacting the market for our products.\nAny severe or prolonged economic downturn could create a variety of risks to our business, including weakened demand for our medicines, and negatively impact our ability to raise additional capital or financing if needed on favorable terms, if at all. A weak or declining economy could strain our suppliers, possibly resulting in supply disruption, or cause delays in payments for our services by third-party payors or our collaborators. Any of the foregoing could harm our business and we cannot anticipate all the ways in which the current economic climate and financial market conditions could adversely impact our business.\nAdditionally, geopolitical tensions could adversely impact our business and our commercial plans. For instance, restrictions by the U.S. government on the export of mRNA technology or our products to certain markets, or restrictions on the establishment of manufacturing in certain foreign jurisdictions, may prevent us from seeking commercial growth opportunities in a manner that harms our competitive position.\nEmployee litigation and unfavorable publicity could negatively affect our future business.",
+          "rank": -0.9425086749458133
+        },
+        {
+          "id": 1606,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 228,
+          "text": "rs of any patent rights that we license do not properly or successfully obtain, maintain or enforce the patents underlying such licenses, our competitive position and business prospects may be harmed.\nWe may become a party to licenses that give us rights to third-party IP that is necessary or useful for our business. In such a case, our success may depend in part on the ability of our licensors to obtain, maintain and enforce patent protection for our licensed IP. Our licensors may not successfully prosecute the patent applications we license. Even if patents issue in respect of these patent applications, our licensors may fail to maintain these patents, may determine not to pursue litigation against other companies that are infringing these patents or may pursue such litigation less aggressively than we would. Without protection for the IP we license, other companies might be able to offer substantially identical products for sale, which could adversely affect our competitive business position and harm our business prospects. In addition, we sublicense our rights under various third-party licenses to our strategic collaborators. Any impairment of these sublicensed rights could result in reduced revenues under our strategic alliance agreements or result in termination of an agreement by one or more of our strategic collaborators.\nIf we fail to comply with our obligations in the agreements under which we license IP rights from third parties or otherwise experience disruptions to our business relationships with our licensors, we could lose license rights that are important to our business.",
+          "rank": -0.942193710556186
+        },
+        {
+          "id": 2062,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 226,
+          "text": "ter resources. Uncertainties resulting from the initiation and continuation of any litigation could delay our research, development and commercialization efforts and limit our ability to continue our operations.\nIf third-party owners of any patent rights that we license do not properly or successfully obtain, maintain or enforce the patents underlying such licenses, our competitive position and business prospects may be harmed.\nWe may become party to licenses that give us rights to third-party IP necessary or useful for our business and our success may depend in part on the ability of our licensors to obtain, maintain and enforce patent protection for our licensed IP. Our licensors may fail to\n61\nsuccessfully prosecute the patent applications we license, fail to maintain these patents, determine not to pursue litigation against other companies that are infringing these patents or pursue such litigation less aggressively than we would. Without protection for the IP we license, other companies might be able to offer substantially identical products for sale, which could adversely affect our competitive business position and harm our business prospects. In addition, we sublicense our rights under various third-party licenses to our strategic collaborators. Any impairment of these sublicensed rights could result in reduced revenues under our strategic alliance agreements or result in termination of an agreement by one or more of our strategic collaborators.\nIf we fail to comply with our obligations in the agreements under which we license IP rights from third parties or otherwise experience disruptions to our business relationships with our licensors, we could lose license rights that are important to our business.",
+          "rank": -0.9363081125517451
+        },
+        {
+          "id": 1638,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 260,
+          "text": "al adverse impact on our business and results of operations and legislative or political discussions surrounding the desire for and implementation of pricing reforms may adversely impact our business.\nIn the United States, federal and state legislatures, health agencies and third-party payors continue to focus on containing the cost of health care. Legislative and regulatory proposals, enactments to reform health care insurance programs and increasing pressure from social sources could significantly influence the manner in which our products are prescribed and purchased. For example, provisions of the ACA have resulted in changes in the way health care is paid for by both governmental and private insurers, including increased rebates owed by manufacturers under the Medicaid Drug Rebate Program, annual fees and taxes on manufacturers of certain branded prescription drugs, the requirement that manufacturers participate in a discount program for certain outpatient drugs under Medicare Part D and the expansion of the number of hospitals eligible for discounts under Section 340B of the PHSA. Additionally, the Inflation Reduction Act of 2022 includes several provisions such as drug pricing controls and Medicare redesign that are likely to impact our business to varying degrees, but its ultimate effect on our business and the healthcare industry in general is not yet known. See “Business—Government Regulation-Current and future healthcare reform legislation.”",
+          "rank": -0.930225113025819
+        },
+        {
+          "id": 2093,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 257,
+          "text": "al adverse impact on our business and results of operations and legislative or political discussions surrounding the desire for and implementation of pricing reforms may adversely impact our business.\nIn the United States, federal and state legislatures, health agencies and third-party payors continue to focus on containing the cost of health care. Legislative and regulatory proposals, enactments to reform health care insurance programs and increasing pressure from social sources could significantly influence the manner in which our products are prescribed and purchased. For example, provisions of the ACA have resulted in changes in the way health care is paid for by both governmental and private insurers, including increased rebates owed by manufacturers under the Medicaid Drug Rebate Program, annual fees and taxes on manufacturers of certain branded prescription drugs, the requirement that manufacturers participate in a discount program for certain outpatient drugs under Medicare Part D and the expansion of the number of hospitals eligible for discounts under Section 340B of the PHSA. Additionally, the Inflation Reduction Act of 2022 includes several provisions such as drug pricing controls and Medicare redesign that are likely to impact our business to varying degrees, but its ultimate effect on our business and the healthcare industry in general is not yet known. See “Business-Government Regulation-Current and future healthcare reform legislation.”",
+          "rank": -0.930225113025819
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.06887780000033672
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6217,
+    "completion_tokens": 3615,
+    "total_tokens": 9832
+  },
+  "elapsed_seconds": 69.22962989999996,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

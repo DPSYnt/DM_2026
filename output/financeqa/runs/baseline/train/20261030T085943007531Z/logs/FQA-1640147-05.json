@@ -1,0 +1,63 @@
+{
+  "question_id": "FQA-1640147-05",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "source": "",
+        "query": "revenue growth",
+        "limit": 5
+      },
+      "result": [
+        {
+          "id": 1035,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 48,
+          "text": "isks Related to Our Business and Operations\nWe have experienced rapid revenue growth and have a limited operating history, both of which make it difficult to forecast our future results of operations.\nOur revenue was $3.6 billion, $2.8 billion, and $2.1 billion for the fiscal years ended January 31, 2025, 2024, and 2023, respectively. As a result of our historical rapid growth, limited operating history, large number of new product features, including those incorporating artificial intelligence and machine learning technology (AI Technology), and unstable macroeconomic conditions, our ability to accurately forecast our future results of operations, including revenue, gross margin, remaining performance obligations (RPO), and the percentage of RPO we expect to recognize as revenue in future periods, is limited and subject to a number of uncertainties, including our ability to plan for and model future growth and platform consumption. Our historical revenue growth should not be considered indicative of our future performance.\nFurther, our revenue growth could slow or our revenue could decline for a number of reasons, including increased competition; changes to technology, such as changes in software or underlying cloud infrastructure or the increasing prominence of new technology like artificial intelligence; reputational harm; and reduced demand for our platform. For example, customers may continue to optimize consumption, rationalize budgets, and prioritize cash flow management, including by reducing storage through shorter data retention policies and shortening committed contract durations. As a result of the foregoing and our rapid revenue growth in prior periods, our revenue growth rate has slowed in recent periods. Any further declines in our revenue growth rate cou",
+          "rank": -7.144461159859251
+        },
+        {
+          "id": 689,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 47,
+          "text": "isks Related to Our Business and Operations\nWe have experienced rapid revenue growth and have a limited operating history, both of which make it difficult to forecast our future results of operations.\nOur revenue was $2.8 billion, $2.1 billion and $1.2 billion for the fiscal years ended January 31, 2024, 2023 and 2022, respectively. As a result of our historical rapid growth, limited operating history, and unstable macroeconomic conditions, our ability to accurately forecast our future results of operations, including revenue, remaining performance obligations (RPO), and the percentage of RPO we expect to recognize as revenue in future periods, is limited and subject to a number of uncertainties, including our ability to plan for and model future growth and platform consumption. Our historical revenue growth should not be considered indicative of our future performance.\nFurther, our revenue growth could slow or our revenue could decline for a number of reasons, including increased competition, changes to technology, such as changes in software or underlying cloud infrastructure or the increasing prominence of new technology like artificial intelligence, and reduced demand for our platform. For example, customers may continue to optimize consumption, rationalize budgets, and prioritize cash flow management, including by reducing storage through shorter data retention policies and shortening committed contract durations. As a result of the foregoing and our rapid revenue growth in prior periods, our revenue growth rate has slowed in recent periods. Any further declines in our revenue growth rate could adversely affect investors’ perceptions of our business, and negatively impact the trading price of our common stock. We have also encountered, and will continue to encounte",
+          "rank": -7.130948443705815
+        },
+        {
+          "id": 1036,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 49,
+          "text": "ontract durations. As a result of the foregoing and our rapid revenue growth in prior periods, our revenue growth rate has slowed in recent periods. Any further declines in our revenue growth rate could adversely affect investors’ perceptions of our business, and negatively impact the trading price of our common stock.\nOur revenue growth is also dependent on our ability to increase our penetration into existing markets, and to successfully enter and grow new markets, including highly-regulated markets such as financial services, healthcare, and the public sector. Sales to highly-regulated entities are subject to substantial additional costs and risks that are not present in sales to other customers, which are described below in the risk factor titled “We do business with federal, state, local, and foreign governments and agencies, and heavily regulated organizations; as a result, we face heightened risks related to special contract terms, non-standard product deployments, and compliance with additional processes, rules, and regulations.”\nWe have also encountered, and will continue to encounter, risks and uncertainties frequently experienced by growing companies in rapidly changing industries, such as the risks and uncertainties described below. If our assumptions regarding these risks and uncertainties and our future revenue growth are incorrect or change, or if we do not address these risks successfully, our operating and financial results could differ materially from our expectations, and our business could suffer.\nWe may not have visibility into our future financial position and results of operations.",
+          "rank": -6.598436974560158
+        },
+        {
+          "id": 808,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 166,
+          "text": "ecasts. Product revenue excludes our professional services and other revenue, which has been less than 10% of revenue for each of the periods presented.\n54\nTable of Contents\nNet Revenue Retention Rate\nWe believe the growth in use of our platform by our existing customers is an important measure of the health of our business and our future growth prospects. We monitor our dollar-based net revenue retention rate to measure this growth. To calculate this metric, we first specify a measurement period consisting of the trailing two years from our current period end. Next, we define as our measurement cohort the population of customers under capacity contracts that used our platform at any point in the first month of the first year of the measurement period. The cohorts used to calculate net revenue retention rate include end-customers under a reseller arrangement. We then calculate our net revenue retention rate as the quotient obtained by dividing our product revenue from this cohort in the second year of the measurement period by our product revenue from this cohort in the first year of the measurement period. Any customer in the cohort that did not use our platform in the second year remains in the calculation and contributes zero product revenue in the second year. Our net revenue retention rate is subject to adjustments for acquisitions, consolidations, spin-offs, and other market activity, and we present our net revenue retention rate for historical periods reflecting these adjustments. Since we will continue to attribute the historical product revenue to the consolidated contract, consolidation of capacity contracts within a customer’s organization typically will not impact our net revenue retention rate unless one of those customers was not a customer at any point in",
+          "rank": -6.353852079383276
+        },
+        {
+          "id": 1178,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 191,
+          "text": " the purchase of additional capacity at renewal. Our consumption-based business model distinguishes us from subscription-based software companies that generally recognize revenue ratably over the contract term and may not permit rollover. Because customers have flexibility in the timing of their consumption, which can exceed their contracted capacity or extend beyond the original contract term in many cases, the amount of product revenue recognized in a given period is an important indicator of customer satisfaction and the value derived from our platform. While customer use of our platform in any period is not necessarily indicative of future use, we estimate future revenue using predictive models based on customers’ historical usage to plan and determine financial forecasts. Product revenue excludes our professional services and other revenue, which has been less than 10% of revenue for each of the periods presented.\n61\nTable of Contents\nNet Revenue Retention Rate\nWe believe the growth in use of our platform by our existing customers is an important measure of the health of our business and our future growth prospects. We monitor our dollar-based net revenue retention rate to measure this growth. To calculate this metric, we first specify a measurement period consisting of the trailing two years from our current period end. Next, we define as our measurement cohort the population of customers under capacity contracts that used our platform at any point in the first month of the first year of the measurement period. The cohorts used to calculate net revenue retention rate include end-customers under a reseller arrangement. We then calculate our net revenue retention rate as the quotient obtained by dividing our product revenue from this cohort in the second year of the",
+          "rank": -6.303092954393934
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.06197069999961968
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3873,
+    "completion_tokens": 3314,
+    "total_tokens": 7187
+  },
+  "elapsed_seconds": 58.65839720000031,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

@@ -1,0 +1,97 @@
+{
+  "question_id": "FQA-702165-02",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "market risk",
+        "limit": 10
+      },
+      "result": [
+        {
+          "id": 2537,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 3,
+          "text": "| Page\n|\nPart I.\n|\nItems 1 and 2.\n|\nBusiness and Properties\n|\nK3\n|   |\nItem 1A.\n|\nRisk Factors\n|\nK11\n|   |\nItem 1B.\n|\nUnresolved Staff Comments\n|\nK17\n| |\nItem 1C.\n|\nCybersecurity\n|\nK17\n|   |\nItem 3.\n|\nLegal Proceedings\n|\nK20\n|   |\nItem 4.\n|\nMine Safety Disclosures\n|\nK20\n|   |   |\nInformation About Our Executive Officers\n|\nK21\n|   |   |   |\n|\nPart II.\n|\nItem 5.\n|\nMarket for Registrant’s Common Equity, Related Stockholder Matters and\n|\n|   |   |\nIssuer Purchases of Equity Securities\n|\nK22\n| | | |\n| |\nItem 6.\n|\n[Reserved]\n|\nK22\n|   |\nItem 7.\n|\nManagement’s Discussion and Analysis of Financial Condition and\n|\n|   |   |\nResults of Operations\n|\nK23\n|   |\nItem 7A.\n|\nQuantitative and Qualitative Disclosures About Market Risk\n|\nK38\n|   |\nItem 8.\n|\nFinancial Statements and Supplementary Data\n|\nK39\n|   |\nItem 9.\n|\nChanges in and Disagreements with Accountants on Accounting and\n|\n|   |   |\nFinancial Disclosure\n|\nK86\n|   |\nItem 9A.\n|\nControls and Procedures\n|\nK86\n|   |\nItem 9B.\n|\nOther Information\n|\nK87\n| |\nItem 9C.\n|\nDisclosure Regarding Foreign Jurisdictions that Prevent Inspections\n|\nK87\n|   |   |   |\n|\nPart III.\n|\nItem 10.\n|\nDirectors, Executive Officers and Corporate Governance\n|\nK88\n|   |\nItem 11.\n|\nExecutive Compensation\n|\nK88\n|   |\nItem 12.\n|\nSecurity Ownership of Certain Beneficial Owners and Management\n|\n|   |   |\nand Related Stockholder Matters\n|\nK89\n|   |\nItem 13.\n|\nCertain Relationships and Related Transactions, and Director Independence\n|\nK91\n|   |\nItem 14.\n|\nPrincipal Accountant Fees and Services\n|\nK91\n|   |   |   |\n|\nPart IV.\n|\nItem 15.\n|\nExhibits and Financial Statement Schedules\n|\nK92\n|   |\nItem 16.\n|\nForm 10-K Summary\n|\nK101\n| | | |\n|   |   |\nPower of Attorney\n|\nK102\n|   |   |   |\n|   |   |\nSignatures\n|\nK102\nK2\nPART I\nNORFOLK SOUTHERN CORPORATION AND SUBSIDIARIES",
+          "rank": -4.191162150643506
+        },
+        {
+          "id": 2753,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 3,
+          "text": "| Page\n|\nPart I.\n|\nItems 1 and 2.\n|\nBusiness and Properties\n|\nK3\n|   |\nItem 1A.\n|\nRisk Factors\n|\nK11\n|   |\nItem 1B.\n|\nUnresolved Staff Comments\n|\nK19\n| |\nItem 1C.\n|\nCybersecurity\n|\nK19\n|   |\nItem 3.\n|\nLegal Proceedings\n|\nK22\n|   |\nItem 4.\n|\nMine Safety Disclosures\n|\nK22\n|   |   |\nInformation About Our Executive Officers\n|\nK23\n|   |   |   |\n|\nPart II.\n|\nItem 5.\n|\nMarket for Registrant’s Common Equity, Related Stockholder Matters and\n|\n|   |   |\nIssuer Purchases of Equity Securities\n|\nK24\n| | | |\n| |\nItem 6.\n|\n[Reserved]\n|\nK24\n|   |\nItem 7.\n|\nManagement’s Discussion and Analysis of Financial Condition and\n|\n|   |   |\nResults of Operations\n|\nK25\n|   |\nItem 7A.\n|\nQuantitative and Qualitative Disclosures About Market Risk\n|\nK40\n|   |\nItem 8.\n|\nFinancial Statements and Supplementary Data\n|\nK41\n|   |\nItem 9.\n|\nChanges in and Disagreements with Accountants on Accounting and\n|\n|   |   |\nFinancial Disclosure\n|\nK91\n|   |\nItem 9A.\n|\nControls and Procedures\n|\nK91\n|   |\nItem 9B.\n|\nOther Information\n|\nK92\n| |\nItem 9C.\n|\nDisclosure Regarding Foreign Jurisdictions that Prevent Inspections\n|\nK92\n|   |   |   |\n|\nPart III.\n|\nItem 10.\n|\nDirectors, Executive Officers and Corporate Governance\n|\nK93\n|   |\nItem 11.\n|\nExecutive Compensation\n|\nK93\n|   |\nItem 12.\n|\nSecurity Ownership of Certain Beneficial Owners and Management\n|\n|   |   |\nand Related Stockholder Matters\n|\nK94\n|   |\nItem 13.\n|\nCertain Relationships and Related Transactions, and Director Independence\n|\nK96\n|   |\nItem 14.\n|\nPrincipal Accountant Fees and Services\n|\nK96\n|   |   |   |\n|\nPart IV.\n|\nItem 15.\n|\nExhibits and Financial Statement Schedules\n|\nK97\n|   |\nItem 16.\n|\nForm 10-K Summary\n|\nK106\n| | | |\n|   |   |\nPower of Attorney\n|\nK107\n|   |   |   |\n|   |   |\nSignatures\n|\nK107\nK2\nPART I\nNORFOLK SOUTHERN CORPORATION AND SUBSIDIARIES",
+          "rank": -4.191162150643506
+        },
+        {
+          "id": 2619,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 85,
+          "text": "ality of life for our craft employees and remain actively engaged with our unions in voluntary local discussions (none of which carry the risk of a work stoppage) on this important issue.\nMarket Risks\nWe manage overall exposure to fluctuations in interest rates by issuing both fixed- and floating- rate debt instruments. At December 31, 2023, we have no outstanding debt subject to interest rate fluctuations. Market risk for fixed-rate debt is estimated as the potential increase in fair value resulting from a one-percentage point decrease in interest rates as of December 31, 2023 and amounts to an increase of approximately $1.7 billion to the fair value of our debt at December 31, 2023. We consider it unlikely that interest rate fluctuations applicable to these instruments will result in a material adverse effect on our financial position, results of operations, or liquidity.\nNew Accounting Pronouncements\nFor a detailed discussion of new accounting pronouncements, see Note 1.\nInflation\nIn preparing financial statements, GAAP requires the use of historical cost that disregards the effects of inflation on the replacement cost of property.  As a capital-intensive company, we have most of our capital invested in long-lived assets.  The replacement cost of these assets, as well as the related depreciation expense, would be substantially greater than the amounts reported on the basis of historical cost.\nFORWARD-LOOKING STATEMENTS",
+          "rank": -4.125770498420412
+        },
+        {
+          "id": 2622,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 88,
+          "text": "The information posted on our website and social media channels is not incorporated by reference in this Annual Report on Form 10-K.\nItem 7A. Quantitative and Qualitative Disclosures About Market Risk\nThe information required by this item is included in Item 7 “Management’s Discussion and Analysis of Financial Condition and Results of Operations” under the heading “Market Risks.”\nK38\nItem 8. Financial Statements and Supplementary Data\nINDEX TO FINANCIAL STATEMENTS\n| | | | | |\n|   | Page\n|   |\n|\nReport of Management\n|\nK40\n|   |\n|\nReport of Independent Registered Public Accounting Firm\n|\nK41\n|   |\n|\nConsolidated Statements of Income\nYears ended December 31, 2023, 2022, and 2021\n|\nK45\n|   |\n|\nConsolidated Statements of Comprehensive Income\nYears ended December 31, 2023, 2022, and 2021\n|\nK46\n|   |\n|\nConsolidated Balance Sheets\nAt December 31, 2023 and 2022\n|\nK47\n|   |\n|\nConsolidated Statements of Cash Flows\nYears ended December 31, 2023, 2022, and 2021\n|\nK48\n|   |\n|\nConsolidated Statements of Changes in Stockholders’ Equity\nYears ended December 31, 2023, 2022, and 2021\n|\nK49\n|   |\n|\nNotes to Consolidated Financial Statements\n|\nK50\n|   |\n|\nIndex to Financial Statement Schedules in Item 15\n|\nK92\nK39\nReport of Management\nFebruary 5, 2024\nTo the Stockholders\nNorfolk Southern Corporation:",
+          "rank": -3.7834866986345297
+        },
+        {
+          "id": 2846,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 96,
+          "text": "e) related to this collective-bargaining process remains prohibited by law until a lengthy series of additional procedures mandated by the RLA, including federal mediation, are exhausted.\nMarket Risks\nWe manage overall exposure to fluctuations in interest rates by issuing both fixed- and floating- rate debt instruments. At December 31, 2024, we have no outstanding debt subject to interest rate fluctuations. Market risk for fixed-rate debt is estimated as the potential increase in fair value resulting from a one-percentage point decrease in interest rates as of December 31, 2024 and amounts to an increase of approximately $1.5 billion to the fair value of our debt at December 31, 2024. We consider it unlikely that interest rate fluctuations applicable to these instruments will result in a material adverse effect on our financial position, results of operations, or liquidity.\nNew Accounting Pronouncements\nFor a detailed discussion of new accounting pronouncements, see Note 1.\nInflation\nIn preparing financial statements, GAAP requires the use of historical cost that disregards the effects of inflation on the replacement cost of property.  As a capital-intensive company, we have most of our capital invested in long-lived assets.  The replacement cost of these assets, as well as the related depreciation expense, would be substantially greater than the amounts reported on the basis of historical cost.\nFORWARD-LOOKING STATEMENTS",
+          "rank": -3.5376099217349424
+        },
+        {
+          "id": 2687,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 153,
+          "text": "ss method was more dilutive, net income was reduced by dividend equivalent payments to determine income available to common stockholders. The dilution calculations exclude options having exercise prices exceeding the average market price of Common Stock as follows: 0.1 million for the years ended December 31, 2023 and 2022, and none for the year ended December 31, 2021.\n17.  Commitments and Contingencies\nEastern Ohio Incident\nSummary\nOn February 3, 2023, a train operated by us derailed in East Palestine, Ohio. The derailed equipment included 38 railcars, 11 of which were non-Company-owned tank cars containing hazardous materials. Fires associated with the derailment threatened certain of the tank cars. There was concern about the risk that the contents of five of the tank cars carrying vinyl chloride might polymerize, which would have posed the risk of a catastrophic explosion. As a\nK77\nconsequence, on February 6, 2023, the local incident commander (the East Palestine Fire Chief)—in consultation with the incident command that included, among others, federal, state and local officials and Norfolk Southern—opted to conduct a controlled vent and burn of five derailed tank cars, all of which contained vinyl chloride. This procedure involved creating holes in the five tank cars to drain the vinyl chloride into adjacent trenches that had been dug into the ground where such vinyl chloride was then burned, with any material remaining after burning of the vinyl chloride being remediated. The February 3rd derailment, the associated fire, and the resulting vent and burn of the tank cars containing vinyl chloride on February 6th is hereinafter referred to as the “Incident.”",
+          "rank": -3.4385978648301805
+        },
+        {
+          "id": 2849,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 99,
+          "text": "securities laws, we disclaim any intention or obligation to update or revise any forward-looking statements, whether as a result of new information, future events, or otherwise.\nAdditional Information\nInvestors and others should note that we routinely use the Investor Relations, Performance Metrics and Sustainability sections of our website (norfolksouthern.investorroom.com/key-investor-information, norfolksouthern.investorroom.com/weekly-performance-reports & www.norfolksouthern.com/sustainability) to post presentations to investors and other important information, including information that may be deemed material to investors. Information about us, including information that may be deemed material, may also be announced by posts on our social media channels, including X (formerly known as Twitter) (x.com/nscorp) and LinkedIn (www.linkedin.com/company/norfolk-southern). We may also use our website and social media channels for the purpose of complying with our disclosure obligations under Regulation FD. As a result, we encourage investors, the media, and others interested in Norfolk Southern to review the information posted on our website and social media channels. The information posted on our website and social media channels is not incorporated by reference in this Annual Report on Form 10-K.\nItem 7A. Quantitative and Qualitative Disclosures About Market Risk\nThe information required by this item is included in Item 7 “Management’s Discussion and Analysis of Financial Condition and Results of Operations” under the heading “Market Risks.”\nK40\nItem 8. Financial Statements and Supplementary Data\nINDEX TO FINANCIAL STATEMENTS\n| | | | | |\n|   | Page\n|   |\n|\nReport of Management\n|\nK42\n|   |\n|\nReport of Independent Registered Public Accounting Firm\n|\nK43\n|   |\n|",
+          "rank": -3.3880908232523623
+        },
+        {
+          "id": 2568,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 34,
+          "text": "lt in significant additional costs and network inefficiencies. Additionally, any significant consolidations, mergers or operational changes among other railroads may alter our market access and reach.\nWe may be negatively affected by terrorism or war. Any terrorist attack, or other similar event, any government response thereto, and war or risk of war could cause significant business interruption. Because we play a critical role in the nation’s transportation system, we could become the target of such an attack or have a significant role in the government’s preemptive approach or response to an attack or war.\nAlthough we currently maintain insurance coverage for third-party liability arising out of war and acts of terrorism, we maintain only limited insurance coverage for first-party property damage and damage to property in our care, custody, or control caused by certain acts of terrorism. In addition, premiums for some or all of our current insurance programs covering these losses could increase dramatically, or insurance coverage for certain losses could be unavailable to us in the future.",
+          "rank": -3.340687186189713
+        },
+        {
+          "id": 2800,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 50,
+          "text": "and peers to implement practices to guard against an evolving threat environment and to ensure we remain compliant with relevant regulatory requirements.\nIntegration into our Risk Management Framework\nOur processes to assess, identify, and manage cybersecurity risks are expressly incorporated into our enterprise risk management (ERM) framework. Technology is one of the five primary risk categories addressed by the ERM framework, and cybersecurity is identified as a subcategory of the technology risk. Our ERM leadership team works with the Chief Information and Digital Officer (CIDO), the Senior Director of Information Security (SDIS) and other technology leaders to identify, define, and assess top areas of technology and cybersecurity risks, which are included in our ERM risk framework and mapped to the NIST CSF. Our internal ERM leadership meets regularly with our technology leadership team to review developments in our technology risk profile and works with the cybersecurity team to monitor key risk indicators linked to our cybersecurity risks. Any changes to the threat landscape are discussed and considered as adjustments to our risk profile.\nThird-Party Engagement",
+          "rank": -3.2192798219763463
+        },
+        {
+          "id": 2618,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 84,
+          "text": "not be realized. We have a $31 million valuation allowance on $570 million of deferred tax assets as of December 31, 2023, reflecting the expectation that substantially all of these assets will be realized.\nOTHER MATTERS\nLabor Agreements\nApproximately 80% of our railroad employees are covered by collective bargaining agreements with various labor unions. Pursuant to the Railway Labor Act, these agreements remain in effect until new agreements are reached, or until the bargaining procedures mandated by the Railway Labor Act are completed. Moratorium provisions in the labor agreements govern when the railroads and unions may propose changes to the agreements. We largely bargain nationally in concert with other major railroads, represented by the National Carriers’ Conference Committee.\nThe latest round of national bargaining concluded in December 2022, when agreements were either ratified or enacted through legislative action for all twelve of our unions. With the conclusion of national bargaining, neither party can compel mandatory bargaining around any new proposals until November 1, 2024.\nK36\nIn addition, we understand the imperative to continue improving quality of life for our craft employees and remain actively engaged with our unions in voluntary local discussions (none of which carry the risk of a work stoppage) on this important issue.\nMarket Risks",
+          "rank": -3.127908868213391
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.04980630000045494
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6549,
+    "completion_tokens": 3006,
+    "total_tokens": 9555
+  },
+  "elapsed_seconds": 65.9227007999998,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

@@ -1,0 +1,116 @@
+{
+  "question_id": "FQA-1800-02",
+  "events": [
+    {
+      "round": 1,
+      "tool": "discover_facts",
+      "arguments": {
+        "query": "revenue sources",
+        "limit": 10
+      },
+      "result": [
+        {
+          "fact_name": "SalesRevenueNet",
+          "unit": "USD",
+          "records": 191,
+          "first_end": "2007-12-31",
+          "last_end": "2017-12-31"
+        },
+        {
+          "fact_name": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD",
+          "records": 113,
+          "first_end": "2016-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "ContractWithCustomerLiabilityRevenueRecognized",
+          "unit": "USD",
+          "records": 36,
+          "first_end": "2018-03-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "DisposalGroupIncludingDiscontinuedOperationRevenue",
+          "unit": "USD",
+          "records": 24,
+          "first_end": "2012-12-31",
+          "last_end": "2015-12-31"
+        },
+        {
+          "fact_name": "SegmentReportingReconcilingItemsRevenue",
+          "unit": "USD",
+          "records": 17,
+          "first_end": "2008-12-31",
+          "last_end": "2011-06-30"
+        },
+        {
+          "fact_name": "NewAccountingPronouncementOrChangeInAccountingPrincipleEffectOfChangeOnNetRevenue",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2009-12-31",
+          "last_end": "2010-12-31"
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.03720609999982116
+    },
+    {
+      "round": 2,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "revenue sources",
+        "limit": 5
+      },
+      "result": [
+        {
+          "id": 2306,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 13,
+          "text": "chargeable Infinity™ deep brain stimulation (DBS) system and the rechargeable Liberta RC™ DBS system, each with directional lead technology for the treatment of movement disorders.\n3\nTable of Contents\nThese products are subject to competition in technological innovation, price, convenience of use, service, product performance, long-term supply contracts, and product potential for overall cost-effectiveness and productivity gains. Some products in this segment can be subject to rapid product obsolescence or regulatory changes. Although Abbott has benefited from technological advantages of certain of its current products, these advantages may be reduced or eliminated as competitors introduce new products.\nINFORMATION WITH RESPECT TO ABBOTT’S BUSINESS IN GENERAL\nSources and Availability of Raw Materials\nAbbott purchases, in the ordinary course of business, raw materials and supplies essential to Abbott’s operations from numerous suppliers in the United States and around the world. There have been no recent significant availability problems or supply shortages for raw materials or supplies.\nPatents, Trademarks, and Licenses",
+          "rank": -4.5950206064137555
+        },
+        {
+          "id": 2401,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 108,
+          "text": "ficiency in laboratories.\nRapid Diagnostics — Abbott’s research and development programs focus on the development of diagnostic products for infectious disease, cardiometabolic disease and toxicology.\nIn addition, the Diagnostic Products segment continues to pursue the FDA’s customary regulatory process for remaining COVID-19 tests for which Emergency Use Authorizations (EUAs) were obtained and yet to be cleared.\nGiven the diversity of Abbott’s business, its intention to remain a broad-based health care company and the numerous sources for potential future growth, no individual project is expected to be material to cash flows or results of operations over the next five years. Factors considered included research and development expenses projected to be incurred for the project over the next year relative to Abbott’s total research and development expenses, as well as qualitative factors, such as marketplace perceptions and impact of a new product on Abbott’s overall market position. There were no delays in Abbott’s 2024 research and development activities that are expected to have a material impact on operations.",
+          "rank": -4.496781278152116
+        },
+        {
+          "id": 2441,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 148,
+          "text": "nts as of December 31, 2024 and 2023 were not significant.\n51\nTable of Contents\nAbbott Laboratories and Subsidiaries\nNotes to Consolidated Financial Statements (Continued)\nNote 3 — Revenue (Continued)\nAdditionally, the cost of transmitters provided to customers that use Abbott’s remote monitoring service with respect to certain medical devices are capitalized as contract costs. Capitalized transmitter costs are amortized based on the timing of the transfer of services to which the assets relate, which typically ranges from eight to ten years. The amounts as of December 31, 2024 and 2023 were not significant.\nOther Contract Assets and Liabilities\nAbbott discloses Trade receivables separately in the Consolidated Balance Sheet at the net amount expected to be collected. Contract assets primarily relate to Abbott’s conditional right to consideration for work completed but not billed at the reporting date. Contract assets at the beginning and end of the period, as well as the changes in the balance, were not significant.\nContract liabilities primarily relate to payments received from customers in advance of performance under the contract. Abbott’s contract liabilities arise primarily in the Medical Devices reportable segment when payment is received upfront for various multi-period extended service arrangements. Changes in the contract liabilities during the period are as follows:\n| | | | | |\n| (in millions) |\n| Contract Liabilities: |\n| Balance at December 31, 2022 | $ | 500  |\n| Unearned revenue from cash received during the period | 469  |\n| Revenue recognized related to contract liability balance | (424) |\n| Balance at December 31, 2023 | 545  |\n| Unearned revenue from cash received during the period | 483  |",
+          "rank": -2.531971763417046
+        },
+        {
+          "id": 2461,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 168,
+          "text": "ation of operating lease ROU assets and lease liabilities:\n| | | | | | | | | | | | | | | | | | | | |\n| (in millions) | | December 31, 2024 | | December 31, 2023 | | Balance Sheet Caption\n| | | | | | |\n| Operating Lease - ROU Asset | | $ | 1,075  | | | $ | 1,122  | | | Deferred income taxes and other assets\n| | | | | | |\n| Operating Lease Liability: | |   | | | |\n| Current | | $ | 254  | | | $ | 245  | | | Other accrued liabilities\n| Non-current | | 896  | | | 949  | | | Post-employment obligations and other long-term liabilities\n| Total Liability | | $ | 1,150  | | | $ | 1,194  | | |\nLeases where Abbott is the Lessor\nCertain assets, primarily diagnostics instruments, are leased to customers under contractual arrangements that typically include an operating or sales-type lease as well as performance obligations for reagents and other consumables. Sales-type leases are not significant. Contract terms vary by customer and may include options to terminate the contract or options to extend the contract. Where instruments are provided under operating lease arrangements, some portion or the entire lease revenue may be variable and subject to subsequent non-lease component (e.g., reagent) sales. The allocation of revenue between the lease and non-lease components is based on standalone selling prices. Operating lease revenue represented less than 3 percent of Abbott’s total net sales in the years ended December 31, 2024, 2023 and 2022.\n60\nTable of Contents\nAbbott Laboratories and Subsidiaries\nNotes to Consolidated Financial Statements (Continued)\nNote 11 — Leases (Continued)",
+          "rank": -2.434014199506341
+        },
+        {
+          "id": 2437,
+          "source": "filings/1800/abt-20241231.htm",
+          "ordinal": 144,
+          "text": ",633  | | | 3,123  | | | 4,756  |\n| Total | | 8,788  | | | 10,198  | | | 18,986  | | | 7,696  | | | 9,191  | | | 16,887  | | | 6,681  | | | 8,121  | | | 14,802  |\n| | | | | | | | | | | | | | | | | | |\n| Other | | 16  | | | —  | | | 16  | | | 14  | | | —  | | | 14  | | | 11  | | | —  | | | 11  |\n| | | | | | | | | | | | | | | | | | |\n| Total | | $ | 16,323  | | | $ | 25,627  | | | $ | 41,950  | | | $ | 15,452  | | | $ | 24,657  | | | $ | 40,109  | | | $ | 18,142  | | | $ | 25,511  | | | $ | 43,653  |\nNote: The Acelis Connected Health business was internally transferred from Rapid Diagnostics to Heart Failure on January 1, 2023. As a result, $115 million of sales in 2022 were moved from Rapid Diagnostics to Heart Failure.\nProducts sold by the Diagnostics segment include various types of diagnostic tests to detect COVID-19. Abbott’s COVID-19 testing-related sales totaled approximately $747 million in 2024, $1.6 billion in 2023 and $8.4 billion in 2022.\n50\nTable of Contents\nAbbott Laboratories and Subsidiaries\nNotes to Consolidated Financial Statements (Continued)\nNote 3 — Revenue (Continued)\nAbbott recognizes revenue from product sales upon the transfer of control, which is generally upon shipment or delivery, depending on the delivery terms set forth in the customer contract. For maintenance agreements that provide service beyond Abbott’s standard warranty and other service agreements, revenue is recognized ratably over the contract term. A time-based measure of progress appropriately reflects the transfer of services to the customer. Payment terms between Abbott and its customers vary by the type of customer, country of sale, and the products or services offered. The term between invoicing and the payment due date is not significant.",
+          "rank": -2.359587068305904
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.05173500000091735
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 5886,
+    "completion_tokens": 4938,
+    "total_tokens": 10824
+  },
+  "elapsed_seconds": 74.6076062000011,
+  "rounds": 3,
+  "tool_calls": 2,
+  "status": "completed",
+  "answer_origin": "model"
+}

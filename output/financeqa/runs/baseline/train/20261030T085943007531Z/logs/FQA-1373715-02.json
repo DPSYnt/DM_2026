@@ -1,0 +1,98 @@
+{
+  "question_id": "FQA-1373715-02",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "limit": 10,
+        "source": "",
+        "query": "accounting adjustments"
+      },
+      "result": [
+        {
+          "id": 524,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 124,
+          "text": "could result in material increases or decreases in our income tax expense in the period in which we make the change, which could have a material impact on our effective tax rate and operating results.\nWe calculate the current and deferred income tax provision based on estimates and assumptions that could differ from the actual results reflected in income tax returns filed in subsequent years and record adjustments based on filed income tax returns when identified. The amount of income taxes paid is subject to examination by U.S. federal, state and foreign tax authorities. The estimate of the potential outcome of any uncertain tax issue is subject to management’s assessment of relevant risks, facts and circumstances existing at that time. To the extent the assessment of such tax position changes, we record the change in estimate in the period in which we make the determination.\nChange in Accounting Estimate\nIn January 2024, we completed an assessment of the useful life of our data center equipment and determined we should increase the estimated useful life of data center equipment from four to five years. This change in accounting estimate was effective beginning fiscal year 2024. Refer to Note 2 “Summary of Significant Accounting Policies,” in the notes to our consolidated financial statements included elsewhere in this Annual Report on Form 10-K for additional information on our change in estimated useful life of our data center equipment during 2024.\nComponents of Results of Operations\nRevenues",
+          "rank": -6.015717730519874
+        },
+        {
+          "id": 552,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 152,
+          "text": "se-back transactions with respect to specified properties.\nWe hold cash balances with multiple financial institutions in various countries and these balances routinely exceed deposit insurance limits.\nAs of December 31, 2024 and 2023, we had $469 million and $268 million, respectively, of non-marketable equity investments in privately held companies. Our non-marketable equity investments are primarily accounted for using: (i) measurement alternative which measures the investments at cost minus impairment, if any, and adjusted for observable transactions for the same or similar investments of the same issuer and (ii) equity method which measures the investment at cost minus impairment, plus or minus our share of equity method investee income or loss. For those non-marketable equity investments using measurement alternative, recording upward and downward adjustments to the carrying value of these non-marketable equity investments requires quantitative assessments of the fair value of our non-marketable equity investments using various valuation methodologies and involves the use of estimates. The timing and amount of observable price changes are influenced by market dynamics that can impact the valuation of our non-marketable equity investments. These changes could be material based on market conditions and events. All of our non-marketable equity investments in privately held companies are subject to a risk of partial or total loss of invested capital.\n53\nTable of Contents\n| | | | | |\n| ITEM 8. | CONSOLIDATED FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA\nSERVICENOW, INC.\nINDEX TO CONSOLIDATED FINANCIAL STATEMENTS\n| | | | | |\n|   | Page\n|\nReport of Independent Registered Public Accounting Firm (PCAOB ID 238)\n|\n55\n| |\n| Consolidated Financial Statements |\n| |\n|",
+          "rank": -4.793143669128366
+        },
+        {
+          "id": 577,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 177,
+          "text": "mpairment, plus or minus adjustments resulting from observable price changes in orderly transactions for the identical or a similar investment of the same issuer. An impairment loss is recorded when an event or circumstance indicates a decline in value has occurred. We include these strategic investments in other assets on our consolidated balance sheets.\nDerivative Financial Instruments\nDerivatives Designated as Hedging Instruments\nWe record derivatives at fair value as either assets or liabilities on our consolidated balance sheets. For derivative contracts entered into to hedge a portion of our forecasted foreign currency denominated revenues that are designated and qualify as cash flow hedges, the unrealized gain or loss on the derivative instrument is reported as a component of accumulated other comprehensive income (loss) and reclassified into earnings as subscription revenues when the hedged transaction affects earnings.\nThe Company formally documents all relationships between hedging instruments and hedged items, as well as its risk management objective and strategy for undertaking various hedge transactions. We also formally assess, both at the inception of the hedge, and on an ongoing basis, whether each derivative is highly effective in offsetting changes in cash flows of the hedged item. Fluctuations in the value of the derivative instruments are generally offset by changes in the hedged item; however, if it is determined that a derivative is not highly effective as a hedge or if a derivative ceases to be a highly effective hedge, the Company will discontinue hedge accounting prospectively for the affected derivative.\n64\nTable of Contents\nDerivatives not Designated as Hedging Instruments",
+          "rank": -4.753168233137826
+        },
+        {
+          "id": 576,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 176,
+          "text": " an allowance for credit losses with changes in the allowance for credit losses recorded in other expense, net in the consolidated statements of comprehensive income. For purposes of identifying and measuring impairment, the policy election was made to exclude the applicable accrued interest from both the fair value and amortized cost basis. Applicable accrued interest, net of the allowance for credit losses (if any) of $79 million and $51 million, is recorded in prepaid expenses and other current assets on the consolidated balance sheets as of December 31, 2024 and 2023, respectively.\nRealized gains and losses from the sales of available-for-sale debt securities are determined based on the specific identification method and are reported in other expense, net in the consolidated statements of comprehensive income.\nStrategic Investments\nStrategic investments consist of debt and non-marketable equity investments in privately held companies in which we do not have a controlling interest. Privately held equity securities in which we do not have a controlling financial interest in but exercise significant influence over the investee are accounted for under equity method accounting. These investments are measured at cost less any impairment, plus or minus our share of equity method investee income or loss. For those privately held equity securities that do not have readily determinable fair values and for which we do not have a controlling financial interest or exercise significant influence, we have elected to apply the measurement alternative, measuring them at cost, less any impairment, plus or minus adjustments resulting from observable price changes in orderly transactions for the identical or a similar investment of the same issuer. An impairment loss is recorded when a",
+          "rank": -4.614616836045748
+        },
+        {
+          "id": 595,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 195,
+          "text": "ble and intangible assets acquired, liabilities assumed and income taxes payable and deferred taxes are based on management’s estimates and assumptions.\n71\nTable of Contents\n2022 Business Combinations\nDuring the year ended December 31, 2022, we completed certain acquisitions for total purchase consideration of $92 million primarily to enhance our products with the acquired technology and engineering workforce. The acquisitions were not material to our consolidated financial statements, either individually or in the aggregate.\nWe have included the financial results of business combinations in the consolidated financial statements from the respective dates of acquisition, which were not material. Aggregate acquisition-related costs associated with business combinations were not material for each of the years ended December 31, 2024, 2023 and 2022, respectively, and were included in general and administrative expenses in our consolidated statements of comprehensive income as incurred.\n(6) Goodwill and Intangible Assets\nThe changes in the carrying amounts of goodwill were as follows (in millions):\n| | | | | | | | | | | | | | | | | |\n| | | Carrying Amount\n| Balance as of December 31, 2022 | | $ | 824  |\n| Goodwill acquired | | 413  |\n| Foreign currency translation adjustments | | (6) |\n| Balance as of December 31, 2023 | | $ | 1,231  |\n| Goodwill acquired | | 75  |\n| Foreign currency translation adjustments | | (33) |\n| Balance as of December 31, 2024 | | $ | 1,273  |\nIntangible assets, net consists of the following (in millions):\n| | | | | | | | | | | |\n|   | December 31, 2024 | | December 31, 2023\n| Developed technology | $ | 581  | | | $ | 516  |\n| Patents | 83  | | | 72  |\n| Other | 11  | | | 11  |\n| Intangible assets, gross | $ | 675  | | | $ | 599  |",
+          "rank": -4.0242490462133595
+        },
+        {
+          "id": 591,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 191,
+          "text": "ed $3,731 million and unrealized losses of $26 million from available-for-sale debt securities are from securities in a continuous unrealized loss position greater than 12 months.\n69\nTable of Contents\nFor all available-for-sale debt securities that were in unrealized loss positions, we have determined that it is more likely than not we will hold the securities until maturity or a recovery of the cost basis. Unrealized losses on available-for-sale debt securities were due primarily to changes in market interest rates, and credit-related impairment losses were immaterial as of December 31, 2024.\nNon-Marketable Equity Investments\nAs of December 31, 2024 and 2023, the total amount of non-marketable equity investments in privately held companies included in other assets on our consolidated balance sheets was $469 million and $268 million, respectively. Our non-marketable equity investments are primarily accounted for using the measurement alternative, which measures the investments at cost minus impairment, if any, plus or minus changes resulting from qualifying observable price changes resulting from the issuance of similar or identical securities in an orderly transaction by the same issuer. Determining whether an observed transaction is similar to a security within our portfolio requires judgment based on the rights and preferences of the securities. Recording upward and downward adjustments to the carrying value of our non-marketable equity investments as a result of observable price changes requires quantitative assessments of the fair value of our non-marketable equity investments using various valuation methodologies and involves the use of estimates. The adjustments made during the years ended December 31, 2024, 2023 and 2022 were immaterial. We classify these fair v",
+          "rank": -3.805046449309056
+        },
+        {
+          "id": 587,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 187,
+          "text": " to conform to the current period presentation. These reclassifications did not result in a restatement of prior period consolidated financial statements.\nRevision of Prior Period Financial Statements\nDuring the quarter ended June 30, 2024, the Company identified an immaterial error in the condensed consolidated statements of cash flows for the period ended March 31, 2024 relating to a misclassification between investing cash outflows and financing cash outflows. The second installment payment for a business combination completed during the quarter ended September 30, 2023, totaling $184 million, was incorrectly classified as an investing cash outflow instead of a financing cash outflow. The Company determined that the error was not material to any previously issued financial statements and will revise such error in its Quarterly Report on Form 10-Q for the three months ending March 31, 2025.\n67\nTable of Contents\nRecently Issued Accounting Pronouncement Adopted\nIn November 2023, the Financial Accounting Standards Board (“FASB”) issued Accounting Standards Update (“ASU”) 2023-07, “Segment Reporting (Topic 280): Improvements to Reportable Segment Disclosures,” which expands annual and interim disclosure requirements for reportable segments, primarily through enhanced disclosures about significant segment expenses. We adopted this standard effective January 1, 2024 using a retrospective method. For further information, refer to the Segments section in Note 2 “Summary of Significant Accounting Policies.”\nRecently Issued Accounting Pronouncements Pending Adoption",
+          "rank": -3.633278721316078
+        },
+        {
+          "id": 564,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 164,
+          "text": "  | | | $ | 2,069  | | | $ | (37) | | | $ | 7,628  |\n| Common stock and Treasury stock issued under employee stock plans | 2,532  | | | —  | | | 21  | | | 12  | | | 225  | | | —  | | | —  | | | 237  |\n| Common stock repurchased | —  | | | —  | | | (790) | | | (696) | | | —  | | | —  | | | —  | | | (696) |\n| Taxes paid related to net share settlement of equity awards | —  | | | —  | | | —  | | | —  | | | (700) | | | —  | | | —  | | | (700) |\n| Stock-based compensation | —  | | | —  | | | —  | | | —  | | | 1,746  | | | —  | | | —  | | | 1,746  |\n| | | | | | | | | | | | | | | |\n| Other comprehensive loss, net of tax | —  | | | —  | | | —  | | | —  | | | —  | | | —  | | | (31) | | | (31) |\n| Net income | —  | | | —  | | | —  | | | —  | | | —  | | | 1,425  | | | —  | | | 1,425  |\n| Balance as of December 31, 2024 | 208,151  | | | $ | —  | | | (1,664) | | | $ | (1,219) | | | $ | 7,402  | | | $ | 3,494  | | | $ | (68) | | | $ | 9,609  |\nSee accompanying notes to consolidated financial statements\n59\nTable of Contents\nSERVICENOW, INC.\nCONSOLIDATED STATEMENTS OF CASH FLOWS\n(in millions)\n| | | | | | | | | | | | | | | | | |\n|   | Year Ended December 31,\n|   | 2024 | | 2023 | | 2022\n| Cash flows from operating activities: | | | | |\n| Net income | $ | 1,425  | | | $ | 1,731  | | | $ | 325  |\n| Adjustments to reconcile net income to net cash provided by operating activities: | | | | |\n| Depreciation and amortization | 564  | | | 562  | | | 433  |\n| Amortization of deferred commissions | 550  | | | 459  | | | 358  |\n| | | | | |\n| Stock-based compensation | 1,746  | | | 1,604  | | | 1,401  |\n| Deferred income taxes | 98  | | | (857) | | | 15  |\n| | | | | |\n| | | | | |\n| | | | | |\n| | | | | |\n| | | | | |\n| | | | | |\n| | | | | |\n| Other | (51) | | | —  | | | 17  |",
+          "rank": -3.336296837924713
+        },
+        {
+          "id": 520,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 120,
+          "text": "the period of benefit, including average renewal term, requires judgment for which we take into consideration our customer contracts, our technology life cycle and other factors.\nBusiness Combinations\nThe allocation of the purchase price in a business combination requires management to make significant estimates in determining the fair value of acquired assets and assumed liabilities, especially with respect to intangible assets. The excess of the purchase price in a business combination over the fair value of these tangible and intangible assets acquired and liabilities assumed is recorded as goodwill. Critical estimates in valuing certain intangible assets include, but are not limited to, future expected cash flows, discount rates, revenue growth rates, the time and expense to recreate the assets and profit margin a market participant would receive. These estimates are inherently uncertain and unpredictable and, as a result, actual results may differ from estimates. We evaluate these estimates and assumptions as new information is obtained and may record adjustments to the fair value of the tangible and intangible assets acquired and liabilities assumed but not later than one year from the acquisition date.\nIncome Taxes",
+          "rank": -3.184218142361597
+        },
+        {
+          "id": 554,
+          "source": "filings/1373715/now-20241231.htm",
+          "ordinal": 154,
+          "text": "eporting as of December 31, 2024, based on criteria established in Internal Control - Integrated Framework (2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (COSO).\nIn our opinion, the consolidated financial statements referred to above present fairly, in all material respects, the financial position of the Company as of December 31, 2024 and 2023, and the results of its operations and its cash flows for each of the three years in the period ended December 31, 2024 in conformity with accounting principles generally accepted in the United States of America. Also in our opinion, the Company maintained, in all material respects, effective internal control over financial reporting as of December 31, 2024, based on criteria established in Internal Control - Integrated Framework (2013) issued by the COSO.\nBasis for Opinions\nThe Company's management is responsible for these consolidated financial statements, for maintaining effective internal control over financial reporting, and for its assessment of the effectiveness of internal control over financial reporting, included in Management's Report on Internal Control over Financial Reporting appearing under Item 9A. Our responsibility is to express opinions on the Company’s consolidated financial statements and on the Company's internal control over financial reporting based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (PCAOB) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.",
+          "rank": -3.1283782365242407
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.047367099999974016
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 6530,
+    "completion_tokens": 2890,
+    "total_tokens": 9420
+  },
+  "elapsed_seconds": 64.57626559999972,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

@@ -1,0 +1,24 @@
+{
+  "created": "2026-10-29T08:54:29.312275+00:00",
+  "files": {
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\finance_agent\\agent.py": "f7614e95792bdcd2668aa94d7872c082b312aa7c93d687de2c71075c293e20bb",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\finance_agent\\test_agent.py": "83ae336b19ccef4fbeded578f799b3f0fb6b162b653c860af2c430b9b6be65c6",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\finance_agent\\__init__.py": "359fa4ec518dd7a3ebae8a045cac54c6337499b3fe8bd566b12a397f70e48703",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\finance_agent\\system.txt": "39f768644edbb53db622f5af0fa2ddc99ed27573883160dd28fe36b42b37dd02",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\finance_agent\\memory.json": "35981173270c9d1b8977495c6c10bc341a85b2bb6b96d44ed1badde89c56b19d",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\artifacts\\preparation.json": "ad50a3412e1b8ac3ad0edc79b5f11852e04fad75e1353b49e390b133aca55a57",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\financeqa\\artifacts\\reports.sqlite": "f01f79cb5087d29397d30d0f1c9f57d4195fe734d05a244e66d64e7d9228827d",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\FinanceQA\\FinanceQA\\agent_workspace\\data\\schema.md": "1de4145dbf7498e2d67ab0048945c1b90ff64edc4135357201132b0f75d2fe39",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\FinanceQA\\FinanceQA\\agent_workspace\\data\\business_rules.md": "7f2fdd6b28cdca26420d3fe96aab911670c9c576407f1d4ce9a893d5e9d6646b",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\FinanceQA\\FinanceQA\\agent_workspace\\data\\finance.db": "ea6f2e0a5e9ac882ae17a805e1c0381628ca13effff0581eba98dc56f4df203b",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\FinanceQA\\FinanceQA\\agent_workspace\\data\\filings\\1321655\\pltr-20241231.htm": "bb6a5c0f6020fcdd206f57691e08bfdc3f3fd2ddb075271fc3707374ac9b5e4a",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\FinanceQA\\FinanceQA\\agent_workspace\\data\\filings\\1373715\\now-20241231.htm": "a79a5aed20eb0aa5c590da1ed238d61b4a3e177fb4089d6f77607b7ba4ad0485",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\FinanceQA\\FinanceQA\\agent_workspace\\data\\filings\\1640147\\snow-20240131.htm": "070f7568c083b577edbe6bd08dab696d84f9468524caa9f66d9a4f5830545d6f",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\FinanceQA\\FinanceQA\\agent_workspace\\data\\filings\\1640147\\snow-20250131.htm": "8767a6ad72574f0f50d6b6a1aab43000df495c41eafbb9327beb9e2843063937",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\FinanceQA\\FinanceQA\\agent_workspace\\data\\filings\\1682852\\mrna-20231231.htm": "faa3b41c0ab8f5f2010d6669c4658a0641eeb3a6f3f6dd72900e7f35d8da3d9e",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\FinanceQA\\FinanceQA\\agent_workspace\\data\\filings\\1682852\\mrna-20241231.htm": "6a3deff7504c734227dc8f0f4170a0ff7d3af17bdb9e7ff2c01984505eaef9db",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\FinanceQA\\FinanceQA\\agent_workspace\\data\\filings\\1800\\abt-20241231.htm": "78bb271dfd6db9dc950811359c5a060a4797cdbb2f292be431bd3873fd9bd16a",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\FinanceQA\\FinanceQA\\agent_workspace\\data\\filings\\702165\\nsc-20231231.htm": "390a35fd2228fc5c2a55fd5a028a9fa3b28465556e306434b8975330d8b2b923",
+    "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\FinanceQA\\FinanceQA\\agent_workspace\\data\\filings\\702165\\nsc-20241231.htm": "e41aaa08995f96bc49b9f035f2658dfd47d48c3f5028436c7fa7955ffb52ddea"
+  }
+}

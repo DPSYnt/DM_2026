@@ -1,0 +1,30 @@
+{
+  "files": {
+    "filings/1321655/pltr-20241231.htm": "bb6a5c0f6020fcdd206f57691e08bfdc3f3fd2ddb075271fc3707374ac9b5e4a",
+    "filings/1373715/now-20241231.htm": "a79a5aed20eb0aa5c590da1ed238d61b4a3e177fb4089d6f77607b7ba4ad0485",
+    "filings/1640147/snow-20240131.htm": "070f7568c083b577edbe6bd08dab696d84f9468524caa9f66d9a4f5830545d6f",
+    "filings/1640147/snow-20250131.htm": "8767a6ad72574f0f50d6b6a1aab43000df495c41eafbb9327beb9e2843063937",
+    "filings/1682852/mrna-20231231.htm": "faa3b41c0ab8f5f2010d6669c4658a0641eeb3a6f3f6dd72900e7f35d8da3d9e",
+    "filings/1682852/mrna-20241231.htm": "6a3deff7504c734227dc8f0f4170a0ff7d3af17bdb9e7ff2c01984505eaef9db",
+    "filings/1800/abt-20241231.htm": "78bb271dfd6db9dc950811359c5a060a4797cdbb2f292be431bd3873fd9bd16a",
+    "filings/702165/nsc-20231231.htm": "390a35fd2228fc5c2a55fd5a028a9fa3b28465556e306434b8975330d8b2b923",
+    "filings/702165/nsc-20241231.htm": "e41aaa08995f96bc49b9f035f2658dfd47d48c3f5028436c7fa7955ffb52ddea"
+  },
+  "chunks": {
+    "filings/1321655/pltr-20241231.htm": 399,
+    "filings/1373715/now-20241231.htm": 242,
+    "filings/1640147/snow-20240131.htm": 345,
+    "filings/1640147/snow-20250131.htm": 391,
+    "filings/1682852/mrna-20231231.htm": 458,
+    "filings/1682852/mrna-20241231.htm": 457,
+    "filings/1800/abt-20241231.htm": 241,
+    "filings/702165/nsc-20231231.htm": 216,
+    "filings/702165/nsc-20241231.htm": 234
+  },
+  "total_chunks": 2983,
+  "database_sha256": "ea6f2e0a5e9ac882ae17a805e1c0381628ca13effff0581eba98dc56f4df203b",
+  "elapsed_seconds": 1.74111559999983,
+  "builder_sha256": "f7614e95792bdcd2668aa94d7872c082b312aa7c93d687de2c71075c293e20bb",
+  "index_sha256": "f01f79cb5087d29397d30d0f1c9f57d4195fe734d05a244e66d64e7d9228827d",
+  "reference_answers_read": false
+}

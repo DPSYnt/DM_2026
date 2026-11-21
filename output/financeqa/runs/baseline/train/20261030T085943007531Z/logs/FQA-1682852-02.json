@@ -1,0 +1,48 @@
+{
+  "question_id": "FQA-1682852-02",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "segments",
+        "limit": 10
+      },
+      "result": [
+        {
+          "id": 1875,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 39,
+          "text": "study evaluating the safety, reactogenicity and immunogenicity of mRNA-1083 in adults aged 18 to 64.\nSafety follow-up continues in our Phase 1 study for mRNA-1365 in children five to 23 months of age.\nWe are evaluating a new COVID, seasonal flu and RSV combination vaccine using our updated mRNA-1010 composition as well as our next-generation COVID vaccine (mRNA-1283), and are planning development in older adults. We also plan to evaluate an updated version of mRNA-1365, our RSV and hMPV combination vaccine in older adults.\nWe have discontinued development of mRNA-1230, our first-generation COVID, seasonal flu and RSV combination vaccine, and mRNA-1045, our seasonal flu and RSV combination vaccine.\nPandemic influenza vaccine (mRNA-1018)\nAn influenza pandemic is a global outbreak of a new influenza A virus that is very different from current and recently circulating human seasonal influenza A viruses. Pandemic strains can arise by antigenic shift, which is the exchange of genetic segments between a (non-human) influenza virus with another influenza virus; this can occur through a simultaneous infection of an animal (e.g., swine) or humans with multiple influenza viruses.\nWe are developing a pandemic influenza vaccine candidate that encodes for hemagglutinin (HA) glycoproteins with the support of Biomedical Advanced Research and Development Authority (BARDA). In 2023, we initiated a Phase 1/2 study to generate safety and immunogenicity data of our investigational pandemic influenza vaccine (mRNA-1018) in healthy adults 18 years of age and older. The study includes vaccine candidates against H5 and H7 avian influenza viruses.",
+          "rank": -4.2884552416342965
+        },
+        {
+          "id": 1895,
+          "source": "filings/1682852/mrna-20241231.htm",
+          "ordinal": 59,
+          "text": "\nand Merck also have multiple Phase 2 and earlier trials ongoing. We have a total of 8 oncology programs in our current portfolio, summarized below.\nIndividualized Neoantigen Therapy (INT) (mRNA-4157)\nAs tumors grow, they acquire mutations, some of which create new protein segments, or neoantigens, that can be presented on human leukocyte antigen (HLA) molecules in the tumor and recognized as non-self by T cells. While some of these neoantigens could be shared across tumors, the majority are completely unique to an individual patient’s tumor, in addition the presentation of those neoantigens is also dependent on a patient’s specific HLA type.\nOur INT, mRNA-4157, uses next generation sequencing and a machine-learning based algorithm to design an mRNA that encodes up to 34 neoantigens against each individual patient’s tumor mutations with specificity to their HLA type, and is predicted to elicit both class I (CD8) and class II (CD4) responses. The neoantigens are encoded in a single mRNA sequence and formulated in our proprietary LNPs designed for intramuscular injection. INT is manufactured using an automated workflow to enable a rapid turnaround time.\nWe are developing mRNA-4157 in collaboration with Merck. In September 2022, Merck exercised its option for personalized cancer vaccines, including mRNA-4157, pursuant to the terms of our existing PCV Collaboration and License Agreement with Merck, which was amended and restated in 2018 (PCV Agreement, also referred to as the INT Agreement). Pursuant to the PCV Agreement, we and Merck will collaborate on further development and commercialization of mRNA-4157, and we will share costs and any profits and losses worldwide related to mRNA-4157 equally.",
+          "rank": -4.198027159377815
+        },
+        {
+          "id": 1435,
+          "source": "filings/1682852/mrna-20231231.htm",
+          "ordinal": 57,
+          "text": " of great interest given the lethality of the infection and potential for use as an agent of bioterrorism. Other diseases associated with the Orthopoxvirus genus include cowpox, horsepox and camelpox.\nThere are two subtypes of the monkeypox virus—Clade I and Clade II. In 2022, an outbreak of the Clade II mpox virus was declared a Public Health Emergency of International Concern by the WHO. The outbreak resulted in approximately 93,000 confirmed cases across 117 countries. More recently, the Clade I monkeypox virus, which is associated with greater mortality, has been reported to be sexual transmitted and there is concern that it may lead to further global outbreaks.\nThe current standard of care for mpox is Jynneos, which is approved by the FDA for the prevention of mpox and smallpox disease. Our mpox vaccine (mRNA-1769) is designed to express four antigens from the monkeypox virus to provide a range of protection.\nWe are conducting a randomized, placebo-controlled, dose-ranging, observer-blind Phase 1/2 study to evaluate the safety, tolerability and immunogenicity of mRNA-1769 in healthy participants.\nCANCER VACCINES AND THERAPEUTICS MODALITY\nOur cancer vaccines and therapeutics modality currently has three development programs, all of which have entered the clinic.\nIndividualized Neoantigen Therapy (INT) (mRNA-4157)\nAs tumors grow, they acquire mutations, some of which create new protein segments, or neoantigens, that can be presented on human leukocyte antigen (HLA) molecules in the tumor and recognized as non-self by T cells. While some of these neoantigens could be shared across tumors, the majority are completely unique to an individual patient’s tumor, in addition the presentation of those neoantigens is also dependent on a patient’s specific HLA type.",
+          "rank": -4.137624964575369
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.004115300000194111
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3346,
+    "completion_tokens": 2895,
+    "total_tokens": 6241
+  },
+  "elapsed_seconds": 53.95903980000003,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

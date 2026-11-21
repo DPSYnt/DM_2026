@@ -1,0 +1,16 @@
+{
+  "initial_content_and_source_diagnostics": [
+    "20261029T160607069080Z",
+    "20261029T160818607406Z"
+  ],
+  "generation_limit_failure": "20261029T161009489729Z",
+  "validated_run": "20261029T161323447801Z",
+  "direct_compatible_judge_failed": "output/financeqa/evaluation/ollama-train2-judge.json",
+  "corrected_json_transport_judge": "output/financeqa/evaluation/ollama-train2-json-judge.json",
+  "notes": "Earlier development runs and failed grading were retained. Only validated_run is used by the historical two-question integration test summary; no formal test runs were performed at that integration stage.",
+  "initial_full_train_failure": "output/financeqa/runs/baseline/train/20261030T083239821516Z/failure.json",
+  "initial_full_pipeline_failure": "output/financeqa/benchmarks/20261030T083518327868Z/benchmark.json",
+  "full_benchmark": "output/financeqa/benchmarks/20261030T085941882543Z/benchmark.json",
+  "full_benchmark_summary": "output/financeqa/benchmark_result.json",
+  "full_benchmark_notes": "Original qwen3:4b metadata identified the Thinking-2507 weights. Both variants reran from scratch with native thinking and an 8192-token generation budget before configuration freezing and first formal test. No answering code, prompt, memory or predictions changed after formal evaluation."
+}

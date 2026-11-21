@@ -1,0 +1,342 @@
+{
+  "question_id": "FQA-702165-09",
+  "events": [
+    {
+      "round": 1,
+      "tool": "discover_facts",
+      "arguments": {
+        "query": "capital investment"
+      },
+      "result": [
+        {
+          "fact_name": "PaymentsToAcquireInvestments",
+          "unit": "USD",
+          "records": 142,
+          "first_end": "2007-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "AdditionalPaidInCapital",
+          "unit": "USD",
+          "records": 128,
+          "first_end": "2008-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "LongTermDebtAndCapitalLeaseObligations",
+          "unit": "USD",
+          "records": 128,
+          "first_end": "2008-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "LongTermDebtAndCapitalLeaseObligationsCurrent",
+          "unit": "USD",
+          "records": 128,
+          "first_end": "2008-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "LongTermInvestments",
+          "unit": "USD",
+          "records": 128,
+          "first_end": "2008-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "RepaymentsOfDebtAndCapitalLeaseObligations",
+          "unit": "USD",
+          "records": 124,
+          "first_end": "2009-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesCarryingAmount",
+          "unit": "USD",
+          "records": 64,
+          "first_end": "2009-12-31",
+          "last_end": "2018-03-31"
+        },
+        {
+          "fact_name": "SummaryOfInvestmentsOtherThanInvestmentsInRelatedPartiesFairValue",
+          "unit": "USD",
+          "records": 64,
+          "first_end": "2009-12-31",
+          "last_end": "2018-03-31"
+        },
+        {
+          "fact_name": "IncomeLossFromEquityMethodInvestments",
+          "unit": "USD",
+          "records": 53,
+          "first_end": "2009-12-31",
+          "last_end": "2015-12-31"
+        },
+        {
+          "fact_name": "InterestCostsCapitalized",
+          "unit": "USD",
+          "records": 45,
+          "first_end": "2008-12-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "ShortTermInvestments",
+          "unit": "USD",
+          "records": 42,
+          "first_end": "2008-12-31",
+          "last_end": "2014-12-31"
+        },
+        {
+          "fact_name": "EquityMethodInvestments",
+          "unit": "USD",
+          "records": 30,
+          "first_end": "2009-12-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "OciEquityMethodInvestmentBeforeTaxParent",
+          "unit": "USD",
+          "records": 30,
+          "first_end": "2021-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "OtherInvestments",
+          "unit": "USD",
+          "records": 30,
+          "first_end": "2009-12-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "AdjustmentsToAdditionalPaidInCapitalTaxEffectFromShareBasedCompensation",
+          "unit": "USD",
+          "records": 27,
+          "first_end": "2007-12-31",
+          "last_end": "2017-12-31"
+        },
+        {
+          "fact_name": "InvestmentIncomeInterest",
+          "unit": "USD",
+          "records": 24,
+          "first_end": "2008-12-31",
+          "last_end": "2017-12-31"
+        },
+        {
+          "fact_name": "OciEquityMethodInvestmentBeforeTax",
+          "unit": "USD",
+          "records": 22,
+          "first_end": "2019-12-31",
+          "last_end": "2022-12-31"
+        },
+        {
+          "fact_name": "EquityMethodInvestmentOtherThanTemporaryImpairment",
+          "unit": "USD",
+          "records": 13,
+          "first_end": "2018-12-31",
+          "last_end": "2022-12-31"
+        },
+        {
+          "fact_name": "DebtAndCapitalLeaseObligations",
+          "unit": "USD",
+          "records": 12,
+          "first_end": "2018-12-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "CapitalLeasesFutureMinimumPaymentsPresentValueOfNetMinimumPayments",
+          "unit": "USD",
+          "records": 6,
+          "first_end": "2010-12-31",
+          "last_end": "2015-12-31"
+        },
+        {
+          "fact_name": "CapitalLeasesFutureMinimumPaymentsDue",
+          "unit": "USD",
+          "records": 5,
+          "first_end": "2010-12-31",
+          "last_end": "2014-12-31"
+        },
+        {
+          "fact_name": "CapitalLeasesFutureMinimumPaymentsDueCurrent",
+          "unit": "USD",
+          "records": 5,
+          "first_end": "2010-12-31",
+          "last_end": "2014-12-31"
+        },
+        {
+          "fact_name": "CapitalLeasesFutureMinimumPaymentsDueInFourYears",
+          "unit": "USD",
+          "records": 5,
+          "first_end": "2010-12-31",
+          "last_end": "2014-12-31"
+        },
+        {
+          "fact_name": "CapitalLeasesFutureMinimumPaymentsDueInThreeYears",
+          "unit": "USD",
+          "records": 5,
+          "first_end": "2010-12-31",
+          "last_end": "2014-12-31"
+        },
+        {
+          "fact_name": "CapitalLeasesFutureMinimumPaymentsDueInTwoYears",
+          "unit": "USD",
+          "records": 5,
+          "first_end": "2010-12-31",
+          "last_end": "2014-12-31"
+        },
+        {
+          "fact_name": "CapitalLeasesFutureMinimumPaymentsDueThereafter",
+          "unit": "USD",
+          "records": 5,
+          "first_end": "2010-12-31",
+          "last_end": "2014-12-31"
+        },
+        {
+          "fact_name": "CapitalLeasesFutureMinimumPaymentsDueInFiveYears",
+          "unit": "USD",
+          "records": 4,
+          "first_end": "2010-12-31",
+          "last_end": "2014-12-31"
+        },
+        {
+          "fact_name": "InvestmentsFairValueDisclosure",
+          "unit": "USD",
+          "records": 4,
+          "first_end": "2017-12-31",
+          "last_end": "2018-09-30"
+        },
+        {
+          "fact_name": "EquityMethodInvestmentDifferenceBetweenCarryingAmountAndUnderlyingEquity",
+          "unit": "USD",
+          "records": 3,
+          "first_end": "2013-12-31",
+          "last_end": "2015-12-31"
+        },
+        {
+          "fact_name": "OtherShortTermInvestments",
+          "unit": "USD",
+          "records": 2,
+          "first_end": "2009-12-31",
+          "last_end": "2010-06-30"
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.036211200000252575
+    },
+    {
+      "round": 2,
+      "tool": "sql_query",
+      "arguments": {
+        "sql": "SELECT value, end_date FROM financial_facts WHERE fact_name = 'PaymentsToAcquireInvestments' AND cik = 702165 ORDER BY end_date DESC LIMIT 1"
+      },
+      "result": {
+        "error": "ValueError: Use the named parameter :cik to filter this company"
+      },
+      "ok": false,
+      "elapsed_seconds": 0.0017005999998218613
+    },
+    {
+      "round": 3,
+      "tool": "sql_query",
+      "arguments": {
+        "sql": "SELECT value, end_date FROM financial_facts WHERE fact_name = 'PaymentsToAcquireInvestments' AND cik = :cik ORDER BY end_date DESC LIMIT 1"
+      },
+      "result": {
+        "error": "OperationalError: no such column: value"
+      },
+      "ok": false,
+      "elapsed_seconds": 0.0003885000005539041
+    },
+    {
+      "round": 4,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "capital investment",
+        "limit": 10
+      },
+      "result": [
+        {
+          "id": 2575,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 41,
+          "text": "ms including, but not limited to: the economy; demand for transportation services; business related to the energy sector, including crude oil, natural gas, and coal; fuel prices; and, fuel surcharges.\nThe state of capital markets could adversely affect our liquidity. We rely on the capital markets to provide some of our capital requirements, including the issuance of debt instruments and the sale of certain receivables. Significant instability or disruptions of the capital markets, including the credit markets, or deterioration of our financial position due to internal or external factors could restrict or eliminate our access to, and/or significantly increase the cost of, various financing sources, including bank credit facilities and issuance of corporate bonds. Instability or disruptions of the capital markets and deterioration of our financial position, alone or in combination, could also result in a reduction of our credit rating to below investment grade, which could prohibit or restrict us from accessing external sources of short- and long-term debt financing and/or significantly increase the associated costs.\nItem 1B. Unresolved Staff Comments\nNone.\nItem 1C. Cybersecurity\nCYBERSECURITY RISK MANAGEMENT AND STRATEGY\nProcess\nWe use a multi-layered defensive cybersecurity strategy based on the cyber security framework drafted by the NIST. The NIST CSF is a voluntary framework of best practices to identify, protect, detect, respond to, and recover from cybersecurity matters. Based on the NIST CSF, our processes to identify, assess, and manage material risks from cybersecurity threats includes the following:\nIdentify",
+          "rank": -6.68312541102304
+        },
+        {
+          "id": 2671,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 137,
+          "text": "care covered health care benefits were assumed to be 6.5% for 2024.  We assume the rate will ratably decrease to an ultimate rate of 5.0% for 2030 and remain at that level thereafter.\nAsset Management\nThirteen investment firms manage our defined benefit pension plan’s assets under investment guidelines approved by our Benefits Investment Committee that is composed of members of our management.  Investments are restricted to domestic and international equity securities, domestic and international fixed income securities, and unleveraged exchange-traded options and financial futures.  Limitations restrict investment concentration and use of certain derivative investments.  The target asset allocation for equity is 75% of the pension plan’s assets.  Fixed income investments must consist predominantly of securities rated investment grade or higher. Equity investments must be in liquid securities listed on national exchanges.  No investment is permitted in our securities (except through commingled pension trust funds).\nK67\nOur pension plan’s weighted-average asset allocations, by asset category, were as follows:\n| | | | | | | | | | | |\n| | Percentage of Plan\nAssets at December 31,\n|   | 2023 | | 2022\n| | | |\n| Domestic equity securities | 50  | % | | 53  | %\n| Debt securities | 24  | % | | 26  | %\n| International equity securities | 24  | % | | 20  | %\n| Cash and cash equivalents | 2  | % | | 1  | %\n| | | |\n| Total | 100  | % | | 100  | %",
+          "rank": -5.11649492596201
+        },
+        {
+          "id": 2901,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 151,
+          "text": "care covered health care benefits were assumed to be 6.5% for 2025.  We assume the rate will ratably decrease to an ultimate rate of 5.0% for 2031 and remain at that level thereafter.\nAsset Management\nTwelve investment firms manage our defined benefit pension plan’s assets under investment guidelines approved by our Benefits Investment Committee that is composed of members of our management.  Investments are restricted to domestic and international equity securities, domestic and international fixed income securities, and unleveraged exchange-traded options and financial futures.  Limitations restrict investment concentration and use of certain derivative investments.  The target asset allocation for equity is 75% of the pension plan’s assets.  Fixed income investments must consist predominantly of securities rated investment grade or higher. Equity investments must be in liquid securities listed on national exchanges.  No investment is permitted in our securities (except through commingled pension trust funds).\nK71\nOur pension plan’s weighted-average asset allocations, by asset category, were as follows:\n| | | | | | | | | | | |\n| | Percentage of Plan\nAssets at December 31,\n|   | 2024 | | 2023\n| | | |\n| Domestic equity securities | 52  | % | | 50  | %\n| Debt securities | 25  | % | | 24  | %\n| International equity securities | 22  | % | | 24  | %\n| Cash and cash equivalents | 1  | % | | 2  | %\n| | | |\n| Total | 100  | % | | 100  | %",
+          "rank": -5.11649492596201
+        },
+        {
+          "id": 2798,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 48,
+          "text": "nd issuance of corporate bonds. Instability or disruptions of the capital markets and deterioration of our financial position, alone or in combination, could also result in a reduction of our credit rating to below investment grade, which could prohibit or restrict us from accessing external sources of short- and long-term debt financing and/or significantly increase the associated costs.\nItem 1B. Unresolved Staff Comments\nNone.\nItem 1C. Cybersecurity\nCYBERSECURITY RISK MANAGEMENT AND STRATEGY\nProcess\nWe use a multi-layered defensive cybersecurity strategy based on the cyber security framework drafted by the U.S. Department of Commerce's National Institute of Standards and Technology (NIST). The NIST Cybersecurity Framework (NIST CSF) is a voluntary framework of best practices to identify, protect, detect, respond to, and recover from cybersecurity matters. Based on the NIST CSF, our processes to identify, assess, and manage material risks from cybersecurity threats includes the following:\nIdentify\nWe identify risks from cybersecurity threats by first developing and maintaining an understanding of those assets essential to our operation and reputation, as well as assets that could provide value to threat actors. Any cyber act is considered a potential risk if a threat actor can use it to reduce the value of an asset, reduce our ability to utilize or otherwise access the value of an asset, or surreptitiously gain or increase their access to an asset or its value.\nAssess",
+          "rank": -5.031534304493219
+        },
+        {
+          "id": 2766,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 16,
+          "text": "e applicable law when its return on net investment exceeds the rail industry’s composite cost of capital.  This determination is made pursuant to a statutory requirement. The STB also has jurisdiction over the consolidation, merger, or acquisition of control of and by rail common carriers.\nThe relaxation of economic regulation of railroads, following the Staggers Rail Act of 1980, included exemption from STB regulation of the rates and most service terms for intermodal business (trailer-on-flat-car, container-on-flat-car), rail boxcar shipments, lumber, manufactured steel, automobiles, and certain bulk commodities such as sand, gravel, pulpwood, and wood chips for paper manufacturing.  Further, all shipments that we have under contract are effectively removed from commercial regulation for the duration of the contract.  Approximately 90% of our revenues comes from either exempt shipments or shipments moving under transportation contracts; the remainder comes from shipments moving under public tariff rates.\nK9\nEfforts have been made over the past several years to increase federal economic regulation of the rail industry, and such efforts may continue in 2025.  The Staggers Rail Act of 1980 substantially balanced the interests of shippers and rail carriers, and encouraged and enabled rail carriers to innovate, invest in their infrastructure, and compete for business, thereby contributing to the economic health of the nation and to the revitalization of the industry.  Accordingly, we will continue to oppose efforts to reimpose increased economic regulation.",
+          "rank": -4.996684521396174
+        },
+        {
+          "id": 2550,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 16,
+          "text": " the applicable law when its return on net investment exceeds the rail industry’s composite cost of capital.  This determination is made pursuant to a statutory requirement. The STB also has jurisdiction over the consolidation, merger, or acquisition of control of and by rail common carriers.\nThe relaxation of economic regulation of railroads, following the Staggers Rail Act of 1980, included exemption from STB regulation of the rates and most service terms for intermodal business (trailer-on-flat-car, container-on-flat-car), rail boxcar shipments, lumber, manufactured steel, automobiles, and certain bulk commodities such as sand, gravel, pulpwood, and wood chips for paper manufacturing.  Further, all shipments that we have under contract are effectively removed from commercial regulation for the duration of the contract.  Approximately 90% of our revenues comes from either exempt shipments or shipments moving under transportation contracts; the remainder comes from shipments moving under public tariff rates.\nK9\nEfforts have been made over the past several years to increase federal economic regulation of the rail industry, and such efforts are expected to continue in 2024.  The Staggers Rail Act of 1980 substantially balanced the interests of shippers and rail carriers, and encouraged and enabled rail carriers to innovate, invest in their infrastructure, and compete for business, thereby contributing to the economic health of the nation and to the revitalization of the industry.  Accordingly, we will continue to oppose efforts to reimpose increased economic regulation.",
+          "rank": -4.979440039413479
+        },
+        {
+          "id": 2549,
+          "source": "filings/702165/nsc-20231231.htm",
+          "ordinal": 15,
+          "text": "al course offerings, custom-built learning paths, and in-person facilitated content, our programs provide a holistic and inclusive approach to professional development throughout an employee's career.\nDiversity, Equity, and Inclusion – As a leading transportation service company, we recognize that success in the global marketplace relies on the recruitment and retention of top-tier talent, as well as leveraging the expertise and experiences of individuals from all backgrounds.\nIn pursuit of this goal, we are dedicated to establishing a workplace that is diverse, equitable, and inclusive, where a broad spectrum of identities, perspectives, and experiences is not only represented but also valued and empowered to thrive.\nOur Inclusion Leadership Council, comprised of senior leaders from all departments, our seven employee resource groups, and the Diversity, Equity, and Inclusion strategy team, collaborate closely to implement the plan, articulate measurable goals, and hold ourselves accountable.\nGOVERNMENT REGULATION – In addition to environmental, safety, securities, and other regulations generally applicable to all business, our railroads are subject to regulation by the U.S. Surface Transportation Board (STB).  The STB has jurisdiction to varying extents over rates, routes, customer access provisions, fuel surcharges, conditions of service, and the extension or abandonment of rail lines.  The STB has jurisdiction to determine whether we are “revenue adequate” on an annual basis based on the results of the prior year. A railroad is “revenue adequate” on an annual basis under the applicable law when its return on net investment exceeds the rail industry’s composite cost of capital.  This determination is made pursuant to a statutory requirement. The STB also has jurisdict",
+          "rank": -4.757770762544812
+        },
+        {
+          "id": 2765,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 15,
+          "text": "for our employees to be successful in their careers. We provide classroom instruction, hands-on training and simulation-based training designed to improve on-the-job effectiveness and safety outcomes.\nWe also use modern learning and performance technologies to offer robust professional growth opportunities. Through on-demand digital course offerings, custom-built learning paths, and in-person facilitated content, our programs provide a holistic and inclusive approach to professional development throughout an employee's career.\nWorkplace Experience – As a leading transportation service company, we recognize that success in the global marketplace relies on the recruitment and retention of top-tier talent, as well as leveraging the expertise and experiences of individuals from all backgrounds.\nIn pursuit of this goal, we are dedicated to establishing a workplace where a broad spectrum of identities, perspectives, and experiences is not only represented but also valued and empowered to thrive.\nGOVERNMENT REGULATION – In addition to environmental, safety, securities, and other regulations generally applicable to all business, our railroads are subject to regulation by the U.S. Surface Transportation Board (STB).  The STB has jurisdiction to varying extents over rates, routes, customer access provisions, fuel surcharges, conditions of service, and the extension or abandonment of rail lines.  The STB has jurisdiction to determine whether we are “revenue adequate” on an annual basis based on the results of the prior year. A railroad is “revenue adequate” on an annual basis under the applicable law when its return on net investment exceeds the rail industry’s composite cost of capital.  This determination is made pursuant to a statutory requirement. The STB also has jurisdiction",
+          "rank": -4.742133346506144
+        },
+        {
+          "id": 2882,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 132,
+          "text": "imated fair values, based on Level 1 inputs, of long-term debt consist of the following at December 31:\n| | | | | | | | | | | | | | | | | | | | | | | |\n|   | 2024 | | 2023\n| | Carrying\nAmount | | Fair\nValue | | Carrying\nAmount | | Fair\nValue\n|   | ($ in millions)\n| | | | | | | |\n| Long-term debt, including current maturities | $ | (17,206) | | | $ | (15,656) | | | $ | (17,179) | | | $ | (16,631) |\nK59\n7.  Investments\n| | | | | | | | | | | |\n|   | December 31,\n|   | 2024 | | 2023\n|   | ($ in millions)\n| Long-term investments: |   | |\n| Equity method investments: |   | |\n| Conrail | $ | 1,748  | | | $ | 1,656  |\n| TTX | 1,013  | | | 964  |\n| Other | 423  | | | 428  |\n| Total equity method investments | 3,184  | | | 3,048  |\n| | | |\n| COLI at net cash surrender value | 161  | | | 774  |\n| Other investments | 25  | | | 17  |\n| | | |\n| Total long-term investments | $ | 3,370  | | | $ | 3,839  |\nWe had $605 million of borrowings against our COLI policies outstanding at December 31, 2024, with no amounts outstanding at December 31, 2023, which are included in the “Investment sales and other transactions” line item within investing activities in the Consolidated Statements of Cash Flows. In January 2025, we repaid all amounts that were borrowed against these policies at December 31, 2024.\nInvestment in Conrail",
+          "rank": -4.104075021637908
+        },
+        {
+          "id": 2788,
+          "source": "filings/702165/nsc-20241231.htm",
+          "ordinal": 38,
+          "text": "cal suppliers from working. To the extent such diseases adversely affect our business and financial results, they may also have the effect of heightening many of the other risks described in the risk factors included herein or may affect our operating and financial results in a manner that is not presently known to us.\nOur business is capital intensive, and we must make capital decisions based upon expectations of future usage of our assets. We make significant investments in our railroad infrastructure, including railroad property, track infrastructure, locomotives, freight cars, intermodal equipment, technology, and other assets to support our network, much of which is costly and requires significant capital outlay. The amount and timing of capital investments depend on various factors, including expectations of future carload traffic. In many cases, we must make advance commitments to purchase or modify equipment prior to such equipment being needed. As a result, we must predict volume levels and other requirements and make commitments based on those projections. A significant variance in our expectations or projections could result in too much or too little equipment relative to our actual needs and volumes, thereby negatively impacting our operations or financial results.\nTECHNOLOGY RISKS",
+          "rank": -3.9384620165538737
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.04703090000020893
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 16586,
+    "completion_tokens": 8315,
+    "total_tokens": 24901
+  },
+  "elapsed_seconds": 165.33986650000043,
+  "rounds": 5,
+  "tool_calls": 4,
+  "status": "completed",
+  "answer_origin": "model"
+}

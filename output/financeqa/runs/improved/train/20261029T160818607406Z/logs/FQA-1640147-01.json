@@ -1,0 +1,26 @@
+{
+  "question_id": "FQA-1640147-01",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "strategic initiative future growth",
+        "limit": 5,
+        "source": "annual"
+      },
+      "result": [],
+      "ok": true,
+      "elapsed_seconds": 0.0032739999951445498
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2240,
+    "completion_tokens": 1766,
+    "total_tokens": 4006
+  },
+  "elapsed_seconds": 21.860517399996752,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed"
+}

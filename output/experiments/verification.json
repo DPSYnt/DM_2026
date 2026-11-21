@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "checks": [
+    "600 cluster rows, six clusters, ARI/NMI/aligned ACC independently reproduced",
+    "Image AUROC/AP/F1/confusion matrices and normal-only decisions reproduced",
+    "Weather source-row/target alignment, true 10-minute windows, observed targets, chronological sizes and regression metrics reproduced",
+    "Thyroid AUROC/AP/F1/confusion matrix and finite-sample conformal p values reproduced",
+    "Original finance database unchanged after indexing and read-only tool checks"
+  ]
+}

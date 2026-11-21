@@ -1,0 +1,144 @@
+{
+  "question_id": "FQA-1321655-02",
+  "events": [
+    {
+      "round": 1,
+      "tool": "discover_facts",
+      "arguments": {
+        "query": "revenue segments",
+        "limit": 10
+      },
+      "result": [
+        {
+          "fact_name": "CostOfRevenue",
+          "unit": "USD",
+          "records": 65,
+          "first_end": "2018-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD",
+          "records": 61,
+          "first_end": "2018-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "IncreaseDecreaseInDeferredRevenue",
+          "unit": "USD",
+          "records": 41,
+          "first_end": "2018-12-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "DeferredRevenueCurrent",
+          "unit": "USD",
+          "records": 40,
+          "first_end": "2019-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "DeferredRevenueNoncurrent",
+          "unit": "USD",
+          "records": 40,
+          "first_end": "2019-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "ContractWithCustomerLiabilityRevenueRecognized",
+          "unit": "USD",
+          "records": 39,
+          "first_end": "2019-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "RevenueRemainingPerformanceObligation",
+          "unit": "USD",
+          "records": 20,
+          "first_end": "2020-09-30",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "RevenueRemainingPerformanceObligationPercentage",
+          "unit": "pure",
+          "records": 6,
+          "first_end": "2020-09-30",
+          "last_end": "2021-12-31"
+        },
+        {
+          "fact_name": "RevenueFromContractWithCustomerIncludingAssessedTax",
+          "unit": "USD",
+          "records": 4,
+          "first_end": "2019-09-30",
+          "last_end": "2020-09-30"
+        },
+        {
+          "fact_name": "NumberOfOperatingSegments",
+          "unit": "segment",
+          "records": 3,
+          "first_end": "2022-12-31",
+          "last_end": "2024-12-31"
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.020825399999012006
+    },
+    {
+      "round": 2,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "government revenue commercial revenue",
+        "limit": 5
+      },
+      "result": [
+        {
+          "id": 279,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 278,
+          "text": "| | | 5  | | | (8) |\n| Interest income | 7  | | | 6  | | | 1  |\n| Other income (expense), net | (1) | | | —  | | | (12) |\n| Income (loss) before provision for income taxes | 17  | | | 11  | | | (19) |\n| Provision for income taxes | 1  | | | 1  | | | 1  |\n| Net income (loss) | 16  | | | 10  | | | (20) |\n| Less: Net income attributable to noncontrolling interests | —  | | | 1  | | | —  |\n| Net income (loss) attributable to common stockholders | 16  | % | | 9  | % | | (20) | %\n73\nTable of Contents\nComparison of the Years Ended December 31, 2024 and 2023\nRevenue\n| | | | | | | | | | | | | | | | | | | | | | | |\n| | Years Ended December 31, | | Change\n| | 2024 | | 2023 | | Amount | | %\n| Revenue: | | | | | | |\n| Government | $ | 1,569,605  | | | $ | 1,222,215  | | | $ | 347,390  | | | 28  | %\n| Commercial | 1,295,902  | | | 1,002,797  | | | 293,105  | | | 29  | %\n| Total revenue | $ | 2,865,507  | | | $ | 2,225,012  | | | $ | 640,495  | | | 29  | %\nRevenue increased by $640.5 million, or 29%, for the year ended December 31, 2024 compared to 2023. Revenue from government customers increased by $347.4 million, or 28%, for the year ended December 31, 2024 compared to 2023. Of the increase, $280.7 million was from government customers existing as of December 31, 2023. Revenue from U.S. government customers was $1.2 billion for the year ended December 31, 2024 compared to $921.2 million for the same period in 2023. Revenue from commercial customers increased by $293.1 million, or 29%, for the year ended December 31, 2024 compared to 2023. Of the increase, $190.7 million was from commercial customers existing as of December 31, 2023, including a decrease of $35.0 million of revenue from Strategic Commercial Contracts. Revenue from U.S. commercial customers was $702.3 million for the",
+          "rank": -10.178147516985405
+        },
+        {
+          "id": 195,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 194,
+          "text": "lts of operations.\nThe U.S. government may procure non-commercial developmental services rather than commercial products, which could materially impact our future U.S. government business and revenue.\nU.S. government agencies, including our customers, often award large developmental item and service contracts to build custom software rather than firm fixed-price contracts for commercial products. We sell commercial items and services and do not contract for non-commercial developmental services. The U.S. government is required to procure commercial items and services to the maximum extent practicable in accordance with FASA, 10 U.S.C. § 2377; 41 U.S.C. § 3307, and the U.S. government may instead decide to procure non-commercial developmental items and services if commercial items and services are not practicable. In order to challenge a government decision to procure developmental items and services instead of commercial items and services, we would be required to file a bid protest at the agency level and/or with the Government Accountability Office. This can result in contentious communications with government agency legal and contracting offices, and may escalate to litigation in federal court. The results of any future challenges or potential litigation cannot be predicted with certainty, however, and any dispute or litigation with the U.S. government may not be resolved in our favor; moreover, whether or not it is resolved in our favor, such disputes or litigation could result in significant expense and divert the efforts of our technical and management personnel. These proceedings could adversely affect our reputation and relationship with government customers and could also result in negative publicity, which could harm customer and public perception of our busin",
+          "rank": -9.563905232148809
+        },
+        {
+          "id": 382,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 381,
+          "text": "ates the Company’s resources. The CODM does not evaluate the performance of the Company’s assets on a segment basis for internal management reporting and, therefore, such information is not presented.\nContribution is used, in part, to evaluate the performance of, and allocate resources to, each of the segments. A segment’s contribution is calculated as segment revenue less the related costs of revenue and sales and marketing expenses. It excludes certain operating expenses that are not allocated to segments because they are separately managed at the consolidated corporate level, or are noncash costs. These unallocated and noncash costs include stock-based compensation expense, research and development expenses, and general and administrative expenses.\n111\nTable of Contents\nPalantir Technologies Inc.\nNotes to Consolidated Financial Statements (continued)\nFinancial information for each reportable segment was as follows (in thousands):\n| | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | |\n| | Years Ended December 31,\n| | 2024 | | 2023 | | 2022\n| | Amount | | % | | Amount | | % | | Amount | | %\n| Contribution: | | | | | | | | | | |\n| Government revenue | $ | 1,569,605  | | | | | $ | 1,222,215  | | | | | $ | 1,071,776  | | |\n| Expenses attributable to government segment | (621,165) | | | | | (497,245) | | | | | (451,099) | | |\n| Government contribution | 948,440  | | | 60  | % | | 724,970  | | | 59  | % | | 620,677  | | | 58  | %\n| Commercial revenue | 1,295,902  | | | | | 1,002,797  | | | | | 834,095  | | |\n| Expenses attributable to commercial segment | (524,394) | | | | | (482,212) | | | | | (419,599) | | |\n| Commercial contribution | 771,508  | | | 60  | % | | 520,585  | | | 52  | % | | 414,496  | | | 50  | %",
+          "rank": -9.39638451107645
+        },
+        {
+          "id": 55,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 54,
+          "text": "particular U.S. government customers which have a fiscal year end of September 30;\n•the fiscal year budgeting process for our commercial customers, many of which have a fiscal year end of December 31;\n•seasonal reductions in business activity during the summer months in the United States, Europe, and certain other regions; and\n•timing of projects and our customers’ evaluation of our work progress.\nThis seasonality has historically impacted and may in the future continue to impact the timing of collections and recognized revenue. Because a significant portion of our customer contracts are typically finalized near the end of the year, and we typically invoice customers shortly after entering into a contract, we may receive a portion of our customer payments near the end of the year and record such payment as an increase in deferred revenue or customer deposits (“contract liabilities”), while the revenue from our customer contracts is generally recognized over the contract term. While we have historically billed and collected payments for multiple contract years from certain customers in advance, we have shifted, and may continue to shift, to collecting payments on an annual or other basis, including in arrears.\nWhile this has been the historical seasonal pattern of our quarterly sales, we believe that our customers’ required timing for certain new government or commercial programs requiring new software may outweigh the nature or magnitude of seasonal factors that might have influenced our business to date. As a result, we may experience future growth from additional government or commercial mandates that do not follow the seasonal purchasing and evaluation decisions by our customers that we have historically observed.",
+          "rank": -8.75821374270126
+        },
+        {
+          "id": 17,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 16,
+          "text": "w features, security updates, and platform configurations.\nOur Customers\nWe work with many of the world’s leading government and commercial institutions. As of December 31, 2024, we had 711 customers.\nOur software is currently used across approximately 90 industries around the world. It is applied to a variety of use cases by users across various business functions and levels of organizations, including by utility operations analysts, automotive manufacturing workers, oil and gas technicians and operators, and pharmaceutical researchers in the United States; supply-chain managers in South Korea; public health administrators in the United Kingdom and the United States; and special forces personnel and military officials in the United States and abroad.\nOf the $2.9 billion in revenue that we generated in 2024, 55% came from customers in the government segment, and 45% came from customers in the commercial segment.\nOur business continues to have a global presence. In 2024, we earned 66% of our revenue from customers in the United States, and 34% from those abroad.\nThe average revenue for our top twenty customers during the trailing twelve months ended December 31, 2024 was $64.6 million, and is up from 2023, when the average revenue from our top twenty customers during the trailing twelve months ended December 31, 2023 was $54.6 million, demonstrating our expanding relationships with existing customers.\nSales and Marketing",
+          "rank": -8.467565529245206
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.019420000000536675
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 7576,
+    "completion_tokens": 5212,
+    "total_tokens": 12788
+  },
+  "elapsed_seconds": 87.37412160000167,
+  "rounds": 3,
+  "tool_calls": 2,
+  "status": "completed",
+  "answer_origin": "model"
+}

@@ -1,0 +1,137 @@
+{
+  "question_id": "FQA-1640147-05",
+  "events": [
+    {
+      "round": 1,
+      "tool": "discover_facts",
+      "arguments": {
+        "query": "revenue"
+      },
+      "result": [
+        {
+          "fact_name": "ContractWithCustomerLiabilityRevenueRecognized",
+          "unit": "USD",
+          "records": 65,
+          "first_end": "2019-01-31",
+          "last_end": "2025-07-31"
+        },
+        {
+          "fact_name": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD",
+          "records": 65,
+          "first_end": "2019-01-31",
+          "last_end": "2025-07-31"
+        },
+        {
+          "fact_name": "RevenueRemainingPerformanceObligation",
+          "unit": "USD",
+          "records": 20,
+          "first_end": "2020-10-31",
+          "last_end": "2025-07-31"
+        },
+        {
+          "fact_name": "BusinessAcquisitionsProFormaRevenue",
+          "unit": "USD",
+          "records": 2,
+          "first_end": "2022-01-31",
+          "last_end": "2023-01-31"
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.02920449999965058
+    },
+    {
+      "round": 2,
+      "tool": "sql_query",
+      "arguments": {
+        "sql": "SELECT end_date, value, unit FROM financial_facts WHERE cik = 1640147 AND fact_name = 'RevenueFromContractWithCustomerExcludingAssessedTax' ORDER BY end_date DESC LIMIT 3"
+      },
+      "result": {
+        "error": "ValueError: Use the named parameter :cik to filter this company"
+      },
+      "ok": false,
+      "elapsed_seconds": 0.005034299999351788
+    },
+    {
+      "round": 3,
+      "tool": "sql_query",
+      "arguments": {
+        "sql": "SELECT end_date, value, unit FROM financial_facts WHERE fact_name = 'RevenueFromContractWithCustomerExcludingAssessedTax' AND cik = :cik ORDER BY end_date DESC LIMIT 3"
+      },
+      "result": {
+        "error": "OperationalError: no such column: value"
+      },
+      "ok": false,
+      "elapsed_seconds": 0.00491390000024694
+    },
+    {
+      "round": 4,
+      "tool": "sql_query",
+      "arguments": {
+        "sql": "SELECT end_date, amount, unit FROM financial_facts WHERE fact_name = 'RevenueFromContractWithCustomerExcludingAssessedTax' AND cik = :cik ORDER BY end_date DESC LIMIT 3"
+      },
+      "result": {
+        "error": "OperationalError: no such column: amount"
+      },
+      "ok": false,
+      "elapsed_seconds": 0.0003378999999767984
+    },
+    {
+      "round": 5,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "revenue",
+        "limit": 5
+      },
+      "result": [
+        {
+          "id": 808,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 166,
+          "text": "ecasts. Product revenue excludes our professional services and other revenue, which has been less than 10% of revenue for each of the periods presented.\n54\nTable of Contents\nNet Revenue Retention Rate\nWe believe the growth in use of our platform by our existing customers is an important measure of the health of our business and our future growth prospects. We monitor our dollar-based net revenue retention rate to measure this growth. To calculate this metric, we first specify a measurement period consisting of the trailing two years from our current period end. Next, we define as our measurement cohort the population of customers under capacity contracts that used our platform at any point in the first month of the first year of the measurement period. The cohorts used to calculate net revenue retention rate include end-customers under a reseller arrangement. We then calculate our net revenue retention rate as the quotient obtained by dividing our product revenue from this cohort in the second year of the measurement period by our product revenue from this cohort in the first year of the measurement period. Any customer in the cohort that did not use our platform in the second year remains in the calculation and contributes zero product revenue in the second year. Our net revenue retention rate is subject to adjustments for acquisitions, consolidations, spin-offs, and other market activity, and we present our net revenue retention rate for historical periods reflecting these adjustments. Since we will continue to attribute the historical product revenue to the consolidated contract, consolidation of capacity contracts within a customer’s organization typically will not impact our net revenue retention rate unless one of those customers was not a customer at any point in",
+          "rank": -3.024917629624219
+        },
+        {
+          "id": 816,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 174,
+          "text": "k that customers will consume our platform more slowly than we expect, including in response to adverse macroeconomic conditions, which may cause fluctuations in our revenue and results of operations.\nOur revenue also includes professional services and other revenue, which consists primarily of consulting, technical solution services, and training related to our platform. Our professional services revenue is recognized over time based on input measures, including time and materials costs incurred relative to total costs, with consideration given to output measures, such as contract deliverables, when applicable. Other revenue consists primarily of fees from customer training delivered on-site or through publicly available classes.\nAllocation of Overhead Costs\nOverhead costs that are not substantially dedicated for use by a specific functional group are allocated based on headcount. Such costs include costs associated with office facilities, depreciation of property and equipment, information technology (IT) and general recruiting related expenses and other expenses, such as software and subscription services.\n57\nTable of Contents\nCost of Revenue\nCost of revenue consists of cost of product revenue and cost of professional services and other revenue. Cost of revenue also includes allocated overhead costs.",
+          "rank": -3.021093065068715
+        },
+        {
+          "id": 1179,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 192,
+          "text": "include end-customers under a reseller arrangement. We then calculate our net revenue retention rate as the quotient obtained by dividing our product revenue from this cohort in the second year of the measurement period by our product revenue from this cohort in the first year of the measurement period. Any customer in the cohort that did not use our platform in the second year remains in the calculation and contributes zero product revenue in the second year. Our net revenue retention rate is subject to adjustments for acquisitions, consolidations, spin-offs, and other market activity, and we present our net revenue retention rate for historical periods reflecting these adjustments. Since we will continue to attribute the historical product revenue to the consolidated contract, consolidation of capacity contracts within a customer’s organization typically will not impact our net revenue retention rate unless one of those customers was not a customer at any point in the first month of the first year of the measurement period. We expect our net revenue retention rate to decrease over the long-term as customers that have consumed our platform for an extended period of time become a larger portion of both our overall customer base and our product revenue that we use to calculate net revenue retention rate, and as their consumption growth primarily relates to existing use cases rather than new use cases. In addition, we have seen, and may continue to see, impacts on customer consumption patterns due to holidays and certain of our customers increasing their consumption of our platform at a slower pace than expected, which may negatively impact our net revenue retention rate in future periods.\nCustomers with Trailing 12-Month Product Revenue Greater than $1 Million",
+          "rank": -3.0053947765069746
+        },
+        {
+          "id": 817,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 175,
+          "text": "s.\n57\nTable of Contents\nCost of Revenue\nCost of revenue consists of cost of product revenue and cost of professional services and other revenue. Cost of revenue also includes allocated overhead costs.\nCost of product revenue. Cost of product revenue consists primarily of (i) third-party cloud infrastructure expenses incurred in connection with our customers’ use of our platform and the deployment and maintenance of our platform on public clouds, including different regional deployments, and (ii) personnel-related costs associated with customer support and maintaining service availability and security of our platform, including salaries, benefits, bonuses, and stock-based compensation. We periodically receive credits from third-party cloud providers that are recorded as a reduction to the third-party cloud infrastructure expenses. Cost of product revenue also includes amortization of capitalized internal-use software development costs, amortization of acquired intangible assets, and expenses associated with software and subscription services dedicated for use by our customer support team and our engineering team responsible for maintaining our platform.\nCost of professional services and other revenue. Cost of professional services and other revenue consists primarily of personnel-related costs associated with our professional services and training departments, including salaries, benefits, bonuses, and stock-based compensation, amortization of an acquired intangible asset, and costs of contracted third-party partners and software tools.",
+          "rank": -2.990105576196885
+        },
+        {
+          "id": 807,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 165,
+          "text": "ture periods, generally upon the purchase of additional capacity at renewal. In addition, our historical customer consumption patterns are not necessarily indicative of future results.\nProduct Revenue\nProduct revenue is a key metric for us because we recognize revenue based on platform consumption, which is inherently variable at our customers’ discretion, and not based on the amount and duration of contract terms. Product revenue is primarily derived from the consumption of compute, storage, and data transfer resources, which are consumed by customers on our platform as a single, integrated offering. Customers have the flexibility to consume more than their contracted capacity during the contract term and may have the ability to roll over unused capacity to future periods, generally upon the purchase of additional capacity at renewal. Our consumption-based business model distinguishes us from subscription-based software companies that generally recognize revenue ratably over the contract term and may not permit rollover. Because customers have flexibility in the timing of their consumption, which can exceed their contracted capacity or extend beyond the original contract term in many cases, the amount of product revenue recognized in a given period is an important indicator of customer satisfaction and the value derived from our platform. While customer use of our platform in any period is not necessarily indicative of future use, we estimate future revenue using predictive models based on customers’ historical usage to plan and determine financial forecasts. Product revenue excludes our professional services and other revenue, which has been less than 10% of revenue for each of the periods presented.\n54\nTable of Contents\nNet Revenue Retention Rate",
+          "rank": -2.9723498488088005
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.04595450000033452
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 11323,
+    "completion_tokens": 9975,
+    "total_tokens": 21298
+  },
+  "elapsed_seconds": 199.0384709,
+  "rounds": 6,
+  "tool_calls": 5,
+  "status": "completed",
+  "answer_origin": "model"
+}

@@ -1,0 +1,20 @@
+{
+  "seed": 2026,
+  "python": "3.12.13 (main, Jun 23 2026, 15:23:43) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "scikit-image": "0.26.0",
+    "Pillow": "12.3.0",
+    "matplotlib": "3.11.2",
+    "python-docx": "1.2.0",
+    "PyMuPDF": "1.28.2",
+    "reportlab": "4.5.1"
+  },
+  "source_sha256": "5aa83b245ba5f8628f4ddc4a417fbf12f3c90c17ad65846b2cf69db9fd61724a",
+  "data_root": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset",
+  "results_file": "C:\\Users\\zhn12\\Desktop\\DM_2026_Dataset\\DM_2026_Dataset\\output\\experiments\\results.json"
+}

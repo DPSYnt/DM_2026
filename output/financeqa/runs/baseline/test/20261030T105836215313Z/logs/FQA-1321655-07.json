@@ -1,0 +1,156 @@
+{
+  "question_id": "FQA-1321655-07",
+  "events": [
+    {
+      "round": 1,
+      "tool": "discover_facts",
+      "arguments": {
+        "query": "exposure to equity valuation volatility",
+        "limit": 10
+      },
+      "result": [
+        {
+          "fact_name": "StockholdersEquity",
+          "unit": "USD",
+          "records": 72,
+          "first_end": "2017-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+          "unit": "USD",
+          "records": 50,
+          "first_end": "2020-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "LiabilitiesAndStockholdersEquity",
+          "unit": "USD",
+          "records": 40,
+          "first_end": "2019-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "EquitySecuritiesFvNiCost",
+          "unit": "USD",
+          "records": 17,
+          "first_end": "2021-12-31",
+          "last_end": "2024-09-30"
+        },
+        {
+          "fact_name": "IncomeTaxReconciliationChangeInDeferredTaxAssetsValuationAllowance",
+          "unit": "USD",
+          "records": 15,
+          "first_end": "2018-12-31",
+          "last_end": "2024-12-31"
+        },
+        {
+          "fact_name": "DebtAndEquitySecuritiesUnrealizedGainLoss",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2021-12-31",
+          "last_end": "2025-03-31"
+        },
+        {
+          "fact_name": "EquitySecuritiesWithoutReadilyDeterminableFairValueAmount",
+          "unit": "USD",
+          "records": 14,
+          "first_end": "2022-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "EquitySecuritiesFvNiUnrealizedGainLoss",
+          "unit": "USD",
+          "records": 13,
+          "first_end": "2021-09-30",
+          "last_end": "2022-12-31"
+        },
+        {
+          "fact_name": "EquitySecuritiesFvNiGainLoss",
+          "unit": "USD",
+          "records": 11,
+          "first_end": "2020-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "DeferredTaxAssetsValuationAllowance",
+          "unit": "USD",
+          "records": 10,
+          "first_end": "2019-12-31",
+          "last_end": "2024-12-31"
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.021977800000968273
+    },
+    {
+      "round": 2,
+      "tool": "sql_query",
+      "arguments": {
+        "sql": "SELECT fact_name, end_date, value FROM financial_facts WHERE cik = :cik AND fact_name IN ('EquitySecuritiesFvNiUnrealizedGainLoss', 'EquitySecuritiesFvNiGainLoss') ORDER BY end_date DESC LIMIT 10"
+      },
+      "result": {
+        "error": "OperationalError: no such column: value"
+      },
+      "ok": false,
+      "elapsed_seconds": 0.00038500000118801836
+    },
+    {
+      "round": 3,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "equity valuation volatility",
+        "limit": 5
+      },
+      "result": [
+        {
+          "id": 337,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 336,
+          "text": "carryforwards are utilized. Accordingly, the realization of the Company’s deferred tax assets is dependent on future taxable income against which these deductions, losses, and credits can be utilized.\nThe Company evaluates the realizability of its deferred tax assets on a regular basis and recognizes a valuation allowance when it is more likely than not that a future benefit on such deferred tax assets will not be realized. During such evaluation, the Company weighs all available positive and negative evidence, including temporary and permanent differences by jurisdiction, especially those related to excess tax benefits from stock-based compensation, scheduled reversals of deferred tax liabilities, its earning history and results of operations, and tax planning strategies. Additionally, the Company evaluates its projected future results of business operations, considering any uncertainty in future operating results relative to historical results, volatility in the market price and performance of the Company’s Class A common stock over time, variable macroeconomic conditions impacting the Company’s ability to forecast future taxable income, and changes in business that may affect the existence and magnitude of future taxable income. If certain factors change and the Company determines that the deferred tax assets are realizable at a more-likely-than not level, it will adjust the valuation allowance in the period the determination is made. Changes in the valuation allowance, when recorded, would be included in the Company’s consolidated statements of operations. Management’s judgment is required in determining the Company’s valuation allowance recorded against its net deferred tax assets.",
+          "rank": -8.602185026721195
+        },
+        {
+          "id": 294,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 293,
+          "text": "ed to market risks in the ordinary course of our business, which primarily relate to fluctuations in the value of our investments, interest rates, foreign currency exchange, and inflation.\nMarket Risk\nAs of December 31, 2024, we held publicly-traded equity securities valued at $20.8 million. We have sold, and may continue to sell, some or all of such equity securities. These equity securities are often in early- or growth-stage companies that have minimal public trading history; as such the fair value of these equity securities, and the value of our equity holdings, may fluctuate depending on the financial outcome and prospects of the issuers, as well as global market conditions, including ongoing volatility related to the Russia-Ukraine and Israel conflicts, and heightened interest rates.\nAs of December 31, 2024, we held privately-held equity securities valued at $64.9 million. Valuations of our privately-held equity securities are complex due to, among other things, the lack of liquidity and the lack of readily available market data. Uncertainties in the global economic climate and financial markets, or in the business, financial results, or conditions of companies we hold equity in, could adversely impact the valuations of such companies and, therefore, result in an impairment or downward adjustment in the value of our holdings.\nWe have and may continue to accept securities as consideration or invest in securities, which may contribute to additional volatility to our consolidated statements of operations.\nInterest Rate Risk",
+          "rank": -8.14522830276615
+        },
+        {
+          "id": 70,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 69,
+          "text": "ctices, company culture, and career development opportunities. If we fail to attract new personnel or to retain our current personnel, our business and operations could be harmed.\n20\nTable of Contents\nVolatility or lack of appreciation in the trading price of our Class A common stock may also affect our ability to attract and retain qualified personnel. Many of our senior personnel and other key personnel hold equity awards that have vested in part or are exercisable, which could adversely affect our ability to retain these personnel. Personnel may be more likely to leave us if the shares they own or the shares underlying their vested options, restricted stock units (“RSUs”), or other equity awards have significantly appreciated in value. In addition, many of our personnel may be able to receive significant proceeds from sales of our equity in the public markets, which may reduce their motivation to continue to work for us. Any of these factors could harm our business, financial condition, and results of operations.\nIf we are unable to successfully build, expand, and deploy our marketing and sales organization in a timely manner, or at all, or to successfully hire, retain, train, and motivate our sales personnel, our growth and long-term success could be adversely impacted.",
+          "rank": -6.532693670063031
+        },
+        {
+          "id": 178,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 177,
+          "text": " and assumptions used in preparing our consolidated financial statements include, or may in the future include, those related to revenue recognition.\nWe could be subject to additional tax liabilities.\nWe are subject to federal, state, and local income taxes in the United States and numerous foreign jurisdictions. Determining our provision for income taxes requires management judgment, and the ultimate tax outcome may be uncertain. In addition, our provision for income taxes is subject to volatility and could be adversely affected by many factors, including, among other things, changes to our operating or holding structure, changes in the amounts of earnings in jurisdictions with differing statutory tax rates, changes in the valuation of deferred tax assets and liabilities, and changes in U.S. and foreign tax laws. Moreover, we are subject to the examination of our income tax returns by tax authorities in the United States and various foreign jurisdictions, which may disagree with our calculation of research and development tax credits, cross-jurisdictional transfer pricing, or other matters and assess additional taxes, interest or penalties. While we regularly assess the likely outcomes of these examinations to determine the adequacy of our provision for income taxes and we believe that our financial statements reflect adequate reserves to cover any such contingencies, there can be no assurance that the outcomes of such examinations will not have a material impact on our results of operations and cash flows. If U.S. or other foreign tax authorities change applicable tax laws, our overall taxes could increase, and our financial condition or results of operations may be adversely impacted.",
+          "rank": -6.27803891182473
+        },
+        {
+          "id": 333,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 332,
+          "text": "common stock repurchased is deducted from common stock with the excess of repurchase price recorded to additional paid-in capital on the Company’s consolidated balance sheets.\nStock-Based Compensation\nThe Company accounts for stock-based compensation expense in accordance with the fair value recognition and measurement provisions of GAAP, which require compensation cost for the grant-date fair value of stock-based awards to be recognized over the requisite service period. The Company determines the fair value of stock-based awards granted or modified on the grant date or modification date using appropriate valuation techniques. The assumptions used to determine the grant-date fair value of the awards represent management’s best estimates. These estimates involve inherent uncertainties and the application of management’s judgment. The Company recognizes forfeitures as they occur.\nService-Based Awards\nThe Company grants awards, including RSUs, stock option awards, and SARs, which vest based upon the satisfaction of a service condition. For such awards, the Company records stock-based compensation expense on a straight-line basis over the requisite service periods. The Company determines the grant-date fair value of the RSUs based on the fair value of the Company’s common stock on the grant date. For stock option awards and SARs that vest over an explicit service period and are exercisable at expiration, during a limited window (“Time-Vesting SARs”), the Company uses the Black-Scholes-Merton (“Black-Scholes”) option pricing model to determine the grant-date fair value of the awards. The Black-Scholes option pricing model requires the input of highly subjective assumptions, including the expected term of the award, the expected volatility rate, risk-free interest rate, and ",
+          "rank": -6.126275984682026
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.08203680000042368
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 7798,
+    "completion_tokens": 7321,
+    "total_tokens": 15119
+  },
+  "elapsed_seconds": 111.9668217999988,
+  "rounds": 4,
+  "tool_calls": 3,
+  "status": "completed",
+  "answer_origin": "model"
+}

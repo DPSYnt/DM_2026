@@ -1,0 +1,63 @@
+{
+  "question_id": "FQA-1640147-03",
+  "events": [
+    {
+      "round": 1,
+      "tool": "search_reports",
+      "arguments": {
+        "limit": 5,
+        "source": "",
+        "query": "market price risks"
+      },
+      "result": [
+        {
+          "id": 765,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 123,
+          "text": " these developments could adversely affect our results of operations.\nRisks Related to the Ownership of Our Common Stock\nOur stock price may be volatile, and the value of our common stock may decline.\nThe market price of our common stock has been and may continue to be highly volatile and may fluctuate or decline substantially as a result of a variety of factors, some of which are beyond our control, including:\n•actual or anticipated fluctuations in our financial condition or results of operations;\n•variance in our actual or projected financial performance from expectations of securities analysts;\n•changes in the pricing or consumption of our platform;\n•updates to our projected operating and financial results;\n•changes in laws or regulations applicable to our business;\n•announcements by us or our competitors of significant business developments, acquisitions, investments, or new offerings;\n•rumors and market speculation involving us or other companies in our industry;\n•significant data breaches, disruptions to, or other incidents involving our platform;\n•our involvement in litigation;\n•changes in senior management or key personnel;\n•fluctuations in company valuations, particularly valuations of high-growth or cloud companies, perceived to be comparable to us;\n•the trading volume of our common stock;\n•changes in the anticipated future size and growth rate of our market;\n•our issuance or repurchase of shares of our common stock; and\n•general political, social, economic, and market conditions.\n42\nTable of Contents",
+          "rank": -6.586094068179761
+        },
+        {
+          "id": 1128,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 141,
+          "text": "ould adversely affect our results of operations.\n46\nTable of Contents\nRisks Related to the Ownership of Our Common Stock\nOur stock price may be volatile, and the value of our common stock may decline.\nThe market price of our common stock has been and may continue to be highly volatile and may fluctuate or decline substantially as a result of a variety of factors, some of which are beyond our control, including:\n•actual or anticipated fluctuations in our financial condition or results of operations;\n•variance in our actual or projected financial performance from expectations of securities analysts and investors;\n•changes in the pricing or consumption of our platform;\n•updates to our projected operating and financial results;\n•changes in laws or regulations applicable to our business;\n•announcements by us or our competitors of significant business developments, acquisitions, investments, or new offerings;\n•rumors and market speculation involving us or other companies in our industry;\n•significant data breaches, disruptions to, or other incidents involving our platform or our customers;\n•our involvement in litigation or governmental or regulatory investigations or inquiries and the development and outcome of such litigation, investigations, or inquiries;\n•changes in senior management or key personnel;\n•fluctuations in company valuations, particularly valuations of high-growth or cloud companies, perceived to be comparable to us;\n•the trading volume of our common stock;\n•purchase and sale of our common stock by our insiders or our other stockholders;\n•changes in the anticipated future size and growth rate of our market;",
+          "rank": -6.292355207747279
+        },
+        {
+          "id": 997,
+          "source": "filings/1640147/snow-20250131.htm",
+          "ordinal": 10,
+          "text": "herefore encourage investors and others interested in our company to review the information we make available on our website and social media.\n5\nTable of Contents\nSELECTED RISKS AFFECTING OUR BUSINESS\nInvesting in our common stock involves numerous risks, including those set forth below. This summary does not contain all of the information that may be important to you, and you should read this summary together with the more detailed discussion of risks and uncertainties set forth in the section titled “Risk Factors” included elsewhere in this Annual Report on Form 10-K. Below is a summary of some of these risks, any one of which could materially adversely affect our business, results of operations, and financial condition. In that event, the market price of our common stock could decline, and you could lose part or all of your investment. Additional risks and uncertainties that we are unaware of, or that we currently believe are not material, may also become important factors that adversely affect our business. You should not interpret our disclosure of any of the following risks to imply that such risks have not already materialized.\n•We have experienced rapid revenue growth and have a limited operating history, both of which make it difficult to forecast our future results of operations.\n•We may not have visibility into our future financial position and results of operations.\n•We have a history of operating losses and may not achieve or sustain profitability in the future.\n•The markets in which we operate are highly competitive, and if we do not compete effectively, our business, financial condition, and results of operations could be harmed.",
+          "rank": -6.226552423444616
+        },
+        {
+          "id": 651,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 9,
+          "text": "tual future results, levels of activity, performance, and achievements may be materially different from what we expect. We qualify all of our forward-looking statements by these cautionary statements.\nInvestors and others should note that we may announce material business and financial information to our investors using our investor relations website (investors.snowflake.com), our filings with the Securities and Exchange Commission (SEC), webcasts, press releases, and conference calls. We use these mediums, including our website, to communicate with investors and the general public about our company, our products, and other issues. It is possible that the information that we make available on our website may be deemed to be material information. We therefore encourage investors and others interested in our company to review the information that we make available on our website.\n5\nTable of Contents\nSELECTED RISKS AFFECTING OUR BUSINESS\nInvesting in our common stock involves numerous risks, including those set forth below. This summary does not contain all of the information that may be important to you, and you should read this summary together with the more detailed discussion of risks and uncertainties set forth in the section titled “Risk Factors” included elsewhere in this Annual Report on Form 10-K. Below are summaries of some of these risks, any one of which could materially adversely affect our business, results of operations, and financial condition. In that event, the market price of our common stock could decline, and you could lose part or all of your investment. Additional risks and uncertainties that we are unaware of, or that we currently believe are not material, may also become important factors that adversely affect our business. You should not interpret",
+          "rank": -5.966132510689348
+        },
+        {
+          "id": 766,
+          "source": "filings/1640147/snow-20240131.htm",
+          "ordinal": 124,
+          "text": " anticipated future size and growth rate of our market;\n•our issuance or repurchase of shares of our common stock; and\n•general political, social, economic, and market conditions.\n42\nTable of Contents\nBroad market and industry fluctuations, as well as general economic, political, regulatory, and market conditions, such as recessions, interest rate changes, or international currency fluctuations, may also negatively impact the market price of our common stock. In addition, technology stocks have historically experienced high levels of volatility. In the past, companies that have experienced volatility in the market price of their securities have been subject to securities class action litigation. We have been, and may be in the future, the target of this type of litigation, which could result in substantial expenses and divert our management’s attention. We are currently subject to a securities class action lawsuit in federal court alleging federal securities law violations in connection with our IPO. See the section titled “Legal Proceedings” for more information.\nFuture sales of our common stock in the public market could cause the market price of our common stock to decline.",
+          "rank": -5.653078519386869
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.05971749999980602
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3790,
+    "completion_tokens": 2938,
+    "total_tokens": 6728
+  },
+  "elapsed_seconds": 69.76612599999999,
+  "rounds": 2,
+  "tool_calls": 1,
+  "status": "completed",
+  "answer_origin": "model"
+}

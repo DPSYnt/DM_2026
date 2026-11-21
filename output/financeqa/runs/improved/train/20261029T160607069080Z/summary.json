@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "questions": 2,
+  "usage": {
+    "prompt_tokens": 6129,
+    "completion_tokens": 4183,
+    "total_tokens": 10312
+  },
+  "elapsed_seconds": 59.13805509999656,
+  "tool_calls": 2
+}

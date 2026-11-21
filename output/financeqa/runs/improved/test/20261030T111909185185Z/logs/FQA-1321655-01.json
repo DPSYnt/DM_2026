@@ -1,0 +1,133 @@
+{
+  "question_id": "FQA-1321655-01",
+  "events": [
+    {
+      "round": 1,
+      "tool": "discover_facts",
+      "arguments": {
+        "query": "profitability",
+        "limit": 5
+      },
+      "result": [
+        {
+          "fact_name": "NetIncomeLoss",
+          "unit": "USD",
+          "records": 65,
+          "first_end": "2018-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "NetIncomeLossAvailableToCommonStockholdersDiluted",
+          "unit": "USD",
+          "records": 65,
+          "first_end": "2018-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "OperatingIncomeLoss",
+          "unit": "USD",
+          "records": 65,
+          "first_end": "2018-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "NetIncomeLossAttributableToNoncontrollingInterest",
+          "unit": "USD",
+          "records": 35,
+          "first_end": "2020-12-31",
+          "last_end": "2025-06-30"
+        },
+        {
+          "fact_name": "ProfitLoss",
+          "unit": "USD",
+          "records": 35,
+          "first_end": "2020-12-31",
+          "last_end": "2025-06-30"
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.017484500000136904
+    },
+    {
+      "round": 2,
+      "tool": "sql_query",
+      "arguments": {
+        "sql": "SELECT fact_name, value, end_date FROM financial_facts WHERE cik = 1321655 ORDER BY end_date DESC LIMIT 3"
+      },
+      "result": {
+        "error": "ValueError: Use the named parameter :cik to filter this company"
+      },
+      "ok": false,
+      "elapsed_seconds": 0.0002573000001575565
+    },
+    {
+      "round": 3,
+      "tool": "sql_query",
+      "arguments": {
+        "sql": "SELECT fact_name, value, end_date FROM financial_facts WHERE cik = :cik ORDER BY end_date DESC LIMIT 3"
+      },
+      "result": {
+        "error": "OperationalError: no such column: value"
+      },
+      "ok": false,
+      "elapsed_seconds": 0.0011219999996683327
+    },
+    {
+      "round": 4,
+      "tool": "search_reports",
+      "arguments": {
+        "query": "profitability operating expenses",
+        "limit": 5
+      },
+      "result": [
+        {
+          "id": 40,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 39,
+          "text": "try\nUntil recent quarters, we had a history of incurring net losses, and we anticipate our operating expenses will continue to increase, and we may not be able to maintain profitability in the future.\nAlthough we have achieved profitability in accordance with U.S. generally accepted accounting principles (“GAAP”) in recent quarters, we incurred net losses in each period from our inception through the third quarter of 2022. We may not maintain profitability in future periods or, if we are profitable, we may not fully achieve our profitability targets. In addition, while we remain focused on operating efficiently, we anticipate that our operating expenses will continue to increase in the future. As we continue to expand our business, industry verticals, and the breadth of our operations, upgrade our infrastructure, hire additional employees, expand into new markets, invest in research and development, invest in sales and marketing, including expanding our sales organization and related sales-based payments that may come with such expansion, lease more real estate to accommodate our anticipated future growth, and incur costs associated with general administration, including expenses related to being a public company, we expect that our costs of revenue and operating expenses will continue to increase. To the extent we are successful in increasing our customer base, we may also incur increased expenses or losses because the costs associated with acquiring and growing our customers and with research and development are generally incurred upfront, while our revenue from customer contracts is generally recognized over the contract term. Furthermore, our sales model has historically required us to spend months and invest significant resources working with customers on pilot dep",
+          "rank": -11.368907742753207
+        },
+        {
+          "id": 41,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 40,
+          "text": "contracts is generally recognized over the contract term. Furthermore, our sales model has historically required us to spend months and invest significant resources working with customers on pilot deployments at no or low cost to them. Though we have begun to integrate shorter, more cost-effective programs such as bootcamps, these initial deployments (including bootcamps) may result in no or minimal future revenue. We may also encounter unforeseen or unpredictable factors, including adverse macroeconomic conditions, unforeseen operating expenses, or other complications or delays, which may result in increased costs, or cause us to generate less revenue from our customers than we anticipated. We may not be able to continue to increase our revenue at a rate sufficient to offset increases in our costs of revenue and operating expenses in the near term or at all, which would prevent us from maintaining profitability in the future. Any failure by us to maintain or increase profitability in the future or achieve our profitability targets could adversely affect our business, financial condition, and results of operations.\nWe may not be able to sustain our revenue growth in the future.",
+          "rank": -10.598088668211753
+        },
+        {
+          "id": 277,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 276,
+          "text": "ommercial: This segment primarily serves customers working in non-government industries.\n•Government: This segment primarily serves customers that are U.S. government and non-U.S. government agencies.\nSegment profitability is evaluated based on contribution and contribution margin. Contribution is segment revenue less the related costs of revenue and sales and marketing expenses, excluding stock-based compensation expense. Contribution margin is contribution divided by revenue. To the extent costs of revenue or sales and marketing expenses are not directly attributable to a particular segment, they are allocated based upon headcount at each operating segment during the period. We use it, in part, to evaluate the performance of, and allocate resources to, each of our operating segments, which excludes certain operating expenses that are not allocated to operating segments because they are separately managed at the consolidated corporate level, or are noncash costs. These noncash or unallocated costs include stock-based compensation expense, research and development costs, and general and administrative costs.\n72\nTable of Contents\nResults of Operations\nThe following table summarizes our consolidated statements of operations data (in thousands):\n| | | | | | | | | | | | | | | | | |\n| | Years Ended December 31,\n| | 2024 | | 2023 | | 2022\n| Revenue | $ | 2,865,507  | | | $ | 2,225,012  | | | $ | 1,905,871  |\n| Cost of revenue | 565,990  | | | 431,105  | | | 408,549  |\n| Gross profit | 2,299,517  | | | 1,793,907  | | | 1,497,322  |\n| Operating expenses: | | | | |\n| Sales and marketing | 887,755  | | | 744,992  | | | 702,511  |\n| Research and development | 507,878  | | | 404,624  | | | 359,679  |\n| General and administrative | 593,481  | | | 524,325  | | | 596,333  |",
+          "rank": -9.127104597193487
+        },
+        {
+          "id": 6,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 5,
+          "text": "\n| | |\n| |\nPART IV\n|\n|\nItem 15.\n|\nExhibit and Financial Statement Schedules\n|\n116\n|\nItem 16.\n|\nForm 10-K Summary\n|\n118\n| | |\n| | |\n2\nTable of Contents\nSPECIAL NOTE REGARDING FORWARD-LOOKING STATEMENTS\nThis Annual Report on Form 10-K contains forward-looking statements within the meaning of the federal securities laws, which statements involve substantial risks and uncertainties. Forward-looking statements generally relate to future events or our future financial or operating performance. In some cases, you can identify forward-looking statements because they contain words such as “may,” “will,” “should,” “expect,” “plan,” “anticipate,” “could,” “can,” “would,” “intend,” “target,” “goal,” “outlook,” “project,” “contemplate,” “believe,” “estimate,” “predict,” “potential,” “future,” or “continue” or the negative of these words or other similar terms or expressions that concern our expectations, strategy, plans, or intentions. Forward-looking statements contained in this Annual Report on Form 10-K include, but are not limited to, statements about:\n•our expectations regarding financial performance and liquidity, including but not limited to our expectations regarding revenue, cost of revenue, operating expenses, stock-based compensation, our ability to maintain future profitability, and cash flows;\n•our ability to successfully execute our business and growth strategy;\n•the sufficiency of our available funds to meet our liquidity needs;\n•the demand for our platforms in general;\n•our ability to increase our number of customers and revenue generated from customers;\n•our expectations regarding the future contribution margin of our existing and future customers;",
+          "rank": -7.439204310062995
+        },
+        {
+          "id": 39,
+          "source": "filings/1321655/pltr-20241231.htm",
+          "ordinal": 38,
+          "text": "r matters;\n•our non-U.S. sales and operations subject us to additional risks and regulations;\n•we may encounter unfavorable outcomes in legal, regulatory, and administrative inquiries and proceedings;\n•we may fail to receive and maintain government contracts or there may be changes in the contracting or fiscal policies of the public sector;\n•many of our customer contracts may be terminated by the customer at any time for convenience and may contain other provisions permitting the customer to discontinue contract performance;\n•we may not realize the full deal value of our customer contracts;\n•there may be a decline in the U.S. and other government budgets, changes in spending or budgetary priorities, or delays in contract awards;\n•there are no guarantees that our Share Repurchase Program (as defined below) will result in increased shareholder value; and\n•the multi-class structure of our common stock, the Founder Voting Trust Agreement, and the Founder Voting Agreement concentrate voting power with certain stockholders, in particular, Stephen Cohen, Alexander Karp, and Peter Thiel (our “Founders”) and their affiliates.\nRisks Related to Our Business and Industry\nUntil recent quarters, we had a history of incurring net losses, and we anticipate our operating expenses will continue to increase, and we may not be able to maintain profitability in the future.",
+          "rank": -7.080014379729841
+        }
+      ],
+      "ok": true,
+      "elapsed_seconds": 0.059402000000773114
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 9901,
+    "completion_tokens": 8484,
+    "total_tokens": 18385
+  },
+  "elapsed_seconds": 144.95098619999953,
+  "rounds": 5,
+  "tool_calls": 4,
+  "status": "completed",
+  "answer_origin": "model"
+}

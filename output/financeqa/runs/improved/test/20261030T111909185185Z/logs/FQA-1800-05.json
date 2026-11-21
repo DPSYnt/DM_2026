@@ -1,0 +1,15 @@
+{
+  "question_id": "FQA-1800-05",
+  "events": [],
+  "usage": {
+    "prompt_tokens": 1223,
+    "completion_tokens": 1414,
+    "total_tokens": 2637
+  },
+  "elapsed_seconds": 20.61854299999868,
+  "rounds": 1,
+  "tool_calls": 0,
+  "status": "abstained",
+  "answer_origin": "system_abstention",
+  "error": "Model returned an empty answer"
+}

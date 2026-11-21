@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "scope": "real model tool-call integration + first 2 training questions; not formal test grading",
+  "model": "finance-qwen3:4b",
+  "model_digest": "101f9ed9edafb2fc900dd3c6584c87f01cffd7e4f05cd17c5dc54d410ec39ccd",
+  "provider": "ollama",
+  "base_url": "http://127.0.0.1:11434",
+  "ollama_version": "0.40.13",
+  "model_settings": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "finance-qwen3:4b",
+    "num_ctx": 16384,
+    "num_predict": 2048,
+    "timeout_seconds": 180,
+    "think": false,
+    "seed": 2026
+  },
+  "smoke_elapsed_seconds": 16.505979599998682,
+  "train_run": "output/financeqa/runs/improved/train/20261029T161323447801Z",
+  "summary": {
+    "status": "completed",
+    "questions": 2,
+    "usage": {
+      "prompt_tokens": 11579,
+      "completion_tokens": 5015,
+      "total_tokens": 16594
+    },
+    "elapsed_seconds": 68.96919840000191,
+    "tool_calls": 2
+  },
+  "questions": [
+    {
+      "question_id": "FQA-1640147-01",
+      "rounds": 2,
+      "tool_calls": 1,
+      "successful_tools": 1,
+      "tool_names": [
+        "search_reports"
+      ],
+      "answer": "The company's major strategic initiative to drive future growth is its **corporate development program**, which involves investing in companies across different maturity stages (from early-growth stage to established revenue streams) to support key business initiatives. This initiative is explicitly described in the 2024 Annual Report (snow-20240131.htm), where the company states: *\"As part of our corporate development program, we invest in companies to support our key business initiatives.\"* The program includes strategic investments in equity securities subject to periodic impairment analyses and potential consolidation, with the goal of achieving strategic synergies and exits in favorable market conditions. The 2025 report further details ongoing activity in this area, including impairments and unrealized gains/losses on strategic investments. \n\n**Evidence**:  \n- Source: `filings/1640147/snow-20240131.htm` (id 721, ordinal 79)  \n- Key excerpt: *\"As part of our corporate development program, we invest in companies to support our key business initiatives.\"*  \n- Context: Strategic investments are monitored for impairment risks and market volatility, with exits dependent on favorable market conditions.",
+      "usage": {
+        "prompt_tokens": 5183,
+        "completion_tokens": 2192,
+        "total_tokens": 7375
+      },
+      "elapsed_seconds": 30.509725099997013
+    },
+    {
+      "question_id": "FQA-1640147-02",
+      "rounds": 2,
+      "tool_calls": 1,
+      "successful_tools": 1,
+      "tool_names": [
+        "search_reports"
+      ],
+      "answer": "The company's geographic and cloud footprint is expanding through strategic investments in international regions and public cloud deployments. Key evidence from recent reports:\n\n1. **Geographic Expansion**: \n   - The company is actively expanding into **EMEA (Europe, Middle East, Africa), Asia-Pacific and Japan (APJ), and Latin America** (per *snow-20250131.htm* and *snow-20240131.htm*).\n   - International revenue grew from **23% of total revenue in fiscal year 2024** (January 31, 2024) to **24% in fiscal year 2025** (January 31, 2025) (*snow-20250131.htm*, ordinal 99).\n\n2. **Cloud Footprint Growth**:\n   - Investments in **public cloud deployments** across global regions to support expanding customer bases (*snow-20250131.htm*, ordinal 25).\n   - Increased focus on **data security and compliance** as geographic expansion accelerates, with risks noted for cybersecurity, regulatory environments, and infrastructure disruptions (*snow-20240131.htm*, ordinal 731).\n\n3. **Strategic Priorities**:\n   - Targeting **China** as a key market for expansion (*snow-20250131.htm*, ordinal 99).\n   - Building partnerships and technical capabilities to support global cloud adoption (*snow-20250131.htm*, ordinal 25).\n\n**Uncertainty**: No explicit metrics for cloud infrastructure scale (e.g., data centers, server capacity) are disclosed. The geographic expansion is driven by revenue trends and strategic initiatives, but the exact impact on cloud footprint (e.g., operational costs, scalability) requires deeper technical reporting.\n\n*Evidence sources*: `snow-20240131.htm` (fiscal year 2024 financials), `snow-20250131.htm` (fiscal year 2025 updates).",
+      "usage": {
+        "prompt_tokens": 6396,
+        "completion_tokens": 2823,
+        "total_tokens": 9219
+      },
+      "elapsed_seconds": 38.4594733000049
+    }
+  ],
+  "formal_test_run": false,
+  "answering_agent_reference_answers_read": false,
+  "independent_train_subset_grading": true,
+  "train_subset_judgment": {
+    "expected_questions": 2,
+    "correct_info": 2,
+    "incorrect_info": 0,
+    "insufficient_info": 0,
+    "api_failed": 0,
+    "support_percentage": 100.0,
+    "judge_model": "finance-qwen3:4b"
+  },
+  "grading_limitation": "Only 2 train questions; same local 4B model acts as judge; not a formal test accuracy estimate."
+}

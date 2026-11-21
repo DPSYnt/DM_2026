@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "name": "郑海宁",
+      "student_id": "24182605",
+      "percentage": 33.333333333333336,
+      "work": "负责图像聚类、图像异常检测及图像特征适配；整理图像实验图表和方法分析，参与跨模态对照与组内复核。"
+    },
+    {
+      "name": "何润钊",
+      "student_id": "24182617",
+      "percentage": 33.333333333333336,
+      "work": "负责气象时间序列预测、甲状腺无监督异常检测及共形校准；完成指标复算、误差分析和对应报告章节。"
+    },
+    {
+      "name": "张博一",
+      "student_id": "24182618",
+      "percentage": 33.333333333333336,
+      "work": "负责财务问答 Agent、Ollama 接入、训练测试与独立评分；完成环境复现、仓库整理、报告统稿和提交材料检查。"
+    }
+  ],
+  "contribution_split": "equal_thirds",
+  "contribution_status": "姓名、学号与三人均分按用户填写的分工表同步",
+  "repository_url": "https://github.com/DPSYnt/DM_2026",
+  "course": "数据挖掘导论",
+  "year": 2026,
+  "experiment_date": "2026-10-29",
+  "financeqa_status": "已完成两版各 37 道 train、19 道 test 与独立进程评分；110 条模型回答、2 条系统拒答，评分 API 失败 0；基础版/改进版 test 自动支持率为 94.74%/78.95%"
+}
